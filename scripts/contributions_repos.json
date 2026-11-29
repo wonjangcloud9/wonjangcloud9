@@ -52,5 +52,11 @@
   "gajus/table": {"ko": "터미널에 표를 그려 주는 Node.js 라이브러리. 주간 다운로드 수천만 회", "en": "Node.js library that draws text tables in the terminal, with tens of millions of weekly downloads"},
   "kentcdodds/match-sorter": {"ko": "검색어와 가장 잘 맞는 순서로 목록을 걸러 정렬해 주는 JavaScript 라이브러리", "en": "JavaScript library that filters and sorts a list by how well each item matches a query"},
   "marktext/marktext": {"ko": "실시간 미리보기 마크다운 에디터 MarkText (Electron)", "en": "MarkText, a Markdown editor with live preview (Electron)"},
-  "mui/material-ui": {"ko": "구글 머티리얼 디자인을 구현한 React 컴포넌트 라이브러리 MUI", "en": "MUI, the React component library implementing Google's Material Design"}
+  "mui/material-ui": {"ko": "구글 머티리얼 디자인을 구현한 React 컴포넌트 라이브러리 MUI", "en": "MUI, the React component library implementing Google's Material Design"},
+  "TryGhost/Themes": {"ko": "Ghost 공식 테마 모음과 테마 번역 (Handlebars)", "en": "Ghost's official themes and their translations (Handlebars)"},
+  "symfony/symfony": {"ko": "PHP 웹 프레임워크 Symfony와 그 컴포넌트 (PHP)", "en": "Symfony, the PHP web framework and its components (PHP)"},
+  "Tencent/tdesign-common": {"ko": "텐센트의 디자인 시스템 TDesign이 프레임워크별 구현에서 같이 쓰는 스타일·유틸·언어 파일", "en": "Styles, utilities and locale files shared by every framework version of TDesign, Tencent's design system"},
+  "python-humanize/humanize": {"ko": "숫자·날짜·파일 크기를 사람이 읽기 좋은 말로 바꿔 주는 라이브러리 (Python)", "en": "Library that turns numbers, dates and file sizes into human-readable text (Python)"},
+  "ant-design/ant-design-mobile": {"ko": "모바일 웹용 React UI 라이브러리 Ant Design Mobile (TypeScript)", "en": "Ant Design Mobile, the React UI library for mobile web (TypeScript)"},
+  "microsoft/data-formulator": {"ko": "AI와 대화하며 데이터를 연결·탐색하고 차트로 그리는 마이크로소프트의 데이터 분석 도구 (Python·TypeScript)", "en": "Microsoft's AI-powered tool for connecting, exploring and visualizing data (Python, TypeScript)"}
 }
