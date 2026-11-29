@@ -21,9 +21,9 @@
 
   <text x="48" y="134" class="big">360</text>
   <text x="48" y="157" class="cap">레포 · 공개 163</text>
-  <text x="182" y="134" class="big">11,041</text>
+  <text x="182" y="134" class="big">11,051</text>
   <text x="182" y="157" class="cap">커밋 · 비공개 포함</text>
-  <text x="316" y="134" class="big" fill="#D97757">5,414</text>
+  <text x="316" y="134" class="big" fill="#D97757">5,424</text>
   <text x="316" y="157" class="cap">올해 커밋</text>
   <text x="450" y="134" class="big" fill="#3fb950">30</text>
   <text x="450" y="157" class="cap">연속 기록 · 일</text>
@@ -148,21 +148,21 @@
   <line x1="48" y1="572" x2="832" y2="572" stroke="#d8dee4"/>
   <text x="48" y="600" class="sec">오픈소스에 보탠 것 · 남의 저장소 60곳</text>
   <text x="48" y="650" class="big">128</text>
-  <text x="48" y="673" class="cap">보낸 PR · 리뷰 대기 80</text>
-  <text x="182" y="650" class="big" fill="#3fb950">42</text>
+  <text x="48" y="673" class="cap">보낸 PR · 리뷰 대기 74</text>
+  <text x="182" y="650" class="big" fill="#3fb950">48</text>
   <text x="182" y="673" class="cap">머지된 PR</text>
   <text x="316" y="650" class="big">17</text>
   <text x="316" y="673" class="cap">알린 문제</text>
   
     <text x="450" y="628" class="rowlbl">hyperframes</text>
-    <text x="620" y="628" class="rowsub">★ 92k</text>
+    <text x="620" y="628" class="rowsub">★ 93k</text>
     <text x="832" y="628" class="rowsub" text-anchor="end">PR 36 · 머지 16 · 이슈 8</text>
-    <text x="450" y="650" class="rowlbl">mui-x</text>
-    <text x="620" y="650" class="rowsub">★ 5.9k</text>
-    <text x="832" y="650" class="rowsub" text-anchor="end">PR 5 · 머지 2</text>
-    <text x="450" y="672" class="rowlbl">faker</text>
-    <text x="620" y="672" class="rowsub">★ 16k</text>
-    <text x="832" y="672" class="rowsub" text-anchor="end">PR 3 · 머지 2</text>
+    <text x="450" y="650" class="rowlbl">mimesis</text>
+    <text x="620" y="650" class="rowsub">★ 4.9k</text>
+    <text x="832" y="650" class="rowsub" text-anchor="end">PR 3 · 머지 3</text>
+    <text x="450" y="672" class="rowlbl">mui-x</text>
+    <text x="620" y="672" class="rowsub">★ 5.9k</text>
+    <text x="832" y="672" class="rowsub" text-anchor="end">PR 5 · 머지 2</text>
 
   <text x="48" y="717" class="foot">최장 연속 123일  ·  지금 만드는 것 · vibing, AI 게임 대결, Custo</text>
 </svg>
