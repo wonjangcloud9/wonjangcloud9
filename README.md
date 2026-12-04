@@ -10,7 +10,7 @@
 
 ## 지금 만드는 것
 
-### vibing
+### vibing!
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6815520523"><img src="./assets/vibing/banner.jpg" width="100%" alt="vibing — 밥 찍고, 같이 봐요"></a>
