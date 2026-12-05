@@ -16,16 +16,16 @@
   <rect x="0.5" y="0.5" width="879" height="742" rx="16" fill="#0d1117" stroke="#2a3038"/>
 
   <text x="48" y="52" class="h1">원장 실험실 · WONJANG LAB</text>
-  <text x="832" y="50" class="live" text-anchor="end">2026-11-29 기준</text>
+  <text x="832" y="50" class="live" text-anchor="end">2026-12-05 기준</text>
   <line x1="48" y1="76" x2="832" y2="76" stroke="#2a3038"/>
 
-  <text x="48" y="134" class="big">360</text>
+  <text x="48" y="134" class="big">361</text>
   <text x="48" y="157" class="cap">레포 · 공개 163</text>
-  <text x="182" y="134" class="big">11,051</text>
+  <text x="182" y="134" class="big">11,231</text>
   <text x="182" y="157" class="cap">커밋 · 비공개 포함</text>
-  <text x="316" y="134" class="big" fill="#D97757">5,424</text>
+  <text x="316" y="134" class="big" fill="#D97757">5,604</text>
   <text x="316" y="157" class="cap">올해 커밋</text>
-  <text x="450" y="134" class="big" fill="#3fb950">30</text>
+  <text x="450" y="134" class="big" fill="#3fb950">36</text>
   <text x="450" y="157" class="cap">연속 기록 · 일</text>
 
   <text x="596" y="104" class="sec">연도별 커밋</text>
@@ -45,14 +45,14 @@
       <animate attributeName="y" values="182;168" dur="0.7s" begin="0.24s" fill="freeze"/>
     </rect>
     <text x="673.5" y="199" class="tick" text-anchor="middle">'22</text>
-    <rect x="695" y="159" width="23" height="23" rx="3" fill="#2a3038">
-      <animate attributeName="height" values="0;23" dur="0.7s" begin="0.36s" fill="freeze"/>
-      <animate attributeName="y" values="182;159" dur="0.7s" begin="0.36s" fill="freeze"/>
+    <rect x="695" y="160" width="23" height="22" rx="3" fill="#2a3038">
+      <animate attributeName="height" values="0;22" dur="0.7s" begin="0.36s" fill="freeze"/>
+      <animate attributeName="y" values="182;160" dur="0.7s" begin="0.36s" fill="freeze"/>
     </rect>
     <text x="706.5" y="199" class="tick" text-anchor="middle">'23</text>
-    <rect x="728" y="166" width="23" height="16" rx="3" fill="#2a3038">
-      <animate attributeName="height" values="0;16" dur="0.7s" begin="0.48s" fill="freeze"/>
-      <animate attributeName="y" values="182;166" dur="0.7s" begin="0.48s" fill="freeze"/>
+    <rect x="728" y="167" width="23" height="15" rx="3" fill="#2a3038">
+      <animate attributeName="height" values="0;15" dur="0.7s" begin="0.48s" fill="freeze"/>
+      <animate attributeName="y" values="182;167" dur="0.7s" begin="0.48s" fill="freeze"/>
     </rect>
     <text x="739.5" y="199" class="tick" text-anchor="middle">'24</text>
     <rect x="761" y="172" width="23" height="10" rx="3" fill="#2a3038">
@@ -67,32 +67,32 @@
     <text x="805.5" y="199" class="tick" text-anchor="middle">'26</text>
 
   <line x1="48" y1="224" x2="832" y2="224" stroke="#2a3038"/>
-  <text x="48" y="252" class="sec">주력 언어 · 레포 305개 기준</text>
+  <text x="48" y="252" class="sec">주력 언어 · 레포 306개 기준</text>
   
-    <rect x="48" y="266" width="237" height="14" rx="3" fill="#3178c6">
-      <animate attributeName="width" values="0;237" dur="0.6s" begin="0s" fill="freeze"/>
+    <rect x="48" y="266" width="239" height="14" rx="3" fill="#3178c6">
+      <animate attributeName="width" values="0;239" dur="0.6s" begin="0s" fill="freeze"/>
     </rect>
-    <rect x="287" y="266" width="214" height="14" rx="3" fill="#f1e05a">
-      <animate attributeName="width" values="0;214" dur="0.6s" begin="0.08s" fill="freeze"/>
+    <rect x="289" y="266" width="213" height="14" rx="3" fill="#f1e05a">
+      <animate attributeName="width" values="0;213" dur="0.6s" begin="0.08s" fill="freeze"/>
     </rect>
-    <rect x="503" y="266" width="121" height="14" rx="3" fill="#3572A5">
+    <rect x="504" y="266" width="121" height="14" rx="3" fill="#3572A5">
       <animate attributeName="width" values="0;121" dur="0.6s" begin="0.16s" fill="freeze"/>
     </rect>
-    <rect x="626" y="266" width="65" height="14" rx="3" fill="#00B4AB">
+    <rect x="627" y="266" width="65" height="14" rx="3" fill="#00B4AB">
       <animate attributeName="width" values="0;65" dur="0.6s" begin="0.24s" fill="freeze"/>
     </rect>
-    <rect x="693" y="266" width="49" height="14" rx="3" fill="#e34c26">
+    <rect x="694" y="266" width="49" height="14" rx="3" fill="#e34c26">
       <animate attributeName="width" values="0;49" dur="0.6s" begin="0.32s" fill="freeze"/>
     </rect>
-    <rect x="744" y="266" width="49" height="14" rx="3" fill="#f34b7d">
+    <rect x="745" y="266" width="49" height="14" rx="3" fill="#f34b7d">
       <animate attributeName="width" values="0;49" dur="0.6s" begin="0.4s" fill="freeze"/>
     </rect>
-    <rect x="795" y="266" width="34" height="14" rx="3" fill="#b07219">
+    <rect x="796" y="266" width="34" height="14" rx="3" fill="#b07219">
       <animate attributeName="width" values="0;34" dur="0.6s" begin="0.48s" fill="freeze"/>
     </rect>
   
     <circle cx="52" cy="302" r="4" fill="#3178c6"/>
-    <text x="63" y="306" class="legend">TypeScript 93</text>
+    <text x="63" y="306" class="legend">TypeScript 94</text>
     <circle cx="167.89999999999998" cy="302" r="4" fill="#f1e05a"/>
     <text x="178.89999999999998" y="306" class="legend">JavaScript 84</text>
     <circle cx="283.79999999999995" cy="302" r="4" fill="#3572A5"/>
@@ -148,21 +148,21 @@
   <line x1="48" y1="572" x2="832" y2="572" stroke="#2a3038"/>
   <text x="48" y="600" class="sec">오픈소스에 보탠 것 · 남의 저장소 60곳</text>
   <text x="48" y="650" class="big">128</text>
-  <text x="48" y="673" class="cap">보낸 PR · 리뷰 대기 74</text>
-  <text x="182" y="650" class="big" fill="#3fb950">48</text>
+  <text x="48" y="673" class="cap">보낸 PR · 리뷰 대기 58</text>
+  <text x="182" y="650" class="big" fill="#3fb950">60</text>
   <text x="182" y="673" class="cap">머지된 PR</text>
   <text x="316" y="650" class="big">17</text>
   <text x="316" y="673" class="cap">알린 문제</text>
   
     <text x="450" y="628" class="rowlbl">hyperframes</text>
-    <text x="620" y="628" class="rowsub">★ 93k</text>
+    <text x="620" y="628" class="rowsub">★ 96k</text>
     <text x="832" y="628" class="rowsub" text-anchor="end">PR 36 · 머지 16 · 이슈 8</text>
-    <text x="450" y="650" class="rowlbl">mimesis</text>
-    <text x="620" y="650" class="rowsub">★ 4.9k</text>
-    <text x="832" y="650" class="rowsub" text-anchor="end">PR 3 · 머지 3</text>
-    <text x="450" y="672" class="rowlbl">mui-x</text>
-    <text x="620" y="672" class="rowsub">★ 5.9k</text>
-    <text x="832" y="672" class="rowsub" text-anchor="end">PR 5 · 머지 2</text>
+    <text x="450" y="650" class="rowlbl">mui-x</text>
+    <text x="620" y="650" class="rowsub">★ 5.9k</text>
+    <text x="832" y="650" class="rowsub" text-anchor="end">PR 5 · 머지 5</text>
+    <text x="450" y="672" class="rowlbl">faker</text>
+    <text x="620" y="672" class="rowsub">★ 16k</text>
+    <text x="832" y="672" class="rowsub" text-anchor="end">PR 3 · 머지 3</text>
 
   <text x="48" y="717" class="foot">최장 연속 123일  ·  지금 만드는 것 · vibing, AI 게임 대결, Custo</text>
 </svg>
