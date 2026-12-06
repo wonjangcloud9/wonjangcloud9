@@ -108,8 +108,8 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-a36838f5d9.svg">
-  <img src="./assets/dashboard-light-a36838f5d9.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-236f2e7a83.svg">
+  <img src="./assets/dashboard-light-236f2e7a83.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
 </picture>
 </div>
 
@@ -119,11 +119,11 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <br>
 
-쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 63곳에 PR 130개와 이슈 18개를 냈고, 그중 61개가 머지됐습니다.
+쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 63곳에 PR 132개와 이슈 18개를 냈고, 그중 61개가 머지됐습니다.
 
 | 프로젝트 | 어떤 저장소인가 | 낸 것 |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 96k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;36<br>머지&nbsp;16<br>이슈&nbsp;8 |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 96k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;38<br>머지&nbsp;16<br>이슈&nbsp;8 |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI의 고급 React 컴포넌트 모음 (데이터 그리드·날짜 선택기·차트) | PR&nbsp;5<br>머지&nbsp;5 |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 라이브러리 (TypeScript) | PR&nbsp;3<br>머지&nbsp;3 |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | 테스트용 가짜 데이터를 여러 언어로 만들어 주는 Python 라이브러리 | PR&nbsp;3<br>머지&nbsp;3 |
@@ -270,10 +270,12 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>리뷰를 기다리는 PR 59개</b></summary>
+<summary><b>리뷰를 기다리는 PR 61개</b></summary>
 
 <br>
 
+- [hyperframes #9536](https://github.com/heygen-com/hyperframes/pull/9536) 깨진 영상 때문에 렌더가 멈추면 Docker 대신 그 파일 이름과 확인 방법을 알려 줍니다
+- [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) 중복 미디어 경고가 어떤 파일인지 메시지에 적어 줍니다
 - [kumo #1003](https://github.com/cloudflare/kumo/pull/1003) 명령 팔레트에서 한글·일본어 조합 중 Esc를 눌러도 창과 입력이 날아가지 않게
 - [pyhwp #250](https://github.com/mete0r/pyhwp/pull/250) 한글(HWP) 변환 도구를 새로 깔면 six가 없어 바로 멈추던 문제를 의존성에 넣어 고침
 - [data-formulator #530](https://github.com/microsoft/data-formulator/pull/530) 에이전트 채팅에서 한글 조합 중 Enter를 누르면 쓰다 만 메시지가 전송되던 것 수정
@@ -404,7 +406,7 @@ LangChain·RAG로 LLM을 처음 제품에 붙였습니다.
 <tr><td align="center"><b>2025</b><br><sub>레포 45</sub><br><sub>커밋 852</sub></td><td>
 건강·운동 앱을 다섯 개 만들었습니다. 후반엔 에이전트를 직접 짜기 시작했습니다.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>레포 52</sub><br><sub>커밋 5,631</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>레포 52</sub><br><sub>커밋 5,635</sub></td><td>
 에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋, 아직 11월입니다.</b>
 </td></tr>
 </table>
