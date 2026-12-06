@@ -242,5 +242,13 @@
   "mete0r/pyhwp": {
     "ko": "한컴 한글(HWP v5) 문서를 읽어 텍스트·HTML·ODT로 바꾸는 파이썬 라이브러리·명령줄 도구 (Python)",
     "en": "Python library and CLI that reads Hancom HWP v5 documents and converts them to text, HTML and ODT (Python)"
+  },
+  "cloudflare/kumo": {
+    "ko": "Cloudflare 대시보드에 쓰는 React 컴포넌트 라이브러리. Base UI와 Tailwind 위에 만들었습니다 (TypeScript)",
+    "en": "Cloudflare's React component library used in its dashboard, built on Base UI and Tailwind (TypeScript)"
+  },
+  "rolldown/rolldown": {
+    "ko": "Rust로 만든 자바스크립트 번들러. Vite 8의 기본 번들러입니다 (Rust·TypeScript)",
+    "en": "JavaScript bundler written in Rust, the default bundler of Vite 8 (Rust, TypeScript)"
   }
 }

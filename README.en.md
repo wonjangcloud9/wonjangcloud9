@@ -182,10 +182,10 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI component library (TypeScript) | PR&nbsp;1 |
 | **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | Microsoft's AI-powered tool for connecting, exploring and visualizing data (Python, TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 16k</sub> | Agent harness for learning difficult things (TypeScript) | PR&nbsp;1 |
-| **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> |  | 1&nbsp;issue |
+| **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | JavaScript bundler written in Rust, the default bundler of Vite 8 (Rust, TypeScript) | 1&nbsp;issue |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | Toss's small, fast utility library that replaces lodash (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1 |
-| **[kumo](https://github.com/cloudflare/kumo)**<br><sub>★ 4.3k</sub> |  | PR&nbsp;1 |
+| **[kumo](https://github.com/cloudflare/kumo)**<br><sub>★ 4.3k</sub> | Cloudflare's React component library used in its dashboard, built on Base UI and Tailwind (TypeScript) | PR&nbsp;1 |
 | **[Spoolman](https://github.com/Donkie/Spoolman)**<br><sub>★ 3.1k</sub> | Self-hosted inventory tracker for 3D-printer filament spools (Python) | PR&nbsp;1 |
 | **[javascript](https://github.com/clerk/javascript)**<br><sub>★ 1.8k</sub> | JavaScript SDKs and UI for Clerk, the auth and user-management service (TypeScript) | PR&nbsp;1 |
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.5k</sub> | Lightweight CLI builder from unjs (Nuxt ecosystem): argument parsing and usage text (TypeScript) | PR&nbsp;1 |
