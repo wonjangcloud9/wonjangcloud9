@@ -108,8 +108,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-6bcc0ad2d7.svg">
-  <img src="./assets/dashboard-light-6bcc0ad2d7.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-85af867886.svg">
+  <img src="./assets/dashboard-light-85af867886.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -119,7 +119,7 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 129 pull requests and 17 issues across 61 projects, 61 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 129 pull requests and 18 issues across 62 projects, 61 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
@@ -131,7 +131,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 412</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>2&nbsp;merged |
 
 <details>
-<summary><b>55 more projects</b></summary>
+<summary><b>56 more projects</b></summary>
 
 <br>
 
@@ -182,6 +182,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI component library (TypeScript) | PR&nbsp;1 |
 | **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | Microsoft's AI-powered tool for connecting, exploring and visualizing data (Python, TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 16k</sub> | Agent harness for learning difficult things (TypeScript) | PR&nbsp;1 |
+| **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> |  | 1&nbsp;issue |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | Toss's small, fast utility library that replaces lodash (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1 |
 | **[Spoolman](https://github.com/Donkie/Spoolman)**<br><sub>★ 3.1k</sub> | Self-hosted inventory tracker for 3D-printer filament spools (Python) | PR&nbsp;1 |
@@ -334,10 +335,11 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>17 issues reported</b></summary>
+<summary><b>18 issues reported</b></summary>
 
 <br>
 
+- [rolldown #12149](https://github.com/rolldown/rolldown/issues/12149) [Bug]: Object-form `output.manualChunks` only warns, then fails with "manualChunks is not a function"
 - [vscode #350934](https://github.com/microsoft/vscode/issues/350934) Agent Customizations welcome input sends the prompt on the Enter that finishes an IME composition
 - [colinhacks/zod #6780](https://github.com/colinhacks/zod/issues/6780) ko locale: options run into 또는, stray spaces before endings, English type names before Korean particles
 - [vscode #350152](https://github.com/microsoft/vscode/issues/350152) Screenshot annotation: Escape during an IME composition discards the text being typed
@@ -400,7 +402,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,627 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,629 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year, and it's only November.</b>
 </td></tr>
 </table>

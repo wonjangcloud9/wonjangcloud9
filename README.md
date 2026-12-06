@@ -108,8 +108,8 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-6bcc0ad2d7.svg">
-  <img src="./assets/dashboard-light-6bcc0ad2d7.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-85af867886.svg">
+  <img src="./assets/dashboard-light-85af867886.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
 </picture>
 </div>
 
@@ -119,7 +119,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <br>
 
-쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 61곳에 PR 129개와 이슈 17개를 냈고, 그중 61개가 머지됐습니다.
+쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 62곳에 PR 129개와 이슈 18개를 냈고, 그중 61개가 머지됐습니다.
 
 | 프로젝트 | 어떤 저장소인가 | 낸 것 |
 |---|---|---|
@@ -131,7 +131,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 412</sub> | 나라별 공휴일을 계산해 주는 PHP 라이브러리 | PR&nbsp;3<br>머지&nbsp;2 |
 
 <details>
-<summary><b>나머지 프로젝트 55곳</b></summary>
+<summary><b>나머지 프로젝트 56곳</b></summary>
 
 <br>
 
@@ -182,6 +182,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI 컴포넌트 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | AI와 대화하며 데이터를 연결·탐색하고 차트로 그리는 마이크로소프트의 데이터 분석 도구 (Python·TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 16k</sub> | 어려운 걸 배울 때 쓰는 에이전트 하네스 (TypeScript) | PR&nbsp;1 |
+| **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> |  | 이슈&nbsp;1 |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | 토스가 만든, lodash를 대신하는 작고 빠른 유틸리티 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | 틱톡(더우인) 팀이 만든 React UI 디자인 시스템 (TypeScript) | PR&nbsp;1 |
 | **[Spoolman](https://github.com/Donkie/Spoolman)**<br><sub>★ 3.1k</sub> | 3D 프린터 필라멘트 스풀 재고 관리 서버 (Python) | PR&nbsp;1 |
@@ -334,10 +335,11 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>알린 문제 17개</b></summary>
+<summary><b>알린 문제 18개</b></summary>
 
 <br>
 
+- [rolldown #12149](https://github.com/rolldown/rolldown/issues/12149) [Bug]: Object-form `output.manualChunks` only warns, then fails with "manualChunks is not a function"
 - [vscode #350934](https://github.com/microsoft/vscode/issues/350934) 에이전트 설정 시작 화면의 IME 조합 중 Enter 문제를 이슈로 보고
 - [colinhacks/zod #6780](https://github.com/colinhacks/zod/issues/6780) 한국어 오류 메시지의 띄어쓰기·조사·영어 타입명 문제를 보고하고, 고친 브랜치까지 올림 (지금은 협업자만 PR을 열 수 있어서)
 - [vscode #350152](https://github.com/microsoft/vscode/issues/350152) 스크린샷 주석 도구의 IME 조합 중 Esc 문제를 이슈로 보고
@@ -400,7 +402,7 @@ LangChain·RAG로 LLM을 처음 제품에 붙였습니다.
 <tr><td align="center"><b>2025</b><br><sub>레포 45</sub><br><sub>커밋 852</sub></td><td>
 건강·운동 앱을 다섯 개 만들었습니다. 후반엔 에이전트를 직접 짜기 시작했습니다.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>레포 52</sub><br><sub>커밋 5,627</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>레포 52</sub><br><sub>커밋 5,629</sub></td><td>
 에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋, 아직 11월입니다.</b>
 </td></tr>
 </table>
