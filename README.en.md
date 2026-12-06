@@ -108,8 +108,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-85af867886.svg">
-  <img src="./assets/dashboard-light-85af867886.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-a36838f5d9.svg">
+  <img src="./assets/dashboard-light-a36838f5d9.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -119,7 +119,7 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 129 pull requests and 18 issues across 62 projects, 61 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 130 pull requests and 18 issues across 63 projects, 61 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
@@ -131,7 +131,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 412</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>2&nbsp;merged |
 
 <details>
-<summary><b>56 more projects</b></summary>
+<summary><b>57 more projects</b></summary>
 
 <br>
 
@@ -185,6 +185,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> |  | 1&nbsp;issue |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | Toss's small, fast utility library that replaces lodash (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1 |
+| **[kumo](https://github.com/cloudflare/kumo)**<br><sub>★ 4.3k</sub> |  | PR&nbsp;1 |
 | **[Spoolman](https://github.com/Donkie/Spoolman)**<br><sub>★ 3.1k</sub> | Self-hosted inventory tracker for 3D-printer filament spools (Python) | PR&nbsp;1 |
 | **[javascript](https://github.com/clerk/javascript)**<br><sub>★ 1.8k</sub> | JavaScript SDKs and UI for Clerk, the auth and user-management service (TypeScript) | PR&nbsp;1 |
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.5k</sub> | Lightweight CLI builder from unjs (Nuxt ecosystem): argument parsing and usage text (TypeScript) | PR&nbsp;1 |
@@ -269,10 +270,11 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>58 pull requests in review</b></summary>
+<summary><b>59 pull requests in review</b></summary>
 
 <br>
 
+- [kumo #1003](https://github.com/cloudflare/kumo/pull/1003) fix(command-palette): keep the dialog open on Escape while an IME is composing
 - [pyhwp #250](https://github.com/mete0r/pyhwp/pull/250) requirements: declare six, imported by hwp5.dataio and hwp5.binmodel
 - [data-formulator #530](https://github.com/microsoft/data-formulator/pull/530) fix: leave Enter to an IME that is still composing in the agent chat inputs
 - [Themes #698](https://github.com/TryGhost/Themes/pull/698) 🌐 Added Korean (ko) theme translations
@@ -402,7 +404,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,629 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,631 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year, and it's only November.</b>
 </td></tr>
 </table>
