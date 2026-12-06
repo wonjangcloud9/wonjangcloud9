@@ -143,5 +143,6 @@
   "Tencent/tdesign-common#2804": "'확신하는'(확인), '하나,둘,셋'(요일)처럼 기계번역으로 틀린 한국어 문구 106줄 바로잡기",
   "python-humanize/humanize#528": "한국어인데 '2.0 milliard', '3rd'처럼 프랑스어·영어로 나오던 숫자와 서수를 '십억', '3번째'로",
   "ant-design/ant-design-mobile#7093": "한국어에 빠져 있던 달력 문구 등 7개 추가, 뜻이 다른 문구와 폼 오류 메시지의 조사 바로잡기",
-  "microsoft/data-formulator#530": "에이전트 채팅에서 한글 조합 중 Enter를 누르면 쓰다 만 메시지가 전송되던 것 수정"
+  "microsoft/data-formulator#530": "에이전트 채팅에서 한글 조합 중 Enter를 누르면 쓰다 만 메시지가 전송되던 것 수정",
+  "mete0r/pyhwp#250": "한글(HWP) 변환 도구를 새로 깔면 six가 없어 바로 멈추던 문제를 의존성에 넣어 고침"
 }
