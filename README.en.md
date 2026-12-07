@@ -108,8 +108,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-236f2e7a83.svg">
-  <img src="./assets/dashboard-light-236f2e7a83.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-a16148b8b2.svg">
+  <img src="./assets/dashboard-light-a16148b8b2.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -119,11 +119,11 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 132 pull requests and 18 issues across 63 projects, 61 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 133 pull requests and 18 issues across 63 projects, 72 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 96k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;38<br>16&nbsp;merged<br>8&nbsp;issues |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 97k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;39<br>27&nbsp;merged<br>8&nbsp;issues |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI's advanced React components (Data Grid, Date Pickers, Charts) | PR&nbsp;5<br>5&nbsp;merged |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | Generates fake test data such as names, addresses and phone numbers, per locale (TypeScript) | PR&nbsp;3<br>3&nbsp;merged |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | Python library that generates fake test data in many locales | PR&nbsp;3<br>3&nbsp;merged |
@@ -149,7 +149,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[countries](https://github.com/countries/countries)**<br><sub>★ 2.4k</sub> | Ruby library with ISO country data: codes, currencies and phone number rules (Ruby) | PR&nbsp;2<br>1&nbsp;merged |
 | **[Nager.Date](https://github.com/nager/Nager.Date)**<br><sub>★ 1.4k</sub> | Public holidays for 200+ countries as a .NET library and REST API (C#) | PR&nbsp;2<br>1&nbsp;merged |
 | **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 405</sub> | PHP extension that adds business-day and holiday calculations to the Carbon date library | PR&nbsp;2<br>1&nbsp;merged |
-| **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 120k</sub> | three.js, the 3D graphics library for the web, and its editor (JavaScript) | PR&nbsp;1<br>1&nbsp;merged |
+| **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 121k</sub> | three.js, the 3D graphics library for the web, and its editor (JavaScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 32k</sub> | Symfony, the PHP web framework and its components (PHP) | PR&nbsp;1<br>1&nbsp;merged |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | Ant Design Mobile, the React UI library for mobile web (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | World countries data (names, capitals, currencies, translations) in JSON, CSV, XML and YAML | PR&nbsp;1<br>1&nbsp;merged |
@@ -191,7 +191,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.5k</sub> | Lightweight CLI builder from unjs (Nuxt ecosystem): argument parsing and usage text (TypeScript) | PR&nbsp;1 |
 | **[table](https://github.com/gajus/table)**<br><sub>★ 981</sub> | Node.js library that draws text tables in the terminal, with tens of millions of weekly downloads | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 903</sub> | .NET library for per-country holidays and working days (C#) | PR&nbsp;1 |
-| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 613</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
+| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 614</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
 | **[pyhwp](https://github.com/mete0r/pyhwp)**<br><sub>★ 302</sub> | Python library and CLI that reads Hancom HWP v5 documents and converts them to text, HTML and ODT (Python) | PR&nbsp;1 |
 | **[Themes](https://github.com/TryGhost/Themes)**<br><sub>★ 96</sub> | Ghost's official themes and their translations (Handlebars) | PR&nbsp;1 |
 
@@ -199,17 +199,19 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 
 **Recently merged**
 
+- [hyperframes #9542](https://github.com/heygen-com/hyperframes/pull/9542) fix(aws-lambda): the warm check stops on a missing browser and its time is billed
+- [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) fix(lint): duplicate_media_discovery_risk names the repeated source
 - [ant-design-mobile #7093](https://github.com/ant-design/ant-design-mobile/pull/7093) fix(locale): complete and correct the ko-KR locale
 - [humanize #528](https://github.com/python-humanize/humanize/pull/528) Fix and complete the Korean translations
 - [tdesign-common #2804](https://github.com/Tencent/tdesign-common/pull/2804) fix(locale): correct mistranslated Korean (ko_KR) strings
-- [symfony #68554](https://github.com/symfony/symfony/pull/68554) [Form][Security][Validator] Add Korean (ko) translations
-- [date-holidays #736](https://github.com/commenthol/date-holidays/pull/736) fix(KR): name Buddha’s Birthday 부처님오신날 from 2018
 
 <details>
-<summary><b>56 earlier merged pull requests</b></summary>
+<summary><b>67 earlier merged pull requests</b></summary>
 
 <br>
 
+- [symfony #68554](https://github.com/symfony/symfony/pull/68554) [Form][Security][Validator] Add Korean (ko) translations
+- [date-holidays #736](https://github.com/commenthol/date-holidays/pull/736) fix(KR): name Buddha’s Birthday 부처님오신날 from 2018
 - [mimesis #1770](https://github.com/lk-geimfari/mimesis/pull/1770) fix(ko): add the vowels to the alphabet and use the mobile prefix in phone numbers
 - [definitions #414](https://github.com/holidays/definitions/pull/414) Fix kr Constitution Day before 2008 and rename Buddha's Birthday from 2018
 - [Nager.Date #1222](https://github.com/nager/Nager.Date/pull/1222) Fix lunar holidays landing one month early after a leap month (KR, CN, HK)
@@ -224,12 +226,14 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [thinkrail #1546](https://github.com/JetBrains/thinkrail/pull/1546) feat(locales): add Korean strings for the recent-workspaces switcher
 - [filament #21189](https://github.com/filamentphp/filament/pull/21189) Add missing Korean translations for new strings
 - [match-sorter #174](https://github.com/kentcdodds/match-sorter/pull/174) fix: match decomposed (NFD) strings against composed (NFC) ones
+- [hyperframes #8852](https://github.com/heygen-com/hyperframes/pull/8852) fix(cli): a cancelled render does not suggest --docker
 - [country-region-data #173](https://github.com/country-regions/country-region-data/pull/173) Rename KR-42 to Gangwon-teukbyeoljachido to match ISO 3166-2
 - [addressing #256](https://github.com/commerceguys/addressing/pull/256) Update South Korean subdivisions: Gangwon and Jeonbuk names, Gunwi-gun in Daegu
 - [datafaker #1995](https://github.com/datafaker-net/datafaker/pull/1995) Use current Korean provinces and assigned postcode prefixes
 - [ant-design #59982](https://github.com/ant-design/ant-design/pull/59982) fix(locale): fix word order and particles in ko_KR form validation messages
 - [thinkrail #1475](https://github.com/JetBrains/thinkrail/pull/1475) feat(locales): add a Korean translation
 - [three.js #35694](https://github.com/mrdoob/three.js/pull/35694) Editor: Translate the remaining English strings in Korean.
+- [hyperframes #8701](https://github.com/heygen-com/hyperframes/pull/8701) fix(producer): a local span render skips the Lambda plan cap
 - [squire #132](https://github.com/squirephp/squire/pull/132) Update South Korean regions: rename KR-42 Gangwon, add KR-50 Sejong
 - [ant-design #59978](https://github.com/ant-design/ant-design/pull/59978) fix(locale): add missing ko_KR clear and OTP cell labels
 - [ragflow #22696](https://github.com/infiniflow/ragflow/pull/22696) i18n(ko): fill in missing Korean translations and sync ko.ts with en.ts
@@ -261,21 +265,27 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [hyperframes #7804](https://github.com/heygen-com/hyperframes/pull/7804) fix(registry): caption keywords, emoji and aftershock work for words outside a-z
 - [hyperframes #7803](https://github.com/heygen-com/hyperframes/pull/7803) fix(engine): a failed parallel capture names the worker that failed, not the peers it stopped
 - [hyperframes #7752](https://github.com/heygen-com/hyperframes/pull/7752) fix(check): mark a contrast finding by its severity and quote its text
+- [hyperframes #7705](https://github.com/heygen-com/hyperframes/pull/7705) fix(check): a nested line's words stay out of the line around it
 - [hyperframes #7700](https://github.com/heygen-com/hyperframes/pull/7700) fix(lint): say the audio overlap warning is about a shared Studio lane
 - [hyperframes #7699](https://github.com/heygen-com/hyperframes/pull/7699) fix(check): name a color-graded video by its own selector in layout findings
+- [hyperframes #7698](https://github.com/heygen-com/hyperframes/pull/7698) fix(check): keep the outline a word inherits from its caption in contrast
 - [hyperframes #7697](https://github.com/heygen-com/hyperframes/pull/7697) fix(cli): the render header names the quality preset and CRF it encodes with
+- [hyperframes #7696](https://github.com/heygen-com/hyperframes/pull/7696) fix(lint): warn when a video's slot outlasts its source
+- [hyperframes #7695](https://github.com/heygen-com/hyperframes/pull/7695) fix(cli): a low-disk render refusal names the extracted-frame cache and clean
+- [hyperframes #7694](https://github.com/heygen-com/hyperframes/pull/7694) docs: credit the OpenStreetMap and CARTO sources of the korea-map block asset
+- [hyperframes #7691](https://github.com/heygen-com/hyperframes/pull/7691) fix(cli): say init's skills install is global and how to skip it
 - [hyperframes #7689](https://github.com/heygen-com/hyperframes/pull/7689) fix(cli): stop the CLI build looking for the removed gsap skill
 - [hyperframes #7608](https://github.com/heygen-com/hyperframes/pull/7608) fix(cli): quote the project name in init's printed `cd` commands
+- [hyperframes #7449](https://github.com/heygen-com/hyperframes/pull/7449) fix(studio): leave Enter and Escape to an IME that is still composing
 
 </details>
 
 <details>
-<summary><b>61 pull requests in review</b></summary>
+<summary><b>50 pull requests in review</b></summary>
 
 <br>
 
 - [hyperframes #9536](https://github.com/heygen-com/hyperframes/pull/9536) fix(cli): a render that stopped on an unreadable local video names the file
-- [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) fix(lint): duplicate_media_discovery_risk names the repeated source
 - [kumo #1003](https://github.com/cloudflare/kumo/pull/1003) fix(command-palette): keep the dialog open on Escape while an IME is composing
 - [pyhwp #250](https://github.com/mete0r/pyhwp/pull/250) requirements: declare six, imported by hwp5.dataio and hwp5.binmodel
 - [data-formulator #530](https://github.com/microsoft/data-formulator/pull/530) fix: leave Enter to an IME that is still composing in the agent chat inputs
@@ -284,7 +294,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [ragflow #22944](https://github.com/infiniflow/ragflow/pull/22944) fix(web): ignore the IME composition Enter in five more inputs
 - [vscode #350935](https://github.com/microsoft/vscode/pull/350935) Agent Customizations: leave Enter to an IME that is still composing
 - [table #248](https://github.com/gajus/table/pull/248) fix: keep decomposed (NFD) Hangul syllables whole and two columns wide
-- [hyperframes #8852](https://github.com/heygen-com/hyperframes/pull/8852) fix(cli): a cancelled render does not suggest --docker
 - [Ghost #33302](https://github.com/TryGhost/Ghost/pull/33302) 🐛 Fixed Japanese katakana in Admin headings turning into squared glyphs
 - [marktext #6140](https://github.com/marktext/marktext/pull/6140) fix(muya): check the cached caret before autoPair reads its offsets
 - [material-ui #49913](https://github.com/mui/material-ui/pull/49913) [l10n] Improve Korean (ko-KR) locale
@@ -296,7 +305,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [javascript #10976](https://github.com/clerk/javascript/pull/10976) chore(localizations): Fill in the missing Korean (ko-KR) translations
 - [naive-ui #8270](https://github.com/tusen-ai/naive-ui/pull/8270) fix(locale): translate weekPlaceholder in the Korean locale
 - [semi-design #4117](https://github.com/DouyinFE/semi-design/pull/4117) fix(locale): add missing Korean Upload crop text and fix wrong ko_KR strings
-- [hyperframes #8701](https://github.com/heygen-com/hyperframes/pull/8701) fix(producer): a local span render skips the Lambda plan cap
 - [hoppscotch #6829](https://github.com/hoppscotch/hoppscotch/pull/6829) chore(common): complete Korean (ko) translations
 - [DateTimeExtensions #290](https://github.com/joaomatossilva/DateTimeExtensions/pull/290) Fix ko-KR substitute holidays (Chuseok 2028 hang) and add Jeheonjeol
 - [Ghost #33258](https://github.com/TryGhost/Ghost/pull/33258) 🌐 Filled empty Korean (ko) translations
@@ -313,26 +321,18 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [awesome-claude-plugins #765](https://github.com/composio-community/awesome-claude-plugins/pull/765) Add brainres to Developer Productivity
 - [date-fns #4463](https://github.com/date-fns/date-fns/pull/4463) Fix ko locale long and full time formats pairing 오전/오후 with a 24-hour hour
 - [validator.js #2962](https://github.com/validatorjs/validator.js/pull/2962) fix(isPassportNumber): accept South Korea's next-generation passport numbers
-- [hyperframes #7705](https://github.com/heygen-com/hyperframes/pull/7705) fix(check): a nested line's words stay out of the line around it
 - [hyperframes #7703](https://github.com/heygen-com/hyperframes/pull/7703) fix(check): line_unread names the captions track that exempts a caption
 - [hyperframes #7701](https://github.com/heygen-com/hyperframes/pull/7701) fix(lint): keep separate count-up objects apart in the repeated fromTo check
-- [hyperframes #7698](https://github.com/heygen-com/hyperframes/pull/7698) fix(check): keep the outline a word inherits from its caption in contrast
-- [hyperframes #7696](https://github.com/heygen-com/hyperframes/pull/7696) fix(lint): warn when a video's slot outlasts its source
-- [hyperframes #7695](https://github.com/heygen-com/hyperframes/pull/7695) fix(cli): a low-disk render refusal names the extracted-frame cache and clean
-- [hyperframes #7694](https://github.com/heygen-com/hyperframes/pull/7694) docs: credit the OpenStreetMap and CARTO sources of the korea-map block asset
 - [hyperframes #7693](https://github.com/heygen-com/hyperframes/pull/7693) docs(skills): say a variable must be declared before data-var-* binds it
 - [hyperframes #7692](https://github.com/heygen-com/hyperframes/pull/7692) docs(skills): say a later fromTo needs immediateRender: false
-- [hyperframes #7691](https://github.com/heygen-com/hyperframes/pull/7691) fix(cli): say init's skills install is global and how to skip it
 - [hyperframes #7690](https://github.com/heygen-com/hyperframes/pull/7690) fix(registry): caption components group a replaced transcript instead of crashing
 - [learnharness #698](https://github.com/amosblomqvist/learnharness/pull/698) fix: leave Enter and Escape to an IME composition in rename and folder fields
-- [hermes-agent #153803](https://github.com/NousResearch/hermes-agent/pull/153803) fix(desktop): leave Enter and Escape to an IME composition in log and page search
 - [hermes-agent #153677](https://github.com/NousResearch/hermes-agent/pull/153677) fix(bot-mode): print a teammate's reply as text, not \uXXXX escapes
 - [hyperframes #7558](https://github.com/heygen-com/hyperframes/pull/7558) fix(registry): split typed and falling text by grapheme, not UTF-16 unit
 - [sveltejs/kit #17717](https://github.com/sveltejs/kit/pull/17717) fix: percent-encode non-ASCII characters in redirect locations
 - [hermes-agent #152042](https://github.com/NousResearch/hermes-agent/pull/152042) fix(kanban): leave Enter and Escape to an in-flight IME composition
 - [hermes-agent #152023](https://github.com/NousResearch/hermes-agent/pull/152023) fix(dashboard): leave Enter and Escape to an in-flight IME composition
 - [es-toolkit #2209](https://github.com/toss/es-toolkit/pull/2209) fix[compat/truncate]: count emoji sequences as one character like Lodash
-- [hyperframes #7449](https://github.com/heygen-com/hyperframes/pull/7449) fix(studio): leave Enter and Escape to an IME that is still composing
 - [hyperframes #7409](https://github.com/heygen-com/hyperframes/pull/7409) feat(check): warn when a line break cuts a Korean word in two
 - [awesome-claude-plugins #571](https://github.com/composio-community/awesome-claude-plugins/pull/571) Add wj-mods to Developer Productivity
 
@@ -365,7 +365,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>10 closed pull requests</b></summary>
+<summary><b>11 closed pull requests</b></summary>
 
 <br>
 
@@ -376,6 +376,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [hyperframes #7704](https://github.com/heygen-com/hyperframes/pull/7704) fix(check): time a line the next scene repeats in place as one line
 - [hyperframes #7688](https://github.com/heygen-com/hyperframes/pull/7688) fix(cli): doctor stops reporting a failure when only optional checks are missing
 - [Fuse #861](https://github.com/krisk/Fuse/pull/861) fix(diacritics): compose Hangul back after stripping, so Korean search keeps working
+- [hermes-agent #153803](https://github.com/NousResearch/hermes-agent/pull/153803) fix(desktop): leave Enter and Escape to an IME composition in log and page search
 - [hyperframes #7564](https://github.com/heygen-com/hyperframes/pull/7564) fix(cli): size exported caption cues by display width, so CJK cues fit like Latin ones
 - [hyperframes #7559](https://github.com/heygen-com/hyperframes/pull/7559) fix(cli): refuse SRT and VTT files that are not UTF-8 instead of importing mojibake
 - [hermes-agent #152043](https://github.com/NousResearch/hermes-agent/pull/152043) fix(a2a): reject a non-ASCII bearer token with 401 instead of crashing
@@ -406,7 +407,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,635 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,680 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year, and it's only November.</b>
 </td></tr>
 </table>
@@ -443,5 +444,5 @@ TypeScript · Next.js · React · Capacitor · Python · Rust · Flutter · Supa
   <img src="https://raw.githubusercontent.com/wonjangcloud9/wonjangcloud9/output/snake-light.svg" alt="A snake eating my contribution graph">
 </picture>
 
-<sub>198 of my 361 repos are private because they hold keys or personal data. The numbers above include private commits.</sub>
+<sub>199 of my 362 repos are private because they hold keys or personal data. The numbers above include private commits.</sub>
 </div>

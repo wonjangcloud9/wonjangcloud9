@@ -108,8 +108,8 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-236f2e7a83.svg">
-  <img src="./assets/dashboard-light-236f2e7a83.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-a16148b8b2.svg">
+  <img src="./assets/dashboard-light-a16148b8b2.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
 </picture>
 </div>
 
@@ -119,11 +119,11 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <br>
 
-쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 63곳에 PR 132개와 이슈 18개를 냈고, 그중 61개가 머지됐습니다.
+쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 63곳에 PR 133개와 이슈 18개를 냈고, 그중 72개가 머지됐습니다.
 
 | 프로젝트 | 어떤 저장소인가 | 낸 것 |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 96k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;38<br>머지&nbsp;16<br>이슈&nbsp;8 |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 97k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;39<br>머지&nbsp;27<br>이슈&nbsp;8 |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI의 고급 React 컴포넌트 모음 (데이터 그리드·날짜 선택기·차트) | PR&nbsp;5<br>머지&nbsp;5 |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 라이브러리 (TypeScript) | PR&nbsp;3<br>머지&nbsp;3 |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | 테스트용 가짜 데이터를 여러 언어로 만들어 주는 Python 라이브러리 | PR&nbsp;3<br>머지&nbsp;3 |
@@ -149,7 +149,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[countries](https://github.com/countries/countries)**<br><sub>★ 2.4k</sub> | 나라마다 국가 코드·통화·전화번호 규칙 같은 정보를 담은 라이브러리 (Ruby) | PR&nbsp;2<br>머지&nbsp;1 |
 | **[Nager.Date](https://github.com/nager/Nager.Date)**<br><sub>★ 1.4k</sub> | 200여 나라의 공휴일을 알려 주는 .NET 라이브러리·REST API (C#) | PR&nbsp;2<br>머지&nbsp;1 |
 | **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 405</sub> | 날짜 라이브러리 Carbon에 영업일·공휴일 계산을 더해 주는 PHP 확장 | PR&nbsp;2<br>머지&nbsp;1 |
-| **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 120k</sub> | 웹 3D 그래픽 라이브러리 three.js와 그 에디터 (JavaScript) | PR&nbsp;1<br>머지&nbsp;1 |
+| **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 121k</sub> | 웹 3D 그래픽 라이브러리 three.js와 그 에디터 (JavaScript) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 32k</sub> | PHP 웹 프레임워크 Symfony와 그 컴포넌트 (PHP) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | 모바일 웹용 React UI 라이브러리 Ant Design Mobile (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | 세계 나라 정보(이름·수도·통화·번역)를 JSON·CSV·XML·YAML로 담은 데이터 모음 | PR&nbsp;1<br>머지&nbsp;1 |
@@ -191,7 +191,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.5k</sub> | Nuxt·unjs 쪽에서 쓰는 가벼운 CLI 만들기 라이브러리. 옵션 해석과 도움말을 만들어 줍니다 (TypeScript) | PR&nbsp;1 |
 | **[table](https://github.com/gajus/table)**<br><sub>★ 981</sub> | 터미널에 표를 그려 주는 Node.js 라이브러리. 주간 다운로드 수천만 회 | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 903</sub> | 나라별 공휴일과 영업일을 계산하는 .NET 라이브러리 (C#) | PR&nbsp;1 |
-| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 613</sub> | 세금번호·IBAN·주민번호 같은 나라별 번호 수백 가지를 검증하는 파이썬 라이브러리 | PR&nbsp;1 |
+| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 614</sub> | 세금번호·IBAN·주민번호 같은 나라별 번호 수백 가지를 검증하는 파이썬 라이브러리 | PR&nbsp;1 |
 | **[pyhwp](https://github.com/mete0r/pyhwp)**<br><sub>★ 302</sub> | 한컴 한글(HWP v5) 문서를 읽어 텍스트·HTML·ODT로 바꾸는 파이썬 라이브러리·명령줄 도구 (Python) | PR&nbsp;1 |
 | **[Themes](https://github.com/TryGhost/Themes)**<br><sub>★ 96</sub> | Ghost 공식 테마 모음과 테마 번역 (Handlebars) | PR&nbsp;1 |
 
@@ -199,17 +199,19 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 **최근 머지된 것**
 
+- [hyperframes #9542](https://github.com/heygen-com/hyperframes/pull/9542) AWS 렌더 전 점검에서 크롬이 없는데도 네 번까지 재시도하던 것을 바로 멈추고, 점검 시간도 비용에 넣습니다
+- [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) 중복 미디어 경고가 어떤 파일인지 메시지에 적어 줍니다
 - [ant-design-mobile #7093](https://github.com/ant-design/ant-design-mobile/pull/7093) 한국어에 빠져 있던 달력 문구 등 7개 추가, 뜻이 다른 문구와 폼 오류 메시지의 조사 바로잡기
 - [humanize #528](https://github.com/python-humanize/humanize/pull/528) 한국어인데 '2.0 milliard', '3rd'처럼 프랑스어·영어로 나오던 숫자와 서수를 '십억', '3번째'로
 - [tdesign-common #2804](https://github.com/Tencent/tdesign-common/pull/2804) '확신하는'(확인), '하나,둘,셋'(요일)처럼 기계번역으로 틀린 한국어 문구 106줄 바로잡기
-- [symfony #68554](https://github.com/symfony/symfony/pull/68554) 한국어 번역이 아예 없던 폼·보안·검증 메시지 215개 추가
-- [date-holidays #736](https://github.com/commenthol/date-holidays/pull/736) 2018년부터 공식 이름이 바뀐 부처님오신날이 석가탄신일로 나오던 것
 
 <details>
-<summary><b>그 전에 머지된 PR 56개</b></summary>
+<summary><b>그 전에 머지된 PR 67개</b></summary>
 
 <br>
 
+- [symfony #68554](https://github.com/symfony/symfony/pull/68554) 한국어 번역이 아예 없던 폼·보안·검증 메시지 215개 추가
+- [date-holidays #736](https://github.com/commenthol/date-holidays/pull/736) 2018년부터 공식 이름이 바뀐 부처님오신날이 석가탄신일로 나오던 것
 - [mimesis #1770](https://github.com/lk-geimfari/mimesis/pull/1770) 한국어 자모에 빠져 있던 모음 10개 추가, 가짜 전화번호를 010 휴대전화 형식으로
 - [definitions #414](https://github.com/holidays/definitions/pull/414) 2008년 전에는 공휴일이던 제헌절, 2018년부터 이름이 바뀐 부처님오신날 반영
 - [Nager.Date #1222](https://github.com/nager/Nager.Date/pull/1222) 윤달이 있는 해에 한국·중국·홍콩 음력 공휴일이 한 달 일찍 나오던 것
@@ -224,12 +226,14 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [thinkrail #1546](https://github.com/JetBrains/thinkrail/pull/1546) 새로 생긴 최근 작업공간 전환기 문구 6개 한국어 번역
 - [filament #21189](https://github.com/filamentphp/filament/pull/21189) 그사이 새로 생긴 문구 3개 한국어 번역
 - [match-sorter #174](https://github.com/kentcdodds/match-sorter/pull/174) 맥 파일명처럼 자모가 분리된(NFD) 한글을 일반 입력으로 검색하면 안 나오던 것 수정
+- [hyperframes #8852](https://github.com/heygen-com/hyperframes/pull/8852) 렌더를 직접 취소했는데도 "Try --docker" 안내가 뜨던 것 수정
 - [country-region-data #173](https://github.com/country-regions/country-region-data/pull/173) 강원도를 ISO 3166-2 이름(강원특별자치도)으로 갱신
 - [addressing #256](https://github.com/commerceguys/addressing/pull/256) 강원특별자치도·전북특별자치도 이름 반영, 군위군을 경북에서 대구로 이동
 - [datafaker #1995](https://github.com/datafaker-net/datafaker/pull/1995) 전남·광주 통합(전남광주)과 실제 우편번호 앞자리 반영
 - [ant-design #59982](https://github.com/ant-design/ant-design/pull/59982) 폼 검증 문구 21개의 어순·조사 수정 ("3이어야 합니다 이름" → "이름은(는) 3개여야 합니다")
 - [thinkrail #1475](https://github.com/JetBrains/thinkrail/pull/1475) 한국어 번역 추가 (3,034개), 설정의 언어 목록에 한국어가 생깁니다
 - [three.js #35694](https://github.com/mrdoob/three.js/pull/35694) three.js 에디터에서 한국어만 영어로 남아 있던 14개 번역
+- [hyperframes #8701](https://github.com/heygen-com/hyperframes/pull/8701) 구간 렌더(--start/--end)에 Lambda용 2GB 제한이 걸리던 것 해제
 - [squire #132](https://github.com/squirephp/squire/pull/132) 강원특별자치도 이름 반영, 빠져 있던 세종 추가
 - [ant-design #59978](https://github.com/ant-design/ant-design/pull/59978) 입력창 지우기 버튼과 OTP 칸 라벨의 한국어 추가
 - [ragflow #22696](https://github.com/infiniflow/ragflow/pull/22696) 한국어 화면에 영어로 나오던 문구 1,123개를 번역하고, 더는 안 쓰는 키 29개 정리
@@ -261,21 +265,27 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [hyperframes #7804](https://github.com/heygen-com/hyperframes/pull/7804) 한글이나 러시아어 자막에서도 강조색과 이모지가 붙습니다
 - [hyperframes #7803](https://github.com/heygen-com/hyperframes/pull/7803) 렌더가 실패하면 멈춘 일꾼 목록 대신 진짜 원인만 보여 줍니다
 - [hyperframes #7752](https://github.com/heygen-com/hyperframes/pull/7752) 경고인데 오류 표시(✗)로 나오던 것, 어떤 글자인지도 같이 보여 주게
+- [hyperframes #7705](https://github.com/heygen-com/hyperframes/pull/7705) 문장 안에 든 다른 문장의 글자를 섞어 세던 것
 - [hyperframes #7700](https://github.com/heygen-com/hyperframes/pull/7700) 소리 겹침 경고가 무슨 뜻인지 알 수 있게
 - [hyperframes #7699](https://github.com/heygen-com/hyperframes/pull/7699) 색 보정한 영상의 경고가 내가 붙인 이름으로 나오게
+- [hyperframes #7698](https://github.com/heygen-com/hyperframes/pull/7698) 글자 테두리가 있으면 '잘 안 보인다'고 잘못 경고하던 것
 - [hyperframes #7697](https://github.com/heygen-com/hyperframes/pull/7697) 렌더를 시작할 때 실제로 쓰는 화질 설정을 보여 주게
+- [hyperframes #7696](https://github.com/heygen-com/hyperframes/pull/7696) 영상 칸이 원본 영상보다 길면 미리 경고하게
+- [hyperframes #7695](https://github.com/heygen-com/hyperframes/pull/7695) 디스크가 모자라 렌더를 못 할 때 무엇을 지우면 되는지 알려 주게
+- [hyperframes #7694](https://github.com/heygen-com/hyperframes/pull/7694) 한국 지도 블록에 빠져 있던 지도 출처(OpenStreetMap·CARTO) 표기
+- [hyperframes #7691](https://github.com/heygen-com/hyperframes/pull/7691) 새 프로젝트를 만들 때 스킬이 컴퓨터 전체에 깔린다는 것과 건너뛰는 법을 알려 주게
 - [hyperframes #7689](https://github.com/heygen-com/hyperframes/pull/7689) 없어진 스킬을 찾다가 빌드가 멈추던 것
 - [hyperframes #7608](https://github.com/heygen-com/hyperframes/pull/7608) 띄어쓰기 있는 폴더 이름도 안내된 `cd` 명령 그대로 되게
+- [hyperframes #7449](https://github.com/heygen-com/hyperframes/pull/7449) 스튜디오에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 
 </details>
 
 <details>
-<summary><b>리뷰를 기다리는 PR 61개</b></summary>
+<summary><b>리뷰를 기다리는 PR 50개</b></summary>
 
 <br>
 
 - [hyperframes #9536](https://github.com/heygen-com/hyperframes/pull/9536) 깨진 영상 때문에 렌더가 멈추면 Docker 대신 그 파일 이름과 확인 방법을 알려 줍니다
-- [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) 중복 미디어 경고가 어떤 파일인지 메시지에 적어 줍니다
 - [kumo #1003](https://github.com/cloudflare/kumo/pull/1003) 명령 팔레트에서 한글·일본어 조합 중 Esc를 눌러도 창과 입력이 날아가지 않게
 - [pyhwp #250](https://github.com/mete0r/pyhwp/pull/250) 한글(HWP) 변환 도구를 새로 깔면 six가 없어 바로 멈추던 문제를 의존성에 넣어 고침
 - [data-formulator #530](https://github.com/microsoft/data-formulator/pull/530) 에이전트 채팅에서 한글 조합 중 Enter를 누르면 쓰다 만 메시지가 전송되던 것 수정
@@ -284,7 +294,6 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [ragflow #22944](https://github.com/infiniflow/ragflow/pull/22944) 태그·검색·이름 입력 5곳에서 한글 조합 중 Enter를 누르면 쓰다 만 글자가 확정되던 것 수정
 - [vscode #350935](https://github.com/microsoft/vscode/pull/350935) 에이전트 설정 시작 화면에서 한글 조합 중 Enter를 누르면 쓰다 만 프롬프트가 전송되던 것 수정
 - [table #248](https://github.com/gajus/table/pull/248) 맥 파일명처럼 자모가 분리된(NFD) 한글이 음절 중간에서 줄바꿈되고 폭이 두 배로 잡히던 것 수정
-- [hyperframes #8852](https://github.com/heygen-com/hyperframes/pull/8852) 렌더를 직접 취소했는데도 "Try --docker" 안내가 뜨던 것 수정
 - [Ghost #33302](https://github.com/TryGhost/Ghost/pull/33302) 관리자 화면 제목에서 일본어 가타카나가 작은 합자 글리프로 바뀌어 보이던 것 수정
 - [marktext #6140](https://github.com/marktext/marktext/pull/6140) IME로 글자를 확정할 때 커서 정보가 비어 있으면 앱이 오류를 내고 입력이 사라지던 것 수정
 - [material-ui #49913](https://github.com/mui/material-ui/pull/49913) 별점·페이지 이동 한국어 문구 수정 ('빈 텍스트' → '평점 없음', '3 번째 페이지' → '3페이지')
@@ -296,7 +305,6 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [javascript #10976](https://github.com/clerk/javascript/pull/10976) 비어 있던 한국어 번역 736개 채움 (SSO 설정, 결제, MFA, 오류 메시지)
 - [naive-ui #8270](https://github.com/tusen-ai/naive-ui/pull/8270) 주 선택 칸의 영어 "Select Week"를 한국어로
 - [semi-design #4117](https://github.com/DouyinFE/semi-design/pull/4117) 업로드 자르기 창이 중국어로 뜨던 것과 AM이 '아침', Expand가 '배포'로 나오던 오역 11개 수정
-- [hyperframes #8701](https://github.com/heygen-com/hyperframes/pull/8701) 구간 렌더(--start/--end)에 Lambda용 2GB 제한이 걸리던 것 해제
 - [hoppscotch #6829](https://github.com/hoppscotch/hoppscotch/pull/6829) 한국어 번역 완성: 빠진 키 1,270개 + 영어로 남은 354개
 - [DateTimeExtensions #290](https://github.com/joaomatossilva/DateTimeExtensions/pull/290) 2028년 추석이 개천절과 겹치면 멈추던 버그, 대체공휴일 확대, 제헌절 추가
 - [Ghost #33258](https://github.com/TryGhost/Ghost/pull/33258) 비어 있던 한국어 100개 채움 (멤버십 선물하기 흐름)
@@ -313,26 +321,18 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [awesome-claude-plugins #765](https://github.com/composio-community/awesome-claude-plugins/pull/765) 개발 생산성 목록에 brainres 플러그인을 추가합니다
 - [date-fns #4463](https://github.com/date-fns/date-fns/pull/4463) 한국어 시간이 '오후 14:07'로 나오던 것을 '오후 2:07'로 고쳤습니다
 - [validator.js #2962](https://github.com/validatorjs/validator.js/pull/2962) 한국의 새 여권번호를 '틀린 번호'라고 하던 것
-- [hyperframes #7705](https://github.com/heygen-com/hyperframes/pull/7705) 문장 안에 든 다른 문장의 글자를 섞어 세던 것
 - [hyperframes #7703](https://github.com/heygen-com/hyperframes/pull/7703) '자막을 읽을 시간이 없다'는 경고에 예외로 두는 방법을 알려 주게
 - [hyperframes #7701](https://github.com/heygen-com/hyperframes/pull/7701) 서로 다른 숫자 올라가기 효과를 같은 것으로 착각하던 것
-- [hyperframes #7698](https://github.com/heygen-com/hyperframes/pull/7698) 글자 테두리가 있으면 '잘 안 보인다'고 잘못 경고하던 것
-- [hyperframes #7696](https://github.com/heygen-com/hyperframes/pull/7696) 영상 칸이 원본 영상보다 길면 미리 경고하게
-- [hyperframes #7695](https://github.com/heygen-com/hyperframes/pull/7695) 디스크가 모자라 렌더를 못 할 때 무엇을 지우면 되는지 알려 주게
-- [hyperframes #7694](https://github.com/heygen-com/hyperframes/pull/7694) 한국 지도 블록에 빠져 있던 지도 출처(OpenStreetMap·CARTO) 표기
 - [hyperframes #7693](https://github.com/heygen-com/hyperframes/pull/7693) 문서: 변수는 먼저 선언해야 화면에 붙는다는 것
 - [hyperframes #7692](https://github.com/heygen-com/hyperframes/pull/7692) 문서: 같은 요소를 두 번 움직일 때 필요한 설정 한 줄
-- [hyperframes #7691](https://github.com/heygen-com/hyperframes/pull/7691) 새 프로젝트를 만들 때 스킬이 컴퓨터 전체에 깔린다는 것과 건너뛰는 법을 알려 주게
 - [hyperframes #7690](https://github.com/heygen-com/hyperframes/pull/7690) 자막 컴포넌트에 내 대본을 넣으면 죽던 것
 - [learnharness #698](https://github.com/amosblomqvist/learnharness/pull/698) 이름 바꾸기·폴더 입력칸에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
-- [hermes-agent #153803](https://github.com/NousResearch/hermes-agent/pull/153803) 로그·페이지 검색창에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 - [hermes-agent #153677](https://github.com/NousResearch/hermes-agent/pull/153677) 팀원 답장의 한글이 `\uXXXX`로 깨져 나오던 것
 - [hyperframes #7558](https://github.com/heygen-com/hyperframes/pull/7558) 타이핑·떨어지는 글자 효과에서 이모지와 한글이 깨지지 않게
 - [sveltejs/kit #17717](https://github.com/sveltejs/kit/pull/17717) 이동할 주소에 한글이 있으면 깨지던 것
 - [hermes-agent #152042](https://github.com/NousResearch/hermes-agent/pull/152042) 칸반에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 - [hermes-agent #152023](https://github.com/NousResearch/hermes-agent/pull/152023) 대시보드에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 - [es-toolkit #2209](https://github.com/toss/es-toolkit/pull/2209) 글자 수를 자를 때 가족 이모지 같은 묶음 이모지를 한 글자로 세게
-- [hyperframes #7449](https://github.com/heygen-com/hyperframes/pull/7449) 스튜디오에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 - [hyperframes #7409](https://github.com/heygen-com/hyperframes/pull/7409) 한국어 단어 한가운데서 줄이 끊기면 경고해 줍니다
 - [awesome-claude-plugins #571](https://github.com/composio-community/awesome-claude-plugins/pull/571) 제가 만든 wj-mods를 플러그인 목록에 추가
 
@@ -365,7 +365,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>닫힌 PR 10개</b></summary>
+<summary><b>닫힌 PR 11개</b></summary>
 
 <br>
 
@@ -376,6 +376,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [hyperframes #7704](https://github.com/heygen-com/hyperframes/pull/7704) 다음 장면까지 이어지는 문장을 한 문장으로 재게
 - [hyperframes #7688](https://github.com/heygen-com/hyperframes/pull/7688) 점검 명령이 선택 항목만 없을 때는 '실패'라고 하지 않게
 - [Fuse #861](https://github.com/krisk/Fuse/pull/861) 악센트 무시 옵션을 켜면 한글 검색이 안 되던 것
+- [hermes-agent #153803](https://github.com/NousResearch/hermes-agent/pull/153803) 로그·페이지 검색창에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 - [hyperframes #7564](https://github.com/heygen-com/hyperframes/pull/7564) 내보낸 자막 한 줄 길이를 화면 폭으로 재서, 한글도 영어처럼 딱 맞게
 - [hyperframes #7559](https://github.com/heygen-com/hyperframes/pull/7559) UTF-8이 아닌 자막 파일은 깨진 글자로 들여오지 않고 거절하게
 - [hermes-agent #152043](https://github.com/NousResearch/hermes-agent/pull/152043) 토큰에 한글이 들어오면 서버가 죽던 것을 정상 거절로
@@ -406,7 +407,7 @@ LangChain·RAG로 LLM을 처음 제품에 붙였습니다.
 <tr><td align="center"><b>2025</b><br><sub>레포 45</sub><br><sub>커밋 852</sub></td><td>
 건강·운동 앱을 다섯 개 만들었습니다. 후반엔 에이전트를 직접 짜기 시작했습니다.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>레포 52</sub><br><sub>커밋 5,635</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>레포 52</sub><br><sub>커밋 5,680</sub></td><td>
 에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋, 아직 11월입니다.</b>
 </td></tr>
 </table>
@@ -443,5 +444,5 @@ TypeScript · Next.js · React · Capacitor · Python · Rust · Flutter · Supa
   <img src="https://raw.githubusercontent.com/wonjangcloud9/wonjangcloud9/output/snake-light.svg" alt="잔디를 먹어치우는 뱀">
 </picture>
 
-<sub>레포 361개 중 198개는 비공개입니다. 키나 개인 데이터가 들어 있어서요. 위 숫자는 비공개 커밋을 포함합니다.</sub>
+<sub>레포 362개 중 199개는 비공개입니다. 키나 개인 데이터가 들어 있어서요. 위 숫자는 비공개 커밋을 포함합니다.</sub>
 </div>
