@@ -250,5 +250,9 @@
   "rolldown/rolldown": {
     "ko": "Rust로 만든 자바스크립트 번들러. Vite 8의 기본 번들러입니다 (Rust·TypeScript)",
     "en": "JavaScript bundler written in Rust, the default bundler of Vite 8 (Rust, TypeScript)"
+  },
+  "CarbonPHP/carbon": {
+    "ko": "PHP 날짜·시간 라이브러리. Laravel이 기본으로 쓰고, '3분 전' 같은 표현을 여러 언어로 만들어 줍니다 (PHP)",
+    "en": "Date and time library for PHP, the one Laravel ships with. Prints phrases like '3 minutes ago' in many languages (PHP)"
   }
 }

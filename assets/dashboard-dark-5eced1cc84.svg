@@ -16,16 +16,16 @@
   <rect x="0.5" y="0.5" width="879" height="742" rx="16" fill="#0d1117" stroke="#2a3038"/>
 
   <text x="48" y="52" class="h1">원장 실험실 · WONJANG LAB</text>
-  <text x="832" y="50" class="live" text-anchor="end">2026-12-07 기준</text>
+  <text x="832" y="50" class="live" text-anchor="end">2026-12-09 기준</text>
   <line x1="48" y1="76" x2="832" y2="76" stroke="#2a3038"/>
 
   <text x="48" y="134" class="big">362</text>
   <text x="48" y="157" class="cap">레포 · 공개 163</text>
-  <text x="182" y="134" class="big">11,307</text>
+  <text x="182" y="134" class="big">11,341</text>
   <text x="182" y="157" class="cap">커밋 · 비공개 포함</text>
-  <text x="316" y="134" class="big" fill="#D97757">5,680</text>
+  <text x="316" y="134" class="big" fill="#D97757">5,714</text>
   <text x="316" y="157" class="cap">올해 커밋</text>
-  <text x="450" y="134" class="big" fill="#3fb950">38</text>
+  <text x="450" y="134" class="big" fill="#3fb950">40</text>
   <text x="450" y="157" class="cap">연속 기록 · 일</text>
 
   <text x="596" y="104" class="sec">연도별 커밋</text>
@@ -146,17 +146,17 @@
     <text x="656" y="541.5" class="rowsub">2023년부터</text>
 
   <line x1="48" y1="572" x2="832" y2="572" stroke="#2a3038"/>
-  <text x="48" y="600" class="sec">오픈소스에 보탠 것 · 남의 저장소 63곳</text>
-  <text x="48" y="650" class="big">133</text>
-  <text x="48" y="673" class="cap">보낸 PR · 리뷰 대기 50</text>
-  <text x="182" y="650" class="big" fill="#3fb950">72</text>
+  <text x="48" y="600" class="sec">오픈소스에 보탠 것 · 남의 저장소 64곳</text>
+  <text x="48" y="650" class="big">137</text>
+  <text x="48" y="673" class="cap">보낸 PR · 리뷰 대기 51</text>
+  <text x="182" y="650" class="big" fill="#3fb950">74</text>
   <text x="182" y="673" class="cap">머지된 PR</text>
   <text x="316" y="650" class="big">18</text>
   <text x="316" y="673" class="cap">알린 문제</text>
   
     <text x="450" y="628" class="rowlbl">hyperframes</text>
-    <text x="620" y="628" class="rowsub">★ 97k</text>
-    <text x="832" y="628" class="rowsub" text-anchor="end">PR 39 · 머지 27 · 이슈 8</text>
+    <text x="620" y="628" class="rowsub">★ 98k</text>
+    <text x="832" y="628" class="rowsub" text-anchor="end">PR 42 · 머지 27 · 이슈 8</text>
     <text x="450" y="650" class="rowlbl">mui-x</text>
     <text x="620" y="650" class="rowsub">★ 5.9k</text>
     <text x="832" y="650" class="rowsub" text-anchor="end">PR 5 · 머지 5</text>
