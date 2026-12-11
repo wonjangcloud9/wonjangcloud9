@@ -258,5 +258,13 @@
   "ccplugins/awesome-claude-code-plugins": {
     "ko": "Claude Code 플러그인 큐레이션 목록. 슬래시 커맨드·서브에이전트·MCP 서버·훅을 모아 둡니다 (Markdown)",
     "en": "Curated list of Claude Code plugins: slash commands, subagents, MCP servers and hooks (Markdown)"
+  },
+  "google/adk-web": {
+    "ko": "구글 에이전트 개발 키트(ADK)로 만든 에이전트를 브라우저에서 대화·평가·디버깅하는 개발 UI (Angular·TypeScript)",
+    "en": "Google's developer UI for chatting with, evaluating and debugging agents built with the Agent Development Kit (Angular, TypeScript)"
+  },
+  "meta/lexical": {
+    "ko": "메타가 만든 웹 텍스트 에디터 프레임워크. 확장 가능한 리치 텍스트 편집기를 만듭니다 (TypeScript)",
+    "en": "Meta's extensible text editor framework for the web (TypeScript)"
   }
 }

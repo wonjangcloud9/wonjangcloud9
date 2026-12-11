@@ -108,8 +108,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-1b80fdb81e.svg">
-  <img src="./assets/dashboard-light-1b80fdb81e.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-807c317bd7.svg">
+  <img src="./assets/dashboard-light-807c317bd7.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -119,19 +119,19 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 138 pull requests and 18 issues across 65 projects, 77 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 143 pull requests and 18 issues across 67 projects, 77 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
 | **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 99k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;42<br>28&nbsp;merged<br>8&nbsp;issues |
-| **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI's advanced React components (Data Grid, Date Pickers, Charts) | PR&nbsp;5<br>5&nbsp;merged |
+| **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI's advanced React components (Data Grid, Date Pickers, Charts) | PR&nbsp;6<br>5&nbsp;merged |
+| **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | Python library that generates fake test data in many locales | PR&nbsp;4<br>3&nbsp;merged |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | Generates fake test data such as names, addresses and phone numbers, per locale (TypeScript) | PR&nbsp;3<br>3&nbsp;merged |
-| **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | Python library that generates fake test data in many locales | PR&nbsp;3<br>3&nbsp;merged |
 | **[ragflow](https://github.com/infiniflow/ragflow)**<br><sub>★ 95k</sub> | RAG engine that answers from your documents with citations, grown into context infrastructure for agents (Go, TypeScript) | PR&nbsp;3<br>2&nbsp;merged |
 | **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 412</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>2&nbsp;merged |
 
 <details>
-<summary><b>59 more projects</b></summary>
+<summary><b>61 more projects</b></summary>
 
 <br>
 
@@ -147,11 +147,11 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 405</sub> | PHP extension that adds business-day and holiday calculations to the Carbon date library | PR&nbsp;2<br>2&nbsp;merged |
 | **[definitions](https://github.com/holidays/definitions)**<br><sub>★ 118</sub> | Per-country public holiday definitions in YAML, the data behind the Ruby holidays gem | PR&nbsp;2<br>2&nbsp;merged |
 | **[element-plus](https://github.com/element-plus/element-plus)**<br><sub>★ 28k</sub> | UI component library for Vue 3 (TypeScript) | PR&nbsp;2<br>1&nbsp;merged |
+| **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | Microsoft's AI-powered tool for connecting, exploring and visualizing data (Python, TypeScript) | PR&nbsp;2<br>1&nbsp;merged |
 | **[countries](https://github.com/countries/countries)**<br><sub>★ 2.4k</sub> | Ruby library with ISO country data: codes, currencies and phone number rules (Ruby) | PR&nbsp;2<br>1&nbsp;merged |
 | **[Nager.Date](https://github.com/nager/Nager.Date)**<br><sub>★ 1.4k</sub> | Public holidays for 200+ countries as a .NET library and REST API (C#) | PR&nbsp;2<br>1&nbsp;merged |
 | **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 121k</sub> | three.js, the 3D graphics library for the web, and its editor (JavaScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 32k</sub> | Symfony, the PHP web framework and its components (PHP) | PR&nbsp;1<br>1&nbsp;merged |
-| **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | Microsoft's AI-powered tool for connecting, exploring and visualizing data (Python, TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | Ant Design Mobile, the React UI library for mobile web (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | World countries data (names, capitals, currencies, translations) in JSON, CSV, XML and YAML | PR&nbsp;1<br>1&nbsp;merged |
 | **[kumo](https://github.com/cloudflare/kumo)**<br><sub>★ 4.4k</sub> | Cloudflare's React component library used in its dashboard, built on Base UI and Tailwind (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
@@ -178,6 +178,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[colinhacks/zod](https://github.com/colinhacks/zod)**<br><sub>★ 45k</sub> | TypeScript-first schema validation library, with translated error-message locales | 1&nbsp;issue |
 | **[date-fns](https://github.com/date-fns/date-fns)**<br><sub>★ 37k</sub> | Date utility library: arithmetic, formatting and parsing, with locales (TypeScript) | PR&nbsp;1 |
 | **[plyr](https://github.com/sampotts/plyr)**<br><sub>★ 30k</sub> | HTML5, YouTube and Vimeo media player (JavaScript) | 1&nbsp;issue |
+| **[lexical](https://github.com/meta/lexical)**<br><sub>★ 24k</sub> | Meta's extensible text editor framework for the web (TypeScript) | PR&nbsp;1 |
 | **[xterm.js](https://github.com/xtermjs/xterm.js)**<br><sub>★ 21k</sub> | Web terminal library behind the terminals in VS Code, Cursor and other apps (TypeScript) | PR&nbsp;1 |
 | **[sveltejs/kit](https://github.com/sveltejs/kit)**<br><sub>★ 21k</sub> | Svelte's full-stack web framework: routing, SSR, redirects | PR&nbsp;1 |
 | **[Fuse](https://github.com/krisk/Fuse)**<br><sub>★ 21k</sub> | Lightweight fuzzy-search library (JavaScript) | PR&nbsp;1 |
@@ -190,6 +191,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[Spoolman](https://github.com/Donkie/Spoolman)**<br><sub>★ 3.2k</sub> | Self-hosted inventory tracker for 3D-printer filament spools (Python) | PR&nbsp;1 |
 | **[javascript](https://github.com/clerk/javascript)**<br><sub>★ 1.8k</sub> | JavaScript SDKs and UI for Clerk, the auth and user-management service (TypeScript) | PR&nbsp;1 |
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.5k</sub> | Lightweight CLI builder from unjs (Nuxt ecosystem): argument parsing and usage text (TypeScript) | PR&nbsp;1 |
+| **[adk-web](https://github.com/google/adk-web)**<br><sub>★ 1.1k</sub> | Google's developer UI for chatting with, evaluating and debugging agents built with the Agent Development Kit (Angular, TypeScript) | PR&nbsp;1 |
 | **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.0k</sub> | Curated list of Claude Code plugins: slash commands, subagents, MCP servers and hooks (Markdown) | PR&nbsp;1 |
 | **[table](https://github.com/gajus/table)**<br><sub>★ 981</sub> | Node.js library that draws text tables in the terminal, with tens of millions of weekly downloads | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 903</sub> | .NET library for per-country holidays and working days (C#) | PR&nbsp;1 |
@@ -288,10 +290,15 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>48 pull requests in review</b></summary>
+<summary><b>53 pull requests in review</b></summary>
 
 <br>
 
+- [mui-x #24494](https://github.com/mui/mui-x/pull/24494) [tree view] Ignore the Enter and Escape of an IME composition while editing a label
+- [lexical #10091](https://github.com/meta/lexical/pull/10091) [lexical-playground] Bug Fix: Leave Enter and Escape to an IME in the find and replace panel
+- [data-formulator #538](https://github.com/microsoft/data-formulator/pull/538) fix: leave Enter and Escape to an IME in rename and file name fields
+- [mimesis #1774](https://github.com/lk-geimfari/mimesis/pull/1774) fix(ko): replace renamed and nonexistent bank names
+- [adk-web #572](https://github.com/google/adk-web/pull/572) fix: ignore Enter and Escape during IME composition in inline edits
 - [hyperframes #9762](https://github.com/heygen-com/hyperframes/pull/9762) fix(cli): size exported caption cues by display width, so CJK cues fit like Latin ones
 - [hyperframes #9761](https://github.com/heygen-com/hyperframes/pull/9761) fix(cli): refuse SRT and VTT files that are not UTF-8 instead of importing mojibake
 - [hyperframes #9760](https://github.com/heygen-com/hyperframes/pull/9760) fix(cli): a render cancelled by its launcher's exit says how to detach it
@@ -414,7 +421,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,765 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>52 repos</sub><br><sub>5,768 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year, and it's only November.</b>
 </td></tr>
 </table>

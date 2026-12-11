@@ -154,5 +154,10 @@
   "heygen-com/hyperframes#9761": "UTF-8이 아닌 자막 파일은 깨진 글자로 들여오지 않고 거절하게 (#7559가 기한이 지나 닫혀 다시 올림)",
   "heygen-com/hyperframes#9762": "내보낸 자막 한 줄 길이를 화면 폭으로 재서, 한글도 영어처럼 딱 맞게 (#7564가 기한이 지나 닫혀 다시 올림)",
   "CarbonPHP/carbon#188": "한국어로 '2초 millisecond', 'Period_recurrences'처럼 영어 키가 그대로 나오던 밀리초·그저께·모레·기간 문장을 채움",
-  "ccplugins/awesome-claude-code-plugins#732": "직접 만든 Claude Code 모드 모음(wj-mods)을 외부 마켓플레이스 표에 추가"
+  "ccplugins/awesome-claude-code-plugins#732": "직접 만든 Claude Code 모드 모음(wj-mods)을 외부 마켓플레이스 표에 추가",
+  "mui/mui-x#24494": "트리 뷰 항목 이름을 고치다가 한글·일본어 조합 중 Enter·Esc를 누르면 저장되거나 취소되던 것",
+  "meta/lexical#10091": "찾기·바꾸기 창에서 조합 중 Enter를 누르면 다음 결과로 넘어가고 Esc를 누르면 창이 닫히던 것",
+  "microsoft/data-formulator#538": "세션·캔버스·테이블·파일 이름을 바꿀 때 조합 중 Enter·Esc에 쓰다 만 이름이 저장되거나 취소되던 것",
+  "lk-geimfari/mimesis#1774": "한국 은행 목록에서 대구은행·하나SK카드를 지금 이름으로 바꾸고, 없는 '축협은행' 대신 NH농협은행, 토스뱅크 추가",
+  "google/adk-web#572": "세션 이름·사용자 ID 편집과 평가 메시지 편집에서 조합 중 Enter·Esc에 저장되거나 취소되던 것"
 }
