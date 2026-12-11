@@ -153,5 +153,6 @@
   "heygen-com/hyperframes#9760": "렌더를 띄운 프로세스가 끝나서 렌더가 취소되면, 왜 멈췄는지와 계속 돌리는 방법을 알려 줍니다",
   "heygen-com/hyperframes#9761": "UTF-8이 아닌 자막 파일은 깨진 글자로 들여오지 않고 거절하게 (#7559가 기한이 지나 닫혀 다시 올림)",
   "heygen-com/hyperframes#9762": "내보낸 자막 한 줄 길이를 화면 폭으로 재서, 한글도 영어처럼 딱 맞게 (#7564가 기한이 지나 닫혀 다시 올림)",
-  "CarbonPHP/carbon#188": "한국어로 '2초 millisecond', 'Period_recurrences'처럼 영어 키가 그대로 나오던 밀리초·그저께·모레·기간 문장을 채움"
+  "CarbonPHP/carbon#188": "한국어로 '2초 millisecond', 'Period_recurrences'처럼 영어 키가 그대로 나오던 밀리초·그저께·모레·기간 문장을 채움",
+  "ccplugins/awesome-claude-code-plugins#732": "직접 만든 Claude Code 모드 모음(wj-mods)을 외부 마켓플레이스 표에 추가"
 }
