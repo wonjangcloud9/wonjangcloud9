@@ -266,5 +266,25 @@
   "meta/lexical": {
     "ko": "메타가 만든 웹 텍스트 에디터 프레임워크. 확장 가능한 리치 텍스트 편집기를 만듭니다 (TypeScript)",
     "en": "Meta's extensible text editor framework for the web (TypeScript)"
+  },
+  "cline/cline": {
+    "ko": "IDE 확장·CLI·SDK로 쓰는 자율 코딩 에이전트 (TypeScript)",
+    "en": "Autonomous coding agent as an IDE extension, CLI and SDK (TypeScript)"
+  },
+  "github/github-mcp-server": {
+    "ko": "GitHub 공식 MCP 서버 (Go)",
+    "en": "GitHub's official MCP server (Go)"
+  },
+  "sindresorhus/transliterate": {
+    "ko": "유니코드 글자를 로마자로 옮겨 주는 라이브러리 (JavaScript)",
+    "en": "Library that transliterates Unicode characters to Latin letters (JavaScript)"
+  },
+  "supabase/supabase": {
+    "ko": "Postgres 데이터베이스를 중심에 둔 백엔드 플랫폼. 관리 화면 Studio가 들어 있습니다 (TypeScript)",
+    "en": "Postgres development platform, including the Studio dashboard (TypeScript)"
+  },
+  "vercel/eve": {
+    "ko": "에이전트를 만드는 Vercel의 오픈 프레임워크 (TypeScript)",
+    "en": "Vercel's open framework for building agents (TypeScript)"
   }
 }
