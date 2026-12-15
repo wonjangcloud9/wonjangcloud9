@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=700&size=26&duration=2800&pause=800&color=D97757&center=true&vCenter=true&width=700&height=70&lines=vibing%20is%20out%20on%20the%20App%20Store%3BHaving%20AI%20build%20games%20this%20November%3BOpened%20eight%20web%20services%20in%20four%20days%3BBuilding%20since%202019" alt="vibing is out on the App Store / Having AI build games this November / Opened eight web services in four days / Building since 2019" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=700&size=26&duration=2800&pause=800&color=D97757&center=true&vCenter=true&width=700&height=70&lines=vibing%20is%20out%20on%20the%20App%20Store%20and%20Google%20Play%3BHaving%20AI%20build%20games%20this%20November%3BOpened%20eight%20web%20services%20in%20four%20days%3BBuilding%20since%202019" alt="vibing is out on the App Store and Google Play / Having AI build games this November / Opened eight web services in four days / Building since 2019" />
 
 [한국어](README.md) · English
 
@@ -26,9 +26,10 @@ Snap a photo of what you eat and a turtle coach named **Bibi** logs the calories
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6815520523"><img src="./assets/vibing/app-store-en.svg" height="48" alt="Download on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.notwonjang.vibing"><img src="./assets/vibing/google-play-en.png" height="48" alt="Get it on Google Play"></a>
 </p>
 
-<p align="center"><sub><a href="https://apps.apple.com/kr/app/id6815520523">On the App Store</a> since October 2026 · Google Play in closed testing · Next.js · Supabase · Capacitor · records on screen are from a test account</sub></p>
+<p align="center"><sub><a href="https://apps.apple.com/kr/app/id6815520523">On the App Store</a> since October 2026 · <a href="https://play.google.com/store/apps/details?id=com.notwonjang.vibing">on Google Play</a> since December 2026 · Next.js · Supabase · Capacitor · records on screen are from a test account</sub></p>
 
 <br>
 
@@ -112,8 +113,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-165cc5acf1.svg">
-  <img src="./assets/dashboard-light-165cc5acf1.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-1be59bf57a.svg">
+  <img src="./assets/dashboard-light-1be59bf57a.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -123,7 +124,7 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 158 pull requests and 23 issues across 79 projects, 82 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 163 pull requests and 23 issues across 84 projects, 82 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
@@ -135,7 +136,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[ragflow](https://github.com/infiniflow/ragflow)**<br><sub>★ 96k</sub> | RAG engine that answers from your documents with citations, grown into context infrastructure for agents (Go, TypeScript) | PR&nbsp;3<br>2&nbsp;merged |
 
 <details>
-<summary><b>73 more projects</b></summary>
+<summary><b>78 more projects</b></summary>
 
 <br>
 
@@ -186,6 +187,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[colinhacks/zod](https://github.com/colinhacks/zod)**<br><sub>★ 45k</sub> | TypeScript-first schema validation library, with translated error-message locales | 1&nbsp;issue |
 | **[date-fns](https://github.com/date-fns/date-fns)**<br><sub>★ 37k</sub> | Date utility library: arithmetic, formatting and parsing, with locales (TypeScript) | PR&nbsp;1 |
 | **[github-mcp-server](https://github.com/github/github-mcp-server)**<br><sub>★ 35k</sub> | GitHub's official MCP server (Go) | 1&nbsp;issue |
+| **[comprehensive-rust](https://github.com/google/comprehensive-rust)**<br><sub>★ 34k</sub> | Four-day Rust course by Google's Android team, with translations | PR&nbsp;1 |
 | **[plyr](https://github.com/sampotts/plyr)**<br><sub>★ 30k</sub> | HTML5, YouTube and Vimeo media player (JavaScript) | 1&nbsp;issue |
 | **[emscripten](https://github.com/emscripten-core/emscripten)**<br><sub>★ 28k</sub> | Toolchain that compiles C and C++ to WebAssembly | PR&nbsp;1 |
 | **[lexical](https://github.com/meta/lexical)**<br><sub>★ 24k</sub> | Meta's extensible text editor framework for the web (TypeScript) | PR&nbsp;1 |
@@ -193,9 +195,13 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[xterm.js](https://github.com/xtermjs/xterm.js)**<br><sub>★ 21k</sub> | Web terminal library behind the terminals in VS Code, Cursor and other apps (TypeScript) | PR&nbsp;1 |
 | **[sveltejs/kit](https://github.com/sveltejs/kit)**<br><sub>★ 21k</sub> | Svelte's full-stack web framework: routing, SSR, redirects | PR&nbsp;1 |
 | **[Fuse](https://github.com/krisk/Fuse)**<br><sub>★ 21k</sub> | Lightweight fuzzy-search library (JavaScript) | PR&nbsp;1 |
+| **[a2ui](https://github.com/a2ui-project/a2ui)**<br><sub>★ 20k</sub> | A2UI, Google's open protocol for AI agents to send declarative UI | PR&nbsp;1 |
 | **[faker](https://github.com/joke2k/faker)**<br><sub>★ 20k</sub> | Python library that generates fake test data such as names, addresses and phone numbers, per locale | PR&nbsp;1 |
+| **[decap-cms](https://github.com/decaporg/decap-cms)**<br><sub>★ 20k</sub> | Open-source CMS for static sites that uses a Git repository as its backend (formerly Netlify CMS) | PR&nbsp;1 |
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI component library (TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 18k</sub> | Agent harness for learning difficult things (TypeScript) | PR&nbsp;1 |
+| **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | Open-source OIDC-based sign-in and auth service (an Auth0 alternative) | PR&nbsp;1 |
+| **[yii2](https://github.com/yiisoft/yii2)**<br><sub>★ 14k</sub> | Yii 2, a PHP web framework | PR&nbsp;1 |
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | JavaScript bundler written in Rust, the default bundler of Vite 8 (Rust, TypeScript) | 1&nbsp;issue |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | Toss's small, fast utility library that replaces lodash (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1 |
@@ -311,10 +317,15 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>62 pull requests in review</b></summary>
+<summary><b>67 pull requests in review</b></summary>
 
 <br>
 
+- [comprehensive-rust #3375](https://github.com/google/comprehensive-rust/pull/3375) ko: fix typos and spacing
+- [a2ui #4828](https://github.com/a2ui-project/a2ui/pull/4828) fix(composer): leave an Enter or Escape that ends an IME composition to the IME
+- [logto #10275](https://github.com/logto-io/logto/pull/10275) fix(phrases): translate Korean Management API errors left in Chinese
+- [yii2 #21188](https://github.com/yiisoft/yii2/pull/21188) Fix the Korean required-value message to show the required value
+- [decap-cms #8128](https://github.com/decaporg/decap-cms/pull/8128) fix(locales): fix Korean typos and translate the workflow card's author line
 - [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) fix(check): measure a caption drawn as stacked copies by its top copy
 - [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) fix(registry): caption components group a replaced transcript instead of crashing
 - [adk-python #8695](https://github.com/google/adk-python/pull/8695) fix(eval): wrap detailed eval results by terminal columns
@@ -458,7 +469,7 @@ LangChain and RAG put an LLM in a product for the first time.
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
 <tr><td align="center"><b>2026</b><br><sub>57 repos</sub><br><sub>5,867 commits</sub></td><td>
-Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year, and it's only November.</b>
+Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store, and in December on Google Play. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year.</b>
 </td></tr>
 </table>
 

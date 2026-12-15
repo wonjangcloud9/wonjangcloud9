@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto%20Sans%20KR&weight=700&size=26&duration=2800&pause=800&color=D97757&center=true&vCenter=true&width=700&height=70&lines=vibing%EC%9D%B4%20%EC%95%B1%EC%8A%A4%ED%86%A0%EC%96%B4%EC%97%90%20%EB%82%98%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4%3B11%EC%9B%94%EC%97%94%20AI%EC%97%90%EA%B2%8C%20%EA%B2%8C%EC%9E%84%EC%9D%84%20%EB%A7%8C%EB%93%A4%EA%B2%8C%20%ED%95%98%EA%B3%A0%20%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4%3B9%EC%9B%94%EC%97%94%20%EB%82%98%ED%9D%98%20%EB%8F%99%EC%95%88%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AC%EB%8D%9F%20%EA%B0%9C%EB%A5%BC%20%EC%97%B4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4%3B2019%EB%85%84%EB%B6%80%ED%84%B0%20%EA%B3%84%EC%86%8D%20%EB%A7%8C%EB%93%A4%EC%96%B4%20%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4" alt="vibing이 앱스토어에 나왔습니다 / 11월엔 AI에게 게임을 만들게 하고 있습니다 / 9월엔 나흘 동안 서비스 여덟 개를 열었습니다 / 2019년부터 계속 만들어 왔습니다" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto%20Sans%20KR&weight=700&size=26&duration=2800&pause=800&color=D97757&center=true&vCenter=true&width=700&height=70&lines=vibing%EC%9D%B4%20%EC%95%B1%EC%8A%A4%ED%86%A0%EC%96%B4%C2%B7%EA%B5%AC%EA%B8%80%20%ED%94%8C%EB%A0%88%EC%9D%B4%EC%97%90%20%EB%82%98%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4%3B11%EC%9B%94%EC%97%94%20AI%EC%97%90%EA%B2%8C%20%EA%B2%8C%EC%9E%84%EC%9D%84%20%EB%A7%8C%EB%93%A4%EA%B2%8C%20%ED%95%98%EA%B3%A0%20%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4%3B9%EC%9B%94%EC%97%94%20%EB%82%98%ED%9D%98%20%EB%8F%99%EC%95%88%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AC%EB%8D%9F%20%EA%B0%9C%EB%A5%BC%20%EC%97%B4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4%3B2019%EB%85%84%EB%B6%80%ED%84%B0%20%EA%B3%84%EC%86%8D%20%EB%A7%8C%EB%93%A4%EC%96%B4%20%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4" alt="vibing이 앱스토어·구글 플레이에 나왔습니다 / 11월엔 AI에게 게임을 만들게 하고 있습니다 / 9월엔 나흘 동안 서비스 여덟 개를 열었습니다 / 2019년부터 계속 만들어 왔습니다" />
 
 한국어 · [English](README.en.md)
 
@@ -26,9 +26,10 @@
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6815520523"><img src="./assets/vibing/app-store-ko.svg" height="48" alt="App Store에서 다운로드"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.notwonjang.vibing"><img src="./assets/vibing/google-play-ko.png" height="48" alt="Google Play에서 다운로드"></a>
 </p>
 
-<p align="center"><sub>2026년 10월 <a href="https://apps.apple.com/kr/app/id6815520523">앱스토어 출시</a> · 구글 플레이는 비공개 테스트 중 · Next.js · Supabase · Capacitor · 화면 속 기록은 테스트 계정</sub></p>
+<p align="center"><sub>2026년 10월 <a href="https://apps.apple.com/kr/app/id6815520523">앱스토어 출시</a> · 2026년 12월 <a href="https://play.google.com/store/apps/details?id=com.notwonjang.vibing">구글 플레이 출시</a> · Next.js · Supabase · Capacitor · 화면 속 기록은 테스트 계정</sub></p>
 
 <br>
 
@@ -112,8 +113,8 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-165cc5acf1.svg">
-  <img src="./assets/dashboard-light-165cc5acf1.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-1be59bf57a.svg">
+  <img src="./assets/dashboard-light-1be59bf57a.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
 </picture>
 </div>
 
@@ -123,7 +124,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <br>
 
-쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 79곳에 PR 158개와 이슈 23개를 냈고, 그중 82개가 머지됐습니다.
+쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 84곳에 PR 163개와 이슈 23개를 냈고, 그중 82개가 머지됐습니다.
 
 | 프로젝트 | 어떤 저장소인가 | 낸 것 |
 |---|---|---|
@@ -135,7 +136,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[ragflow](https://github.com/infiniflow/ragflow)**<br><sub>★ 96k</sub> | 문서를 읽어 근거와 함께 답하는 RAG 엔진, 에이전트용 컨텍스트 저장소로 커졌습니다 (Go·TypeScript) | PR&nbsp;3<br>머지&nbsp;2 |
 
 <details>
-<summary><b>나머지 프로젝트 73곳</b></summary>
+<summary><b>나머지 프로젝트 78곳</b></summary>
 
 <br>
 
@@ -186,6 +187,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[colinhacks/zod](https://github.com/colinhacks/zod)**<br><sub>★ 45k</sub> | TypeScript 우선 스키마 검증 라이브러리. 오류 메시지를 여러 언어로 번역해 둔 로케일이 있습니다 | 이슈&nbsp;1 |
 | **[date-fns](https://github.com/date-fns/date-fns)**<br><sub>★ 37k</sub> | 날짜를 더하고 빼고 원하는 모양으로 적어 주는 라이브러리. 나라별 표기도 들어 있습니다 (TypeScript) | PR&nbsp;1 |
 | **[github-mcp-server](https://github.com/github/github-mcp-server)**<br><sub>★ 35k</sub> | GitHub 공식 MCP 서버 (Go) | 이슈&nbsp;1 |
+| **[comprehensive-rust](https://github.com/google/comprehensive-rust)**<br><sub>★ 34k</sub> | 구글 안드로이드 팀이 만든 4일짜리 러스트 강의 (여러 언어 번역판) | PR&nbsp;1 |
 | **[plyr](https://github.com/sampotts/plyr)**<br><sub>★ 30k</sub> | HTML5·유튜브·비메오 영상 플레이어 (JavaScript) | 이슈&nbsp;1 |
 | **[emscripten](https://github.com/emscripten-core/emscripten)**<br><sub>★ 28k</sub> | C·C++ 코드를 WebAssembly로 컴파일하는 툴체인 | PR&nbsp;1 |
 | **[lexical](https://github.com/meta/lexical)**<br><sub>★ 24k</sub> | 메타가 만든 웹 텍스트 에디터 프레임워크. 확장 가능한 리치 텍스트 편집기를 만듭니다 (TypeScript) | PR&nbsp;1 |
@@ -193,9 +195,13 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[xterm.js](https://github.com/xtermjs/xterm.js)**<br><sub>★ 21k</sub> | VS Code·Cursor 같은 앱 안의 터미널 화면을 그리는 웹 터미널 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[sveltejs/kit](https://github.com/sveltejs/kit)**<br><sub>★ 21k</sub> | Svelte의 풀스택 웹 프레임워크. 라우팅·SSR·리다이렉트를 맡습니다 | PR&nbsp;1 |
 | **[Fuse](https://github.com/krisk/Fuse)**<br><sub>★ 21k</sub> | 오타가 있어도 찾아 주는 가벼운 퍼지 검색 라이브러리 (JavaScript) | PR&nbsp;1 |
+| **[a2ui](https://github.com/a2ui-project/a2ui)**<br><sub>★ 20k</sub> | AI 에이전트가 화면 UI를 선언해서 보내는 구글의 오픈 프로토콜 A2UI | PR&nbsp;1 |
 | **[faker](https://github.com/joke2k/faker)**<br><sub>★ 20k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 파이썬 라이브러리 | PR&nbsp;1 |
+| **[decap-cms](https://github.com/decaporg/decap-cms)**<br><sub>★ 20k</sub> | Git 저장소를 백엔드로 쓰는 정적 사이트용 오픈소스 CMS (옛 Netlify CMS) | PR&nbsp;1 |
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI 컴포넌트 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 18k</sub> | 어려운 걸 배울 때 쓰는 에이전트 하네스 (TypeScript) | PR&nbsp;1 |
+| **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | OIDC 기반 오픈소스 로그인·인증 서비스 (Auth0 대안) | PR&nbsp;1 |
+| **[yii2](https://github.com/yiisoft/yii2)**<br><sub>★ 14k</sub> | PHP 웹 프레임워크 Yii 2 | PR&nbsp;1 |
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | Rust로 만든 자바스크립트 번들러. Vite 8의 기본 번들러입니다 (Rust·TypeScript) | 이슈&nbsp;1 |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | 토스가 만든, lodash를 대신하는 작고 빠른 유틸리티 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | 틱톡(더우인) 팀이 만든 React UI 디자인 시스템 (TypeScript) | PR&nbsp;1 |
@@ -311,10 +317,15 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>리뷰를 기다리는 PR 62개</b></summary>
+<summary><b>리뷰를 기다리는 PR 67개</b></summary>
 
 <br>
 
+- [comprehensive-rust #3375](https://github.com/google/comprehensive-rust/pull/3375) 러스트 강의 한국어판 맞춤법 수정 ('일일히' → '일일이', '엑세스' → '액세스' 등)
+- [a2ui #4828](https://github.com/a2ui-project/a2ui/pull/4828) 위젯 설명 입력창에서 한글 조합을 끝내는 Enter에 프롬프트가 전송되지 않게
+- [logto #10275](https://github.com/logto-io/logto/pull/10275) 한국어 오류 메시지 3개에 중국어가 그대로 남아 있던 것을 번역
+- [yii2 #21188](https://github.com/yiisoft/yii2/pull/21188) '값이 X여야 합니다' 검증 메시지가 필요한 값 대신 사용자가 잘못 넣은 값을 보여 주던 한국어 번역 수정
+- [decap-cms #8128](https://github.com/decaporg/decap-cms/pull/8128) 한국어 오타 수정 ('컬랙션' → '컬렉션', '게시하시곘습니까', '실해' → '실패' 등)과 영어로 남은 작성자 줄 번역
 - [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) 외곽선 레이어 위에 같은 글자를 겹쳐 그린 자막을 대비 검사가 오류로 잡지 않게, 위 글자로만 재도록
 - [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) 자막 단어를 바꾼 대본에서 자막 컴포넌트가 멈추지 않고 단어를 묶게 (승인 후 stale 봇에 닫힌 #7690 다시 올림)
 - [adk-python #8695](https://github.com/google/adk-python/pull/8695) 평가 결과 상세 출력을 글자 수가 아니라 터미널 칸 수로 줄바꿈해서, 한중일 글자가 화면 밖으로 넘치지 않게
@@ -458,7 +469,7 @@ LangChain·RAG로 LLM을 처음 제품에 붙였습니다.
 건강·운동 앱을 다섯 개 만들었습니다. 후반엔 에이전트를 직접 짜기 시작했습니다.
 </td></tr>
 <tr><td align="center"><b>2026</b><br><sub>레포 57</sub><br><sub>커밋 5,867</sub></td><td>
-에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋, 아직 11월입니다.</b>
+에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에, 12월엔 구글 플레이에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋입니다.</b>
 </td></tr>
 </table>
 

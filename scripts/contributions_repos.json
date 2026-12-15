@@ -314,5 +314,25 @@
   "primer/react": {
     "ko": "GitHub 화면을 만드는 디자인 시스템 Primer의 React 컴포넌트",
     "en": "React components of Primer, the design system behind GitHub's UI"
+  },
+  "decaporg/decap-cms": {
+    "ko": "Git 저장소를 백엔드로 쓰는 정적 사이트용 오픈소스 CMS (옛 Netlify CMS)",
+    "en": "Open-source CMS for static sites that uses a Git repository as its backend (formerly Netlify CMS)"
+  },
+  "yiisoft/yii2": {
+    "ko": "PHP 웹 프레임워크 Yii 2",
+    "en": "Yii 2, a PHP web framework"
+  },
+  "logto-io/logto": {
+    "ko": "OIDC 기반 오픈소스 로그인·인증 서비스 (Auth0 대안)",
+    "en": "Open-source OIDC-based sign-in and auth service (an Auth0 alternative)"
+  },
+  "a2ui-project/a2ui": {
+    "ko": "AI 에이전트가 화면 UI를 선언해서 보내는 구글의 오픈 프로토콜 A2UI",
+    "en": "A2UI, Google's open protocol for AI agents to send declarative UI"
+  },
+  "google/comprehensive-rust": {
+    "ko": "구글 안드로이드 팀이 만든 4일짜리 러스트 강의 (여러 언어 번역판)",
+    "en": "Four-day Rust course by Google's Android team, with translations"
   }
 }
