@@ -286,5 +286,33 @@
   "vercel/eve": {
     "ko": "에이전트를 만드는 Vercel의 오픈 프레임워크 (TypeScript)",
     "en": "Vercel's open framework for building agents (TypeScript)"
+  },
+  "Tencent/tdesign-miniprogram": {
+    "ko": "텐센트 디자인 시스템 TDesign의 위챗 미니프로그램용 컴포넌트 라이브러리",
+    "en": "TDesign component library for WeChat Mini Programs, Tencent's design system"
+  },
+  "apache/echarts": {
+    "ko": "아파치 재단의 웹 차트·시각화 라이브러리 (TypeScript)",
+    "en": "Apache's charting and visualization library for the web (TypeScript)"
+  },
+  "aws-amplify/amplify-ui": {
+    "ko": "AWS Amplify의 로그인(Authenticator)·폼 등 UI 컴포넌트 (React·Vue·Angular·Flutter)",
+    "en": "AWS Amplify UI components such as the Authenticator (React, Vue, Angular, Flutter)"
+  },
+  "emscripten-core/emscripten": {
+    "ko": "C·C++ 코드를 WebAssembly로 컴파일하는 툴체인",
+    "en": "Toolchain that compiles C and C++ to WebAssembly"
+  },
+  "google/adk-python": {
+    "ko": "구글의 AI 에이전트 개발 키트 Agent Development Kit의 파이썬판",
+    "en": "Google's Agent Development Kit for building AI agents, Python edition"
+  },
+  "memgraph/memgraph": {
+    "ko": "Cypher 쿼리를 쓰는 인메모리 그래프 데이터베이스 (C++)",
+    "en": "In-memory graph database queried with Cypher (C++)"
+  },
+  "primer/react": {
+    "ko": "GitHub 화면을 만드는 디자인 시스템 Primer의 React 컴포넌트",
+    "en": "React components of Primer, the design system behind GitHub's UI"
   }
 }
