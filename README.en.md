@@ -113,8 +113,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-1be59bf57a.svg">
-  <img src="./assets/dashboard-light-1be59bf57a.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-3f184025a2.svg">
+  <img src="./assets/dashboard-light-3f184025a2.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -124,16 +124,16 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 163 pull requests and 23 issues across 84 projects, 82 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 163 pull requests and 23 issues across 84 projects, 83 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 107k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;47<br>28&nbsp;merged<br>8&nbsp;issues |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 108k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;47<br>28&nbsp;merged<br>8&nbsp;issues |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI's advanced React components (Data Grid, Date Pickers, Charts) | PR&nbsp;6<br>5&nbsp;merged |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | Python library that generates fake test data in many locales | PR&nbsp;5<br>3&nbsp;merged |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | Generates fake test data such as names, addresses and phone numbers, per locale (TypeScript) | PR&nbsp;3<br>3&nbsp;merged |
 | **[datafaker](https://github.com/datafaker-net/datafaker)**<br><sub>★ 1.8k</sub> | Java library for generating fake test data (the successor to Java Faker) | PR&nbsp;3<br>3&nbsp;merged |
-| **[ragflow](https://github.com/infiniflow/ragflow)**<br><sub>★ 96k</sub> | RAG engine that answers from your documents with citations, grown into context infrastructure for agents (Go, TypeScript) | PR&nbsp;3<br>2&nbsp;merged |
+| **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 413</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>3&nbsp;merged |
 
 <details>
 <summary><b>78 more projects</b></summary>
@@ -142,7 +142,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 
 | Project | What it is | Mine |
 |---|---|---|
-| **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 413</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>2&nbsp;merged |
+| **[ragflow](https://github.com/infiniflow/ragflow)**<br><sub>★ 96k</sub> | RAG engine that answers from your documents with citations, grown into context infrastructure for agents (Go, TypeScript) | PR&nbsp;3<br>2&nbsp;merged |
 | **[ant-design](https://github.com/ant-design/ant-design)**<br><sub>★ 101k</sub> | Ant Design, the enterprise React UI library (TypeScript) | PR&nbsp;2<br>2&nbsp;merged |
 | **[memos](https://github.com/usememos/memos)**<br><sub>★ 65k</sub> | Open-source self-hosted note-taking app that collects your thoughts in a personal timeline (Go) | PR&nbsp;2<br>2&nbsp;merged |
 | **[filament](https://github.com/filamentphp/filament)**<br><sub>★ 33k</sub> | Framework for building admin panels and business apps with Laravel (PHP) | PR&nbsp;2<br>2&nbsp;merged |
@@ -216,7 +216,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.0k</sub> | Curated list of Claude Code plugins: slash commands, subagents, MCP servers and hooks (Markdown) | PR&nbsp;1 |
 | **[table](https://github.com/gajus/table)**<br><sub>★ 982</sub> | Node.js library that draws text tables in the terminal, with tens of millions of weekly downloads | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 903</sub> | .NET library for per-country holidays and working days (C#) | PR&nbsp;1 |
-| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 615</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
+| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 616</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
 | **[transliterate](https://github.com/sindresorhus/transliterate)**<br><sub>★ 325</sub> | Library that transliterates Unicode characters to Latin letters (JavaScript) | 1&nbsp;issue |
 | **[pyhwp](https://github.com/mete0r/pyhwp)**<br><sub>★ 302</sub> | Python library and CLI that reads Hancom HWP v5 documents and converts them to text, HTML and ODT (Python) | PR&nbsp;1 |
 | **[Themes](https://github.com/TryGhost/Themes)**<br><sub>★ 96</sub> | Ghost's official themes and their translations (Handlebars) | PR&nbsp;1 |
@@ -232,7 +232,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [carbon #188](https://github.com/CarbonPHP/carbon/pull/188) Add Korean (ko) sub-second units, two-day words and period wording
 
 <details>
-<summary><b>77 earlier merged pull requests</b></summary>
+<summary><b>78 earlier merged pull requests</b></summary>
 
 <br>
 
@@ -283,6 +283,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [element-plus #25109](https://github.com/element-plus/element-plus/pull/25109) fix(locale): [ko] translate missing strings
 - [business-day #165](https://github.com/kylekatarnls/business-day/pull/165) Add Korean substitute holidays, Labor Day and Constitution Day
 - [holidays #361](https://github.com/spatie/holidays/pull/361) Use the Korean lunar calendar for Korea's lunar holidays
+- [holidays #360](https://github.com/spatie/holidays/pull/360) Add Korea's substitute holidays and the 2026 Labour Day and Constitution Day
 - [faker #4279](https://github.com/faker-js/faker/pull/4279) fix(locale): replace Gwangju and South Jeolla with the Jeonnam-Gwangju special city for ko
 - [hyperframes #8261](https://github.com/heygen-com/hyperframes/pull/8261) docs(skills): give the 9:16 safe band that `check` enforces
 - [countries #613](https://github.com/mledoze/countries/pull/613) Fix Korean translations copied from other countries (IO, DM, GS) and update TR, MN, SO
@@ -317,7 +318,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>67 pull requests in review</b></summary>
+<summary><b>66 pull requests in review</b></summary>
 
 <br>
 
@@ -367,7 +368,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [strapi #28771](https://github.com/strapi/strapi/pull/28771) chore(translations): complete Korean (ko) admin translations
 - [countries #976](https://github.com/countries/countries/pull/976) Allow 10-digit national numbers for South Korea (KR)
 - [Spoolman #1339](https://github.com/Donkie/Spoolman/pull/1339) Keep the label sort toggle on one line in CJK and Thai
-- [holidays #360](https://github.com/spatie/holidays/pull/360) Add Korea's substitute holidays and the 2026 Labour Day and Constitution Day
 - [validator.js #2963](https://github.com/validatorjs/validator.js/pull/2963) fix(isMobilePhone): reject pipes in ko-KR numbers
 - [faker #2544](https://github.com/joke2k/faker/pull/2544) Generate ko_KR postcodes with assigned prefixes only
 - [python-stdnum #530](https://github.com/arthurdejong/python-stdnum/pull/530) Accept South Korean RRNs given out since October 2020
@@ -468,7 +468,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>57 repos</sub><br><sub>5,867 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>57 repos</sub><br><sub>5,949 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store, and in December on Google Play. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year.</b>
 </td></tr>
 </table>
