@@ -184,5 +184,7 @@
   "yiisoft/yii2#21188": "'값이 X여야 합니다' 검증 메시지가 필요한 값 대신 사용자가 잘못 넣은 값을 보여 주던 한국어 번역 수정",
   "logto-io/logto#10275": "한국어 오류 메시지 3개에 중국어가 그대로 남아 있던 것을 번역",
   "a2ui-project/a2ui#4828": "위젯 설명 입력창에서 한글 조합을 끝내는 Enter에 프롬프트가 전송되지 않게",
-  "google/comprehensive-rust#3375": "러스트 강의 한국어판 맞춤법 수정 ('일일히' → '일일이', '엑세스' → '액세스' 등)"
+  "google/comprehensive-rust#3375": "러스트 강의 한국어판 맞춤법 수정 ('일일히' → '일일이', '엑세스' → '액세스' 등)",
+  "heygen-com/hyperframes#10403": "`hyperframes compositions`가 잘못된 가로·세로 값을 NaN으로 찍던 것을 기본 크기로 표시",
+  "infiniflow/ragflow#23809": "태그·노드 제목·스페이스 이름 입력창에서 한글 조합을 끝내는 Enter에 덜 친 글자가 저장되지 않게"
 }
