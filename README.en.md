@@ -113,8 +113,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-b095342342.svg">
-  <img src="./assets/dashboard-light-b095342342.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-c76e704de5.svg">
+  <img src="./assets/dashboard-light-c76e704de5.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -124,11 +124,11 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 165 pull requests and 23 issues across 84 projects, 92 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 165 pull requests and 23 issues across 84 projects, 97 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 110k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;48<br>31&nbsp;merged<br>8&nbsp;issues |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 110k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;48<br>35&nbsp;merged<br>8&nbsp;issues |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI's advanced React components (Data Grid, Date Pickers, Charts) | PR&nbsp;6<br>5&nbsp;merged |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | Python library that generates fake test data in many locales | PR&nbsp;5<br>5&nbsp;merged |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | Generates fake test data such as names, addresses and phone numbers, per locale (TypeScript) | PR&nbsp;3<br>3&nbsp;merged |
@@ -162,6 +162,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[emscripten](https://github.com/emscripten-core/emscripten)**<br><sub>★ 28k</sub> | Toolchain that compiles C and C++ to WebAssembly | PR&nbsp;1<br>1&nbsp;merged |
 | **[faker](https://github.com/joke2k/faker)**<br><sub>★ 20k</sub> | Python library that generates fake test data such as names, addresses and phone numbers, per locale | PR&nbsp;1<br>1&nbsp;merged |
 | **[decap-cms](https://github.com/decaporg/decap-cms)**<br><sub>★ 20k</sub> | Open-source CMS for static sites that uses a Git repository as its backend (formerly Netlify CMS) | PR&nbsp;1<br>1&nbsp;merged |
+| **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | Open-source OIDC-based sign-in and auth service (an Auth0 alternative) | PR&nbsp;1<br>1&nbsp;merged |
 | **[yii2](https://github.com/yiisoft/yii2)**<br><sub>★ 14k</sub> | Yii 2, a PHP web framework | PR&nbsp;1<br>1&nbsp;merged |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | Ant Design Mobile, the React UI library for mobile web (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | World countries data (names, capitals, currencies, translations) in JSON, CSV, XML and YAML | PR&nbsp;1<br>1&nbsp;merged |
@@ -174,7 +175,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[country-region-data](https://github.com/country-regions/country-region-data)**<br><sub>★ 448</sub> | Country and region lists, aligned with ISO 3166-2 | PR&nbsp;1<br>1&nbsp;merged |
 | **[carbon](https://github.com/CarbonPHP/carbon)**<br><sub>★ 215</sub> | Date and time library for PHP, the one Laravel ships with. Prints phrases like '3 minutes ago' in many languages (PHP) | PR&nbsp;1<br>1&nbsp;merged |
 | **[tdesign-common](https://github.com/Tencent/tdesign-common)**<br><sub>★ 198</sub> | Styles, utilities and locale files shared by every framework version of TDesign, Tencent's design system | PR&nbsp;1<br>1&nbsp;merged |
-| **[vscode](https://github.com/microsoft/vscode)**<br><sub>★ 194k</sub> | Microsoft's code editor VS Code (TypeScript) | PR&nbsp;6<br>2&nbsp;issues |
+| **[vscode](https://github.com/microsoft/vscode)**<br><sub>★ 195k</sub> | Microsoft's code editor VS Code (TypeScript) | PR&nbsp;6<br>2&nbsp;issues |
 | **[hermes-agent](https://github.com/NousResearch/hermes-agent)**<br><sub>★ 274k</sub> | Autonomous AI agent for the terminal, desktop and chat apps, with a dashboard and an agent-to-agent server (Python) | PR&nbsp;5 |
 | **[supabase](https://github.com/supabase/supabase)**<br><sub>★ 116k</sub> | Postgres development platform, including the Studio dashboard (TypeScript) | PR&nbsp;1<br>1&nbsp;issue |
 | **[marktext](https://github.com/marktext/marktext)**<br><sub>★ 65k</sub> | MarkText, a Markdown editor with live preview (Electron) | PR&nbsp;2 |
@@ -201,7 +202,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[a2ui](https://github.com/a2ui-project/a2ui)**<br><sub>★ 20k</sub> | A2UI, Google's open protocol for AI agents to send declarative UI | PR&nbsp;1 |
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI component library (TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 18k</sub> | Agent harness for learning difficult things (TypeScript) | PR&nbsp;1 |
-| **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | Open-source OIDC-based sign-in and auth service (an Auth0 alternative) | PR&nbsp;1 |
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | JavaScript bundler written in Rust, the default bundler of Vite 8 (Rust, TypeScript) | 1&nbsp;issue |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | Toss's small, fast utility library that replaces lodash (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1 |
@@ -226,16 +226,19 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 **Recently merged**
 
 - [hyperframes #10403](https://github.com/heygen-com/hyperframes/pull/10403) fix(cli): list an invalid data-width or data-height at the default size, not NaN
+- [logto #10275](https://github.com/logto-io/logto/pull/10275) fix(phrases): translate Korean Management API errors left in Chinese
 - [yii2 #21188](https://github.com/yiisoft/yii2/pull/21188) Fix #21188: Fix Korean translations of the required value and image width validation messages
 - [decap-cms #8128](https://github.com/decaporg/decap-cms/pull/8128) fix(locales): fix Korean typos and translate the workflow card's author line
-- [echarts #21948](https://github.com/apache/echarts/pull/21948) fix(i18n): fix mistranslations and typos in langKO
-- [emscripten #28647](https://github.com/emscripten-core/emscripten/pull/28647) [wasm-sourcemap] Prefix the sourceMappingURL with its UTF-8 byte length
+- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) fix(check): measure a caption drawn as stacked copies by its top copy
 
 <details>
-<summary><b>87 earlier merged pull requests</b></summary>
+<summary><b>92 earlier merged pull requests</b></summary>
 
 <br>
 
+- [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) fix(registry): caption components group a replaced transcript instead of crashing
+- [echarts #21948](https://github.com/apache/echarts/pull/21948) fix(i18n): fix mistranslations and typos in langKO
+- [emscripten #28647](https://github.com/emscripten-core/emscripten/pull/28647) [wasm-sourcemap] Prefix the sourceMappingURL with its UTF-8 byte length
 - [tdesign-miniprogram #4760](https://github.com/Tencent/tdesign-miniprogram/pull/4760) fix(locale): correct mistranslated Korean (ko_KR) strings
 - [hyperframes #10127](https://github.com/heygen-com/hyperframes/pull/10127) fix(check): quote a reading block's text in reading order
 - [hyperframes #10124](https://github.com/heygen-com/hyperframes/pull/10124) fix(lint): duplicate_media_discovery_risk leaves media without its own data-start out
@@ -244,6 +247,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [data-formulator #538](https://github.com/microsoft/data-formulator/pull/538) fix: leave Enter and Escape to an IME in rename and file name fields
 - [mimesis #1774](https://github.com/lk-geimfari/mimesis/pull/1774) fix(ko): replace renamed and nonexistent bank names
 - [carbon #188](https://github.com/CarbonPHP/carbon/pull/188) Add Korean (ko) sub-second units, two-day words and period wording
+- [hyperframes #9760](https://github.com/heygen-com/hyperframes/pull/9760) fix(cli): a render cancelled by its launcher's exit says how to detach it
 - [hyperframes #9542](https://github.com/heygen-com/hyperframes/pull/9542) fix(aws-lambda): the warm check stops on a missing browser and its time is billed
 - [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) fix(lint): duplicate_media_discovery_risk names the repeated source
 - [kumo #1003](https://github.com/cloudflare/kumo/pull/1003) fix(command-palette): keep the dialog open on Escape while an IME is composing
@@ -319,6 +323,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [hyperframes #7696](https://github.com/heygen-com/hyperframes/pull/7696) fix(lint): warn when a video's slot outlasts its source
 - [hyperframes #7695](https://github.com/heygen-com/hyperframes/pull/7695) fix(cli): a low-disk render refusal names the extracted-frame cache and clean
 - [hyperframes #7694](https://github.com/heygen-com/hyperframes/pull/7694) docs: credit the OpenStreetMap and CARTO sources of the korea-map block asset
+- [hyperframes #7692](https://github.com/heygen-com/hyperframes/pull/7692) docs(skills): say a later fromTo needs immediateRender: false
 - [hyperframes #7691](https://github.com/heygen-com/hyperframes/pull/7691) fix(cli): say init's skills install is global and how to skip it
 - [hyperframes #7689](https://github.com/heygen-com/hyperframes/pull/7689) fix(cli): stop the CLI build looking for the removed gsap skill
 - [hyperframes #7608](https://github.com/heygen-com/hyperframes/pull/7608) fix(cli): quote the project name in init's printed `cd` commands
@@ -327,16 +332,13 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>58 pull requests in review</b></summary>
+<summary><b>53 pull requests in review</b></summary>
 
 <br>
 
 - [ragflow #23809](https://github.com/infiniflow/ragflow/pull/23809) fix(web): ignore the IME composition Enter in four more inputs
 - [comprehensive-rust #3375](https://github.com/google/comprehensive-rust/pull/3375) ko: fix typos and spacing
 - [a2ui #4828](https://github.com/a2ui-project/a2ui/pull/4828) fix(composer): leave an Enter or Escape that ends an IME composition to the IME
-- [logto #10275](https://github.com/logto-io/logto/pull/10275) fix(phrases): translate Korean Management API errors left in Chinese
-- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) fix(check): measure a caption drawn as stacked copies by its top copy
-- [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) fix(registry): caption components group a replaced transcript instead of crashing
 - [adk-python #8695](https://github.com/google/adk-python/pull/8695) fix(eval): wrap detailed eval results by terminal columns
 - [react #9120](https://github.com/primer/react/pull/9120) fix(useOnEscapePress): ignore an Escape that ends an IME composition
 - [memgraph #5670](https://github.com/memgraph/memgraph/pull/5670) fix(query): split on an empty delimiter by code point
@@ -348,7 +350,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [adk-web #572](https://github.com/google/adk-web/pull/572) fix: ignore Enter and Escape during IME composition in inline edits
 - [hyperframes #9762](https://github.com/heygen-com/hyperframes/pull/9762) fix(cli): size exported caption cues by display width, so CJK cues fit like Latin ones
 - [hyperframes #9761](https://github.com/heygen-com/hyperframes/pull/9761) fix(cli): refuse SRT and VTT files that are not UTF-8 instead of importing mojibake
-- [hyperframes #9760](https://github.com/heygen-com/hyperframes/pull/9760) fix(cli): a render cancelled by its launcher's exit says how to detach it
 - [hyperframes #9536](https://github.com/heygen-com/hyperframes/pull/9536) fix(cli): a render that stopped on an unreadable local video names the file
 - [pyhwp #250](https://github.com/mete0r/pyhwp/pull/250) requirements: declare six, imported by hwp5.dataio and hwp5.binmodel
 - [Themes #698](https://github.com/TryGhost/Themes/pull/698) 🌐 Added Korean (ko) theme translations
@@ -378,7 +379,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [validator.js #2962](https://github.com/validatorjs/validator.js/pull/2962) fix(isPassportNumber): accept South Korea's next-generation passport numbers
 - [hyperframes #7703](https://github.com/heygen-com/hyperframes/pull/7703) fix(check): line_unread names the captions track that exempts a caption
 - [hyperframes #7693](https://github.com/heygen-com/hyperframes/pull/7693) docs(skills): say a variable must be declared before data-var-* binds it
-- [hyperframes #7692](https://github.com/heygen-com/hyperframes/pull/7692) docs(skills): say a later fromTo needs immediateRender: false
 - [learnharness #698](https://github.com/amosblomqvist/learnharness/pull/698) fix: leave Enter and Escape to an IME composition in rename and folder fields
 - [hermes-agent #153677](https://github.com/NousResearch/hermes-agent/pull/153677) fix(bot-mode): print a teammate's reply as text, not \uXXXX escapes
 - [hyperframes #7558](https://github.com/heygen-com/hyperframes/pull/7558) fix(registry): split typed and falling text by grapheme, not UTF-16 unit
@@ -470,7 +470,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>57 repos</sub><br><sub>6,115 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>57 repos</sub><br><sub>6,120 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store, and in December on Google Play. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year.</b>
 </td></tr>
 </table>

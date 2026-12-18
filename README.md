@@ -113,8 +113,8 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-b095342342.svg">
-  <img src="./assets/dashboard-light-b095342342.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-c76e704de5.svg">
+  <img src="./assets/dashboard-light-c76e704de5.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
 </picture>
 </div>
 
@@ -124,11 +124,11 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <br>
 
-쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 84곳에 PR 165개와 이슈 23개를 냈고, 그중 92개가 머지됐습니다.
+쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 84곳에 PR 165개와 이슈 23개를 냈고, 그중 97개가 머지됐습니다.
 
 | 프로젝트 | 어떤 저장소인가 | 낸 것 |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 110k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;48<br>머지&nbsp;31<br>이슈&nbsp;8 |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 110k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;48<br>머지&nbsp;35<br>이슈&nbsp;8 |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI의 고급 React 컴포넌트 모음 (데이터 그리드·날짜 선택기·차트) | PR&nbsp;6<br>머지&nbsp;5 |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | 테스트용 가짜 데이터를 여러 언어로 만들어 주는 Python 라이브러리 | PR&nbsp;5<br>머지&nbsp;5 |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 라이브러리 (TypeScript) | PR&nbsp;3<br>머지&nbsp;3 |
@@ -162,6 +162,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[emscripten](https://github.com/emscripten-core/emscripten)**<br><sub>★ 28k</sub> | C·C++ 코드를 WebAssembly로 컴파일하는 툴체인 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[faker](https://github.com/joke2k/faker)**<br><sub>★ 20k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 파이썬 라이브러리 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[decap-cms](https://github.com/decaporg/decap-cms)**<br><sub>★ 20k</sub> | Git 저장소를 백엔드로 쓰는 정적 사이트용 오픈소스 CMS (옛 Netlify CMS) | PR&nbsp;1<br>머지&nbsp;1 |
+| **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | OIDC 기반 오픈소스 로그인·인증 서비스 (Auth0 대안) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[yii2](https://github.com/yiisoft/yii2)**<br><sub>★ 14k</sub> | PHP 웹 프레임워크 Yii 2 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | 모바일 웹용 React UI 라이브러리 Ant Design Mobile (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | 세계 나라 정보(이름·수도·통화·번역)를 JSON·CSV·XML·YAML로 담은 데이터 모음 | PR&nbsp;1<br>머지&nbsp;1 |
@@ -174,7 +175,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[country-region-data](https://github.com/country-regions/country-region-data)**<br><sub>★ 448</sub> | 나라별 시·도 목록을 ISO 3166-2 기준으로 모아 둔 데이터 패키지 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[carbon](https://github.com/CarbonPHP/carbon)**<br><sub>★ 215</sub> | PHP 날짜·시간 라이브러리. Laravel이 기본으로 쓰고, '3분 전' 같은 표현을 여러 언어로 만들어 줍니다 (PHP) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[tdesign-common](https://github.com/Tencent/tdesign-common)**<br><sub>★ 198</sub> | 텐센트의 디자인 시스템 TDesign이 프레임워크별 구현에서 같이 쓰는 스타일·유틸·언어 파일 | PR&nbsp;1<br>머지&nbsp;1 |
-| **[vscode](https://github.com/microsoft/vscode)**<br><sub>★ 194k</sub> | 마이크로소프트의 코드 에디터 VS Code (TypeScript) | PR&nbsp;6<br>이슈&nbsp;2 |
+| **[vscode](https://github.com/microsoft/vscode)**<br><sub>★ 195k</sub> | 마이크로소프트의 코드 에디터 VS Code (TypeScript) | PR&nbsp;6<br>이슈&nbsp;2 |
 | **[hermes-agent](https://github.com/NousResearch/hermes-agent)**<br><sub>★ 274k</sub> | 터미널·데스크톱·메신저에서 도는 자율 AI 에이전트. 대시보드와 에이전트끼리 통신하는 서버가 있습니다 (Python) | PR&nbsp;5 |
 | **[supabase](https://github.com/supabase/supabase)**<br><sub>★ 116k</sub> | Postgres 데이터베이스를 중심에 둔 백엔드 플랫폼. 관리 화면 Studio가 들어 있습니다 (TypeScript) | PR&nbsp;1<br>이슈&nbsp;1 |
 | **[marktext](https://github.com/marktext/marktext)**<br><sub>★ 65k</sub> | 실시간 미리보기 마크다운 에디터 MarkText (Electron) | PR&nbsp;2 |
@@ -201,7 +202,6 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[a2ui](https://github.com/a2ui-project/a2ui)**<br><sub>★ 20k</sub> | AI 에이전트가 화면 UI를 선언해서 보내는 구글의 오픈 프로토콜 A2UI | PR&nbsp;1 |
 | **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI 컴포넌트 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 18k</sub> | 어려운 걸 배울 때 쓰는 에이전트 하네스 (TypeScript) | PR&nbsp;1 |
-| **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | OIDC 기반 오픈소스 로그인·인증 서비스 (Auth0 대안) | PR&nbsp;1 |
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | Rust로 만든 자바스크립트 번들러. Vite 8의 기본 번들러입니다 (Rust·TypeScript) | 이슈&nbsp;1 |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | 토스가 만든, lodash를 대신하는 작고 빠른 유틸리티 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | 틱톡(더우인) 팀이 만든 React UI 디자인 시스템 (TypeScript) | PR&nbsp;1 |
@@ -226,16 +226,19 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 **최근 머지된 것**
 
 - [hyperframes #10403](https://github.com/heygen-com/hyperframes/pull/10403) `hyperframes compositions`가 잘못된 가로·세로 값을 NaN으로 찍던 것을 기본 크기로 표시
+- [logto #10275](https://github.com/logto-io/logto/pull/10275) 한국어 오류 메시지 3개에 중국어가 그대로 남아 있던 것을 번역
 - [yii2 #21188](https://github.com/yiisoft/yii2/pull/21188) '값이 X여야 합니다' 검증 메시지가 필요한 값 대신 사용자가 잘못 넣은 값을 보여 주던 한국어 번역 수정
 - [decap-cms #8128](https://github.com/decaporg/decap-cms/pull/8128) 한국어 오타 수정 ('컬랙션' → '컬렉션', '게시하시곘습니까', '실해' → '실패' 등)과 영어로 남은 작성자 줄 번역
-- [echarts #21948](https://github.com/apache/echarts/pull/21948) 차트 한국어 번역 오역 수정 ('날짜 보기' → '데이터 보기', '꺽은선' → '꺾은선', 스크린리더 문장 어순)
-- [emscripten #28647](https://github.com/emscripten-core/emscripten/pull/28647) 소스맵 주소 길이를 글자 수가 아니라 UTF-8 바이트로 적어서, 한글·é 같은 글자가 든 경로가 잘리지 않게
+- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) 외곽선 레이어 위에 같은 글자를 겹쳐 그린 자막을 대비 검사가 오류로 잡지 않게, 위 글자로만 재도록
 
 <details>
-<summary><b>그 전에 머지된 PR 87개</b></summary>
+<summary><b>그 전에 머지된 PR 92개</b></summary>
 
 <br>
 
+- [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) 자막 단어를 바꾼 대본에서 자막 컴포넌트가 멈추지 않고 단어를 묶게 (승인 후 stale 봇에 닫힌 #7690 다시 올림)
+- [echarts #21948](https://github.com/apache/echarts/pull/21948) 차트 한국어 번역 오역 수정 ('날짜 보기' → '데이터 보기', '꺽은선' → '꺾은선', 스크린리더 문장 어순)
+- [emscripten #28647](https://github.com/emscripten-core/emscripten/pull/28647) 소스맵 주소 길이를 글자 수가 아니라 UTF-8 바이트로 적어서, 한글·é 같은 글자가 든 경로가 잘리지 않게
 - [tdesign-miniprogram #4760](https://github.com/Tencent/tdesign-miniprogram/pull/4760) 미니프로그램용 TDesign 한국어 문구 오역 수정
 - [hyperframes #10127](https://github.com/heygen-com/hyperframes/pull/10127) 검사기가 읽기 블록 문장을 읽는 순서대로 인용하게
 - [hyperframes #10124](https://github.com/heygen-com/hyperframes/pull/10124) 자기 data-start가 없는 미디어는 중복 미디어 경고에서 빼게
@@ -244,6 +247,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [data-formulator #538](https://github.com/microsoft/data-formulator/pull/538) 세션·캔버스·테이블·파일 이름을 바꿀 때 조합 중 Enter·Esc에 쓰다 만 이름이 저장되거나 취소되던 것
 - [mimesis #1774](https://github.com/lk-geimfari/mimesis/pull/1774) 한국 은행 목록에서 대구은행·하나SK카드를 지금 이름으로 바꾸고, 없는 '축협은행' 대신 NH농협은행, 토스뱅크 추가
 - [carbon #188](https://github.com/CarbonPHP/carbon/pull/188) 한국어로 '2초 millisecond', 'Period_recurrences'처럼 영어 키가 그대로 나오던 밀리초·그저께·모레·기간 문장을 채움
+- [hyperframes #9760](https://github.com/heygen-com/hyperframes/pull/9760) 렌더를 띄운 프로세스가 끝나서 렌더가 취소되면, 왜 멈췄는지와 계속 돌리는 방법을 알려 줍니다
 - [hyperframes #9542](https://github.com/heygen-com/hyperframes/pull/9542) AWS 렌더 전 점검에서 크롬이 없는데도 네 번까지 재시도하던 것을 바로 멈추고, 점검 시간도 비용에 넣습니다
 - [hyperframes #9535](https://github.com/heygen-com/hyperframes/pull/9535) 중복 미디어 경고가 어떤 파일인지 메시지에 적어 줍니다
 - [kumo #1003](https://github.com/cloudflare/kumo/pull/1003) 명령 팔레트에서 한글·일본어 조합 중 Esc를 눌러도 창과 입력이 날아가지 않게
@@ -319,6 +323,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [hyperframes #7696](https://github.com/heygen-com/hyperframes/pull/7696) 영상 칸이 원본 영상보다 길면 미리 경고하게
 - [hyperframes #7695](https://github.com/heygen-com/hyperframes/pull/7695) 디스크가 모자라 렌더를 못 할 때 무엇을 지우면 되는지 알려 주게
 - [hyperframes #7694](https://github.com/heygen-com/hyperframes/pull/7694) 한국 지도 블록에 빠져 있던 지도 출처(OpenStreetMap·CARTO) 표기
+- [hyperframes #7692](https://github.com/heygen-com/hyperframes/pull/7692) 문서: 같은 요소를 두 번 움직일 때 필요한 설정 한 줄
 - [hyperframes #7691](https://github.com/heygen-com/hyperframes/pull/7691) 새 프로젝트를 만들 때 스킬이 컴퓨터 전체에 깔린다는 것과 건너뛰는 법을 알려 주게
 - [hyperframes #7689](https://github.com/heygen-com/hyperframes/pull/7689) 없어진 스킬을 찾다가 빌드가 멈추던 것
 - [hyperframes #7608](https://github.com/heygen-com/hyperframes/pull/7608) 띄어쓰기 있는 폴더 이름도 안내된 `cd` 명령 그대로 되게
@@ -327,16 +332,13 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>리뷰를 기다리는 PR 58개</b></summary>
+<summary><b>리뷰를 기다리는 PR 53개</b></summary>
 
 <br>
 
 - [ragflow #23809](https://github.com/infiniflow/ragflow/pull/23809) 태그·노드 제목·스페이스 이름 입력창에서 한글 조합을 끝내는 Enter에 덜 친 글자가 저장되지 않게
 - [comprehensive-rust #3375](https://github.com/google/comprehensive-rust/pull/3375) 러스트 강의 한국어판 맞춤법 수정 ('일일히' → '일일이', '엑세스' → '액세스' 등)
 - [a2ui #4828](https://github.com/a2ui-project/a2ui/pull/4828) 위젯 설명 입력창에서 한글 조합을 끝내는 Enter에 프롬프트가 전송되지 않게
-- [logto #10275](https://github.com/logto-io/logto/pull/10275) 한국어 오류 메시지 3개에 중국어가 그대로 남아 있던 것을 번역
-- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) 외곽선 레이어 위에 같은 글자를 겹쳐 그린 자막을 대비 검사가 오류로 잡지 않게, 위 글자로만 재도록
-- [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) 자막 단어를 바꾼 대본에서 자막 컴포넌트가 멈추지 않고 단어를 묶게 (승인 후 stale 봇에 닫힌 #7690 다시 올림)
 - [adk-python #8695](https://github.com/google/adk-python/pull/8695) 평가 결과 상세 출력을 글자 수가 아니라 터미널 칸 수로 줄바꿈해서, 한중일 글자가 화면 밖으로 넘치지 않게
 - [react #9120](https://github.com/primer/react/pull/9120) 한글 조합을 끝내려고 누른 Esc에 팝업·대화상자가 같이 닫히지 않게
 - [memgraph #5670](https://github.com/memgraph/memgraph/pull/5670) 빈 구분자로 split할 때 바이트가 아니라 글자 단위로 나눠서, 한글이 깨진 바이트 조각이 되지 않게
@@ -348,7 +350,6 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [adk-web #572](https://github.com/google/adk-web/pull/572) 세션 이름·사용자 ID 편집과 평가 메시지 편집에서 조합 중 Enter·Esc에 저장되거나 취소되던 것
 - [hyperframes #9762](https://github.com/heygen-com/hyperframes/pull/9762) 내보낸 자막 한 줄 길이를 화면 폭으로 재서, 한글도 영어처럼 딱 맞게 (#7564가 기한이 지나 닫혀 다시 올림)
 - [hyperframes #9761](https://github.com/heygen-com/hyperframes/pull/9761) UTF-8이 아닌 자막 파일은 깨진 글자로 들여오지 않고 거절하게 (#7559가 기한이 지나 닫혀 다시 올림)
-- [hyperframes #9760](https://github.com/heygen-com/hyperframes/pull/9760) 렌더를 띄운 프로세스가 끝나서 렌더가 취소되면, 왜 멈췄는지와 계속 돌리는 방법을 알려 줍니다
 - [hyperframes #9536](https://github.com/heygen-com/hyperframes/pull/9536) 깨진 영상 때문에 렌더가 멈추면 Docker 대신 그 파일 이름과 확인 방법을 알려 줍니다
 - [pyhwp #250](https://github.com/mete0r/pyhwp/pull/250) 한글(HWP) 변환 도구를 새로 깔면 six가 없어 바로 멈추던 문제를 의존성에 넣어 고침
 - [Themes #698](https://github.com/TryGhost/Themes/pull/698) Ghost 공식 테마에 한국어 번역 추가 (119개 문구)
@@ -378,7 +379,6 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [validator.js #2962](https://github.com/validatorjs/validator.js/pull/2962) 한국의 새 여권번호를 '틀린 번호'라고 하던 것
 - [hyperframes #7703](https://github.com/heygen-com/hyperframes/pull/7703) '자막을 읽을 시간이 없다'는 경고에 예외로 두는 방법을 알려 주게
 - [hyperframes #7693](https://github.com/heygen-com/hyperframes/pull/7693) 문서: 변수는 먼저 선언해야 화면에 붙는다는 것
-- [hyperframes #7692](https://github.com/heygen-com/hyperframes/pull/7692) 문서: 같은 요소를 두 번 움직일 때 필요한 설정 한 줄
 - [learnharness #698](https://github.com/amosblomqvist/learnharness/pull/698) 이름 바꾸기·폴더 입력칸에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게
 - [hermes-agent #153677](https://github.com/NousResearch/hermes-agent/pull/153677) 팀원 답장의 한글이 `\uXXXX`로 깨져 나오던 것
 - [hyperframes #7558](https://github.com/heygen-com/hyperframes/pull/7558) 타이핑·떨어지는 글자 효과에서 이모지와 한글이 깨지지 않게
@@ -470,7 +470,7 @@ LangChain·RAG로 LLM을 처음 제품에 붙였습니다.
 <tr><td align="center"><b>2025</b><br><sub>레포 45</sub><br><sub>커밋 852</sub></td><td>
 건강·운동 앱을 다섯 개 만들었습니다. 후반엔 에이전트를 직접 짜기 시작했습니다.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>레포 57</sub><br><sub>커밋 6,115</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>레포 57</sub><br><sub>커밋 6,120</sub></td><td>
 에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에, 12월엔 구글 플레이에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋입니다.</b>
 </td></tr>
 </table>
