@@ -334,5 +334,13 @@
   "google/comprehensive-rust": {
     "ko": "구글 안드로이드 팀이 만든 4일짜리 러스트 강의 (여러 언어 번역판)",
     "en": "Four-day Rust course by Google's Android team, with translations"
+  },
+  "youzan/vant": {
+    "ko": "모바일 웹앱용 가볍고 커스터마이즈 쉬운 Vue UI 라이브러리 (TypeScript)",
+    "en": "Lightweight, customizable Vue UI library for mobile web apps (TypeScript)"
+  },
+  "lfnovo/open-notebook": {
+    "ko": "NotebookLM을 더 유연하게 다시 만든 오픈소스 구현 (Python·TypeScript)",
+    "en": "Open-source take on NotebookLM with more flexibility and features (Python, TypeScript)"
   }
 }
