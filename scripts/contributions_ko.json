@@ -191,5 +191,21 @@
   "heygen-com/hyperframes#10452": "검사가 실패하면 어느 섹션·어떤 코드 때문인지 이름을 대 주게",
   "youzan/vant#14012": "한국어(ko-KR) 번역의 어색하거나 틀린 문구 바로잡기",
   "lfnovo/open-notebook#1758": "세션·검색 입력창에서 한글 조합 중 Enter는 IME에 맡겨 글자가 끊기지 않게",
-  "heygen-com/hyperframes#10536": "OS 이모지 폰트를 대체 글꼴로만 써도 font-face 없음 검사에 걸리는 문제 제보"
+  "heygen-com/hyperframes#10536": "OS 이모지 폰트를 대체 글꼴로만 써도 font-face 없음 검사에 걸리는 문제 제보",
+  "heygen-com/hyperframes#10664": "타임라인 편집 명령(이동·자르기·나누기 등)이 시간이 지정된 SVG 클립에도 먹히게",
+  "heygen-com/hyperframes#10661": "timeline trim --start가 클립을 옮기지 않고 앞부분을 잘라 내게",
+  "heygen-com/hyperframes#10658": "이름이 한글·일본어인 Figma 프레임이 한 폴더에 뒤섞이지 않게",
+  "heygen-com/hyperframes#10656": "이름이 한글·일본어인 변수들이 같은 CSS 이름을 나눠 쓰지 않게",
+  "heygen-com/hyperframes#10556": "같은 소리의 구간이 모두 똑같이 줄었을 때 경고를 한 번만 내게",
+  "heygen-com/hyperframes#10549": "타임라인 라벨에서 악센트 붙은 단어와 이모지가 쪼개지지 않게",
+  "heygen-com/hyperframes#10548": "한중일 대본의 음성 비용을 음절 수로 계산하게",
+  "anthropics/claude-quickstarts#595": "예제 채팅창에서 한글 조합을 끝내는 Enter에 메시지가 보내지지 않게",
+  "google/adk-recipes#2971": "품질 점검 에이전트 화면에서 한글 조합 중 Enter·Escape는 IME에 맡기게",
+  "google/adk-recipes#2970": "장기 실행 에이전트 화면에서 한글 조합 중 Enter·Escape는 IME에 맡기게",
+  "microsoft/fluentui#37494": "콤보박스·태그 선택기가 한글 조합을 끝내는 키에 반응하지 않게",
+  "symfony/symfony#69833": "Validator의 한국어 번역 검수",
+  "heygen-com/hyperframes#10553": "share가 이름 속 한글 자모·전각 기호·반각 가나를 \\u 코드로 찍는 문제 제보",
+  "heygen-com/hyperframes#10552": "SRT를 가져올 때 {\\an8} 같은 ASS 태그가 자막 글자로 남는 문제 제보",
+  "heygen-com/hyperframes#10551": "공백만 있는 줄로 나뉜 VTT 자막 두 개가 하나로 합쳐지는 문제 제보",
+  "heygen-com/hyperframes#10550": "확대한 영상이 overflow:hidden 틀을 덮기만 해도 넘침으로 잡히는 문제 제보"
 }

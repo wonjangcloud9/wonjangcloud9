@@ -113,8 +113,8 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-f092731ddc.svg">
-  <img src="./assets/dashboard-light-f092731ddc.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-68a1751f93.svg">
+  <img src="./assets/dashboard-light-68a1751f93.svg" alt="Wonjang Lab dashboard — repos, commits, languages, subjects, open-source contributions" width="100%">
 </picture>
 </div>
 
@@ -124,19 +124,19 @@ The one I spent longest on is #006, the museum. I built a three-story hall and t
 
 <br>
 
-Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 169 pull requests and 24 issues across 86 projects, 98 merged so far.
+Problems I hit while using a tool, fixed or reported. Many only show up when you work in Korean, such as IME input and Korean captions. 181 pull requests and 28 issues across 89 projects, 100 merged so far.
 
 | Project | What it is | Mine |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 111k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;50<br>35&nbsp;merged<br>9&nbsp;issues |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 112k</sub> | Framework that renders HTML, CSS and GSAP to video frame by frame in headless Chrome, with a CLI linter and checker (TypeScript) | PR&nbsp;57<br>35&nbsp;merged<br>13&nbsp;issues |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI's advanced React components (Data Grid, Date Pickers, Charts) | PR&nbsp;6<br>5&nbsp;merged |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | Python library that generates fake test data in many locales | PR&nbsp;5<br>5&nbsp;merged |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | Generates fake test data such as names, addresses and phone numbers, per locale (TypeScript) | PR&nbsp;3<br>3&nbsp;merged |
 | **[datafaker](https://github.com/datafaker-net/datafaker)**<br><sub>★ 1.8k</sub> | Java library for generating fake test data (the successor to Java Faker) | PR&nbsp;3<br>3&nbsp;merged |
-| **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 413</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>3&nbsp;merged |
+| **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 414</sub> | PHP library that calculates public holidays per country | PR&nbsp;3<br>3&nbsp;merged |
 
 <details>
-<summary><b>80 more projects</b></summary>
+<summary><b>83 more projects</b></summary>
 
 <br>
 
@@ -146,11 +146,12 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[ant-design](https://github.com/ant-design/ant-design)**<br><sub>★ 101k</sub> | Ant Design, the enterprise React UI library (TypeScript) | PR&nbsp;2<br>2&nbsp;merged |
 | **[memos](https://github.com/usememos/memos)**<br><sub>★ 65k</sub> | Open-source self-hosted note-taking app that collects your thoughts in a personal timeline (Go) | PR&nbsp;2<br>2&nbsp;merged |
 | **[filament](https://github.com/filamentphp/filament)**<br><sub>★ 33k</sub> | Framework for building admin panels and business apps with Laravel (PHP) | PR&nbsp;2<br>2&nbsp;merged |
+| **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 32k</sub> | Symfony, the PHP web framework and its components (PHP) | PR&nbsp;2<br>2&nbsp;merged |
 | **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | Microsoft's AI-powered tool for connecting, exploring and visualizing data (Python, TypeScript) | PR&nbsp;2<br>2&nbsp;merged |
 | **[thinkrail](https://github.com/JetBrains/thinkrail)**<br><sub>★ 8.6k</sub> | JetBrains' desktop and web IDE for AI coding agents (TypeScript) | PR&nbsp;2<br>2&nbsp;merged |
 | **[date-holidays](https://github.com/commenthol/date-holidays)**<br><sub>★ 1.1k</sub> | Library that computes public holidays by country and region, including lunar festivals and substitute-holiday rules (JavaScript) | PR&nbsp;2<br>2&nbsp;merged |
 | **[addressing](https://github.com/commerceguys/addressing)**<br><sub>★ 973</sub> | PHP library of address formats and subdivision data for every country (used by Drupal Commerce) | PR&nbsp;2<br>2&nbsp;merged |
-| **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 406</sub> | PHP extension that adds business-day and holiday calculations to the Carbon date library | PR&nbsp;2<br>2&nbsp;merged |
+| **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 407</sub> | PHP extension that adds business-day and holiday calculations to the Carbon date library | PR&nbsp;2<br>2&nbsp;merged |
 | **[definitions](https://github.com/holidays/definitions)**<br><sub>★ 119</sub> | Per-country public holiday definitions in YAML, the data behind the Ruby holidays gem | PR&nbsp;2<br>2&nbsp;merged |
 | **[element-plus](https://github.com/element-plus/element-plus)**<br><sub>★ 28k</sub> | UI component library for Vue 3 (TypeScript) | PR&nbsp;2<br>1&nbsp;merged |
 | **[countries](https://github.com/countries/countries)**<br><sub>★ 2.4k</sub> | Ruby library with ISO country data: codes, currencies and phone number rules (Ruby) | PR&nbsp;2<br>1&nbsp;merged |
@@ -158,13 +159,13 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 122k</sub> | three.js, the 3D graphics library for the web, and its editor (JavaScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[material-ui](https://github.com/mui/material-ui)**<br><sub>★ 100k</sub> | MUI, the React component library implementing Google's Material Design | PR&nbsp;1<br>1&nbsp;merged |
 | **[echarts](https://github.com/apache/echarts)**<br><sub>★ 68k</sub> | Apache's charting and visualization library for the web (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
-| **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 31k</sub> | Symfony, the PHP web framework and its components (PHP) | PR&nbsp;1<br>1&nbsp;merged |
 | **[emscripten](https://github.com/emscripten-core/emscripten)**<br><sub>★ 28k</sub> | Toolchain that compiles C and C++ to WebAssembly | PR&nbsp;1<br>1&nbsp;merged |
 | **[faker](https://github.com/joke2k/faker)**<br><sub>★ 20k</sub> | Python library that generates fake test data such as names, addresses and phone numbers, per locale | PR&nbsp;1<br>1&nbsp;merged |
 | **[decap-cms](https://github.com/decaporg/decap-cms)**<br><sub>★ 20k</sub> | Open-source CMS for static sites that uses a Git repository as its backend (formerly Netlify CMS) | PR&nbsp;1<br>1&nbsp;merged |
 | **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | Open-source OIDC-based sign-in and auth service (an Auth0 alternative) | PR&nbsp;1<br>1&nbsp;merged |
 | **[yii2](https://github.com/yiisoft/yii2)**<br><sub>★ 14k</sub> | Yii 2, a PHP web framework | PR&nbsp;1<br>1&nbsp;merged |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | Ant Design Mobile, the React UI library for mobile web (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
+| **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | World countries data (names, capitals, currencies, translations) in JSON, CSV, XML and YAML | PR&nbsp;1<br>1&nbsp;merged |
 | **[kumo](https://github.com/cloudflare/kumo)**<br><sub>★ 4.4k</sub> | Cloudflare's React component library used in its dashboard, built on Base UI and Tailwind (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
 | **[match-sorter](https://github.com/kentcdodds/match-sorter)**<br><sub>★ 4.1k</sub> | JavaScript library that filters and sorts a list by how well each item matches a query | PR&nbsp;1<br>1&nbsp;merged |
@@ -172,7 +173,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[squire](https://github.com/squirephp/squire)**<br><sub>★ 1.1k</sub> | Laravel package with reference data such as countries, regions and currencies (PHP) | PR&nbsp;1<br>1&nbsp;merged |
 | **[table](https://github.com/gajus/table)**<br><sub>★ 981</sub> | Node.js library that draws text tables in the terminal, with tens of millions of weekly downloads | PR&nbsp;1<br>1&nbsp;merged |
 | **[phone](https://github.com/AfterShip/phone)**<br><sub>★ 925</sub> | Validates mobile phone numbers and normalizes them to E.164 (TypeScript) | PR&nbsp;1<br>1&nbsp;merged |
-| **[humanize](https://github.com/python-humanize/humanize)**<br><sub>★ 778</sub> | Library that turns numbers, dates and file sizes into human-readable text (Python) | PR&nbsp;1<br>1&nbsp;merged |
+| **[humanize](https://github.com/python-humanize/humanize)**<br><sub>★ 779</sub> | Library that turns numbers, dates and file sizes into human-readable text (Python) | PR&nbsp;1<br>1&nbsp;merged |
 | **[country-region-data](https://github.com/country-regions/country-region-data)**<br><sub>★ 447</sub> | Country and region lists, aligned with ISO 3166-2 | PR&nbsp;1<br>1&nbsp;merged |
 | **[carbon](https://github.com/CarbonPHP/carbon)**<br><sub>★ 216</sub> | Date and time library for PHP, the one Laravel ships with. Prints phrases like '3 minutes ago' in many languages (PHP) | PR&nbsp;1<br>1&nbsp;merged |
 | **[tdesign-common](https://github.com/Tencent/tdesign-common)**<br><sub>★ 198</sub> | Styles, utilities and locale files shared by every framework version of TDesign, Tencent's design system | PR&nbsp;1<br>1&nbsp;merged |
@@ -183,6 +184,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[Ghost](https://github.com/TryGhost/Ghost)**<br><sub>★ 56k</sub> | Ghost, the publishing platform with newsletters and memberships (JavaScript) | PR&nbsp;2 |
 | **[validator.js](https://github.com/validatorjs/validator.js)**<br><sub>★ 24k</sub> | String validation library: emails, passport numbers and so on (JavaScript) | PR&nbsp;2 |
 | **[cloudflare-os](https://github.com/cloudflare/cloudflare-os)**<br><sub>★ 12k</sub> | Agent workspace built on Cloudflare Workers (TypeScript) | PR&nbsp;2 |
+| **[adk-recipes](https://github.com/google/adk-recipes)**<br><sub>★ 11k</sub> | Small, runnable agents built with Google's Agent Development Kit | PR&nbsp;2 |
 | **[Ant-Media-Server](https://github.com/ant-media/Ant-Media-Server)**<br><sub>★ 4.8k</sub> | Streaming server with ~0.5 s latency over WebRTC (Java) | 2&nbsp;issues |
 | **[awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins)**<br><sub>★ 2.0k</sub> | Curated list of Claude Code plugins | PR&nbsp;2 |
 | **[bloom](https://github.com/safety-research/bloom)**<br><sub>★ 1.4k</sub> | Pipeline that automatically evaluates how often an LLM shows a given behaviour (Python) | 2&nbsp;issues |
@@ -198,16 +200,17 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[plyr](https://github.com/sampotts/plyr)**<br><sub>★ 30k</sub> | HTML5, YouTube and Vimeo media player (JavaScript) | 1&nbsp;issue |
 | **[vant](https://github.com/youzan/vant)**<br><sub>★ 24k</sub> | Lightweight, customizable Vue UI library for mobile web apps (TypeScript) | PR&nbsp;1 |
 | **[lexical](https://github.com/meta/lexical)**<br><sub>★ 24k</sub> | Meta's extensible text editor framework for the web (TypeScript) | PR&nbsp;1 |
+| **[claude-quickstarts](https://github.com/anthropics/claude-quickstarts)**<br><sub>★ 23k</sub> | Anthropic's official starter projects for the Claude API | PR&nbsp;1 |
 | **[adk-python](https://github.com/google/adk-python)**<br><sub>★ 23k</sub> | Google's Agent Development Kit for building AI agents, Python edition | PR&nbsp;1 |
 | **[xterm.js](https://github.com/xtermjs/xterm.js)**<br><sub>★ 21k</sub> | Web terminal library behind the terminals in VS Code, Cursor and other apps (TypeScript) | PR&nbsp;1 |
 | **[sveltejs/kit](https://github.com/sveltejs/kit)**<br><sub>★ 21k</sub> | Svelte's full-stack web framework: routing, SSR, redirects | PR&nbsp;1 |
 | **[Fuse](https://github.com/krisk/Fuse)**<br><sub>★ 21k</sub> | Lightweight fuzzy-search library (JavaScript) | PR&nbsp;1 |
+| **[fluentui](https://github.com/microsoft/fluentui)**<br><sub>★ 20k</sub> | Microsoft's Fluent UI design system components for the web (React) | PR&nbsp;1 |
 | **[a2ui](https://github.com/a2ui-project/a2ui)**<br><sub>★ 20k</sub> | A2UI, Google's open protocol for AI agents to send declarative UI | PR&nbsp;1 |
-| **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI component library (TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 19k</sub> | Agent harness for learning difficult things (TypeScript) | PR&nbsp;1 |
+| **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI component library (TypeScript) | PR&nbsp;1 |
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | JavaScript bundler written in Rust, the default bundler of Vite 8 (Rust, TypeScript) | 1&nbsp;issue |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | Toss's small, fast utility library that replaces lodash (TypeScript) | PR&nbsp;1 |
-| **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | React UI design system from the Douyin (TikTok) team (TypeScript) | PR&nbsp;1 |
 | **[vercel/eve](https://github.com/vercel/eve)**<br><sub>★ 6.3k</sub> | Vercel's open framework for building agents (TypeScript) | 1&nbsp;issue |
 | **[memgraph](https://github.com/memgraph/memgraph)**<br><sub>★ 4.7k</sub> | In-memory graph database queried with Cypher (C++) | PR&nbsp;1 |
 | **[react](https://github.com/primer/react)**<br><sub>★ 4.0k</sub> | React components of Primer, the design system behind GitHub's UI | PR&nbsp;1 |
@@ -218,7 +221,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[adk-web](https://github.com/google/adk-web)**<br><sub>★ 1.1k</sub> | Google's developer UI for chatting with, evaluating and debugging agents built with the Agent Development Kit (Angular, TypeScript) | PR&nbsp;1 |
 | **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.0k</sub> | Curated list of Claude Code plugins: slash commands, subagents, MCP servers and hooks (Markdown) | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 903</sub> | .NET library for per-country holidays and working days (C#) | PR&nbsp;1 |
-| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 618</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
+| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 617</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
 | **[transliterate](https://github.com/sindresorhus/transliterate)**<br><sub>★ 325</sub> | Library that transliterates Unicode characters to Latin letters (JavaScript) | 1&nbsp;issue |
 | **[pyhwp](https://github.com/mete0r/pyhwp)**<br><sub>★ 302</sub> | Python library and CLI that reads Hancom HWP v5 documents and converts them to text, HTML and ODT (Python) | PR&nbsp;1 |
 | **[Themes](https://github.com/TryGhost/Themes)**<br><sub>★ 96</sub> | Ghost's official themes and their translations (Handlebars) | PR&nbsp;1 |
@@ -227,17 +230,18 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 
 **Recently merged**
 
+- [symfony #69833](https://github.com/symfony/symfony/pull/69833) [Validator] Review Korean (ko) translation
 - [hyperframes #10403](https://github.com/heygen-com/hyperframes/pull/10403) fix(cli): list an invalid data-width or data-height at the default size, not NaN
 - [logto #10275](https://github.com/logto-io/logto/pull/10275) fix(phrases): translate Korean Management API errors left in Chinese
 - [yii2 #21188](https://github.com/yiisoft/yii2/pull/21188) Fix #21188: Fix Korean translations of the required value and image width validation messages
 - [decap-cms #8128](https://github.com/decaporg/decap-cms/pull/8128) fix(locales): fix Korean typos and translate the workflow card's author line
-- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) fix(check): measure a caption drawn as stacked copies by its top copy
 
 <details>
-<summary><b>93 earlier merged pull requests</b></summary>
+<summary><b>95 earlier merged pull requests</b></summary>
 
 <br>
 
+- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) fix(check): measure a caption drawn as stacked copies by its top copy
 - [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) fix(registry): caption components group a replaced transcript instead of crashing
 - [echarts #21948](https://github.com/apache/echarts/pull/21948) fix(i18n): fix mistranslations and typos in langKO
 - [emscripten #28647](https://github.com/emscripten-core/emscripten/pull/28647) [wasm-sourcemap] Prefix the sourceMappingURL with its UTF-8 byte length
@@ -281,6 +285,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [datafaker #1995](https://github.com/datafaker-net/datafaker/pull/1995) Use current Korean provinces and assigned postcode prefixes
 - [ant-design #59982](https://github.com/ant-design/ant-design/pull/59982) fix(locale): fix word order and particles in ko_KR form validation messages
 - [thinkrail #1475](https://github.com/JetBrains/thinkrail/pull/1475) feat(locales): add a Korean translation
+- [semi-design #4117](https://github.com/DouyinFE/semi-design/pull/4117) fix(locale): add missing Korean Upload crop text and fix wrong ko_KR strings
 - [three.js #35694](https://github.com/mrdoob/three.js/pull/35694) Editor: Translate the remaining English strings in Korean.
 - [hyperframes #8701](https://github.com/heygen-com/hyperframes/pull/8701) fix(producer): a local span render skips the Lambda plan cap
 - [squire #132](https://github.com/squirephp/squire/pull/132) Update South Korean regions: rename KR-42 Gangwon, add KR-50 Sejong
@@ -335,10 +340,21 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>56 pull requests in review</b></summary>
+<summary><b>66 pull requests in review</b></summary>
 
 <br>
 
+- [hyperframes #10664](https://github.com/heygen-com/hyperframes/pull/10664) fix(cli): timeline edits work on timed svg clips
+- [hyperframes #10661](https://github.com/heygen-com/hyperframes/pull/10661) fix(cli): timeline trim --start cuts into the clip instead of moving it
+- [hyperframes #10658](https://github.com/heygen-com/hyperframes/pull/10658) fix(cli): keep Figma frames named in Korean or Japanese in separate folders
+- [hyperframes #10656](https://github.com/heygen-com/hyperframes/pull/10656) fix(core): variables named in Korean or Japanese no longer share one CSS name
+- [hyperframes #10556](https://github.com/heygen-com/hyperframes/pull/10556) fix(producer): warn once for a sound whose slots are all shortened alike
+- [hyperframes #10549](https://github.com/heygen-com/hyperframes/pull/10549) fix(core): timeline labels keep accented words whole and emoji intact
+- [hyperframes #10548](https://github.com/heygen-com/hyperframes/pull/10548) fix(cli): price Chinese, Japanese and Korean scripts by syllables
+- [claude-quickstarts #595](https://github.com/anthropics/claude-quickstarts/pull/595) Don't send chat messages on the Enter that commits IME composition
+- [adk-recipes #2971](https://github.com/google/adk-recipes/pull/2971) fix(ambient-quality-agent): ignore Enter/Escape during IME composition
+- [fluentui #37494](https://github.com/microsoft/fluentui/pull/37494) fix(react-combobox, react-tag-picker): ignore keys that end IME composition
+- [adk-recipes #2970](https://github.com/google/adk-recipes/pull/2970) fix(long-horizon-harness): ignore Enter/Escape during IME composition
 - [hyperframes #10453](https://github.com/heygen-com/hyperframes/pull/10453) fix(render): the lint hint names the flag that acts on what lint found
 - [hyperframes #10452](https://github.com/heygen-com/hyperframes/pull/10452) fix(check): a failed check names the sections and codes that failed it
 - [vant #14012](https://github.com/youzan/vant/pull/14012) fix(locale): correct Korean (ko-KR) translations
@@ -370,7 +386,6 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 - [vscode #350140](https://github.com/microsoft/vscode/pull/350140) Fix terminal IME composition rendering below the cursor in Modern UI
 - [javascript #10976](https://github.com/clerk/javascript/pull/10976) chore(localizations): Fill in the missing Korean (ko-KR) translations
 - [naive-ui #8270](https://github.com/tusen-ai/naive-ui/pull/8270) fix(locale): translate weekPlaceholder in the Korean locale
-- [semi-design #4117](https://github.com/DouyinFE/semi-design/pull/4117) fix(locale): add missing Korean Upload crop text and fix wrong ko_KR strings
 - [hoppscotch #6829](https://github.com/hoppscotch/hoppscotch/pull/6829) chore(common): complete Korean (ko) translations
 - [DateTimeExtensions #290](https://github.com/joaomatossilva/DateTimeExtensions/pull/290) Fix ko-KR substitute holidays (Chuseok 2028 hang) and add Jeheonjeol
 - [Ghost #33258](https://github.com/TryGhost/Ghost/pull/33258) 🌐 Filled empty Korean (ko) translations
@@ -399,10 +414,14 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 </details>
 
 <details>
-<summary><b>24 issues reported</b></summary>
+<summary><b>28 issues reported</b></summary>
 
 <br>
 
+- [hyperframes #10553](https://github.com/heygen-com/hyperframes/issues/10553) share prints Korean jamo, full-width punctuation and half-width kana in names as \u escapes
+- [hyperframes #10552](https://github.com/heygen-com/hyperframes/issues/10552) SRT import keeps ASS override tags such as {\an8} as caption text
+- [hyperframes #10551](https://github.com/heygen-com/hyperframes/issues/10551) VTT import merges two cues when a whitespace-only line separates them
+- [hyperframes #10550](https://github.com/heygen-com/hyperframes/issues/10550) container_overflow flags a zoomed-in video that covers its overflow:hidden frame
 - [hyperframes #10536](https://github.com/heygen-com/hyperframes/issues/10536) font_family_without_font_face fails check on OS emoji fonts used as a fallback
 - [transliterate #45](https://github.com/sindresorhus/transliterate/issues/45) Support Korean (Hangul)
 - [github-mcp-server #4092](https://github.com/github/github-mcp-server/issues/4092) MarkdownEditor: the Enter that confirms an IME conversion continues the list mid-word
@@ -477,7 +496,7 @@ LangChain and RAG put an LLM in a product for the first time.
 <tr><td align="center"><b>2025</b><br><sub>45 repos</sub><br><sub>852 commits</sub></td><td>
 Five health apps. Late in the year I stopped using other people's agents and <b>started writing my own</b>.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>58 repos</sub><br><sub>6,168 commits</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>59 repos</sub><br><sub>6,228 commits</sub></td><td>
 Shipped agent tools to npm and PyPI. In September I opened eight web services in four days with nanika; in October vibing went out on the App Store, and in December on Google Play. In November I had AI build games and opened ten of them, and rebuilt Custo as a CUTIE STREET fan site. <b>My highest-commit year.</b>
 </td></tr>
 </table>
@@ -514,5 +533,5 @@ TypeScript · Next.js · React · Capacitor · Python · Rust · Flutter · Supa
   <img src="https://raw.githubusercontent.com/wonjangcloud9/wonjangcloud9/output/snake-light.svg" alt="A snake eating my contribution graph">
 </picture>
 
-<sub>204 of my 368 repos are private because they hold keys or personal data. The numbers above include private commits.</sub>
+<sub>205 of my 369 repos are private because they hold keys or personal data. The numbers above include private commits.</sub>
 </div>

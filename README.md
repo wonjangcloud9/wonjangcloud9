@@ -113,8 +113,8 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-f092731ddc.svg">
-  <img src="./assets/dashboard-light-f092731ddc.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark-68a1751f93.svg">
+  <img src="./assets/dashboard-light-68a1751f93.svg" alt="원장 실험실 현황판 — 레포·커밋·언어·주제·오픈소스 기여" width="100%">
 </picture>
 </div>
 
@@ -124,19 +124,19 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 <br>
 
-쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 86곳에 PR 169개와 이슈 24개를 냈고, 그중 98개가 머지됐습니다.
+쓰다가 걸린 문제를 고쳐서 보내거나 알렸습니다. 한글 입력이나 한국어 자막처럼, 한국어로 써야 보이는 문제가 많습니다. 프로젝트 89곳에 PR 181개와 이슈 28개를 냈고, 그중 100개가 머지됐습니다.
 
 | 프로젝트 | 어떤 저장소인가 | 낸 것 |
 |---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 111k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;50<br>머지&nbsp;35<br>이슈&nbsp;9 |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br><sub>★ 112k</sub> | HTML·CSS·GSAP로 쓴 화면을 헤드리스 크롬으로 프레임마다 찍어 영상으로 만드는 프레임워크. CLI에 린트·검사기가 딸려 있습니다 (TypeScript) | PR&nbsp;57<br>머지&nbsp;35<br>이슈&nbsp;13 |
 | **[mui-x](https://github.com/mui/mui-x)**<br><sub>★ 5.9k</sub> | MUI의 고급 React 컴포넌트 모음 (데이터 그리드·날짜 선택기·차트) | PR&nbsp;6<br>머지&nbsp;5 |
 | **[mimesis](https://github.com/lk-geimfari/mimesis)**<br><sub>★ 4.9k</sub> | 테스트용 가짜 데이터를 여러 언어로 만들어 주는 Python 라이브러리 | PR&nbsp;5<br>머지&nbsp;5 |
 | **[faker](https://github.com/faker-js/faker)**<br><sub>★ 16k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 라이브러리 (TypeScript) | PR&nbsp;3<br>머지&nbsp;3 |
 | **[datafaker](https://github.com/datafaker-net/datafaker)**<br><sub>★ 1.8k</sub> | 테스트용 가짜 데이터를 만드는 Java 라이브러리 (Java Faker의 후속) | PR&nbsp;3<br>머지&nbsp;3 |
-| **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 413</sub> | 나라별 공휴일을 계산해 주는 PHP 라이브러리 | PR&nbsp;3<br>머지&nbsp;3 |
+| **[holidays](https://github.com/spatie/holidays)**<br><sub>★ 414</sub> | 나라별 공휴일을 계산해 주는 PHP 라이브러리 | PR&nbsp;3<br>머지&nbsp;3 |
 
 <details>
-<summary><b>나머지 프로젝트 80곳</b></summary>
+<summary><b>나머지 프로젝트 83곳</b></summary>
 
 <br>
 
@@ -146,11 +146,12 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[ant-design](https://github.com/ant-design/ant-design)**<br><sub>★ 101k</sub> | 엔터프라이즈용 React UI 라이브러리 Ant Design (TypeScript) | PR&nbsp;2<br>머지&nbsp;2 |
 | **[memos](https://github.com/usememos/memos)**<br><sub>★ 65k</sub> | 내 서버에 직접 띄우는 오픈소스 메모 앱. 생각을 타임라인으로 모아 둡니다 (Go) | PR&nbsp;2<br>머지&nbsp;2 |
 | **[filament](https://github.com/filamentphp/filament)**<br><sub>★ 33k</sub> | Laravel로 관리자 화면·업무용 앱을 빠르게 만드는 프레임워크 (PHP) | PR&nbsp;2<br>머지&nbsp;2 |
+| **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 32k</sub> | PHP 웹 프레임워크 Symfony와 그 컴포넌트 (PHP) | PR&nbsp;2<br>머지&nbsp;2 |
 | **[data-formulator](https://github.com/microsoft/data-formulator)**<br><sub>★ 18k</sub> | AI와 대화하며 데이터를 연결·탐색하고 차트로 그리는 마이크로소프트의 데이터 분석 도구 (Python·TypeScript) | PR&nbsp;2<br>머지&nbsp;2 |
 | **[thinkrail](https://github.com/JetBrains/thinkrail)**<br><sub>★ 8.6k</sub> | JetBrains가 만든 AI 코딩 에이전트용 데스크톱·웹 IDE (TypeScript) | PR&nbsp;2<br>머지&nbsp;2 |
 | **[date-holidays](https://github.com/commenthol/date-holidays)**<br><sub>★ 1.1k</sub> | 나라·지역별 공휴일을 계산해 주는 라이브러리. 음력 명절과 대체공휴일 규칙도 다룹니다 (JavaScript) | PR&nbsp;2<br>머지&nbsp;2 |
 | **[addressing](https://github.com/commerceguys/addressing)**<br><sub>★ 973</sub> | 나라별 주소 형식과 행정구역 데이터를 담은 PHP 라이브러리 (Drupal Commerce가 사용) | PR&nbsp;2<br>머지&nbsp;2 |
-| **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 406</sub> | 날짜 라이브러리 Carbon에 영업일·공휴일 계산을 더해 주는 PHP 확장 | PR&nbsp;2<br>머지&nbsp;2 |
+| **[business-day](https://github.com/kylekatarnls/business-day)**<br><sub>★ 407</sub> | 날짜 라이브러리 Carbon에 영업일·공휴일 계산을 더해 주는 PHP 확장 | PR&nbsp;2<br>머지&nbsp;2 |
 | **[definitions](https://github.com/holidays/definitions)**<br><sub>★ 119</sub> | 나라별 공휴일을 YAML로 적어 둔 정의 파일 모음. Ruby holidays 젬이 이걸 읽습니다 | PR&nbsp;2<br>머지&nbsp;2 |
 | **[element-plus](https://github.com/element-plus/element-plus)**<br><sub>★ 28k</sub> | Vue 3용 UI 컴포넌트 라이브러리 (TypeScript) | PR&nbsp;2<br>머지&nbsp;1 |
 | **[countries](https://github.com/countries/countries)**<br><sub>★ 2.4k</sub> | 나라마다 국가 코드·통화·전화번호 규칙 같은 정보를 담은 라이브러리 (Ruby) | PR&nbsp;2<br>머지&nbsp;1 |
@@ -158,13 +159,13 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[three.js](https://github.com/mrdoob/three.js)**<br><sub>★ 122k</sub> | 웹 3D 그래픽 라이브러리 three.js와 그 에디터 (JavaScript) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[material-ui](https://github.com/mui/material-ui)**<br><sub>★ 100k</sub> | 구글 머티리얼 디자인을 구현한 React 컴포넌트 라이브러리 MUI | PR&nbsp;1<br>머지&nbsp;1 |
 | **[echarts](https://github.com/apache/echarts)**<br><sub>★ 68k</sub> | 아파치 재단의 웹 차트·시각화 라이브러리 (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
-| **[symfony](https://github.com/symfony/symfony)**<br><sub>★ 31k</sub> | PHP 웹 프레임워크 Symfony와 그 컴포넌트 (PHP) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[emscripten](https://github.com/emscripten-core/emscripten)**<br><sub>★ 28k</sub> | C·C++ 코드를 WebAssembly로 컴파일하는 툴체인 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[faker](https://github.com/joke2k/faker)**<br><sub>★ 20k</sub> | 테스트용 가짜 이름·주소·전화번호를 나라별로 만들어 주는 파이썬 라이브러리 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[decap-cms](https://github.com/decaporg/decap-cms)**<br><sub>★ 20k</sub> | Git 저장소를 백엔드로 쓰는 정적 사이트용 오픈소스 CMS (옛 Netlify CMS) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[logto](https://github.com/logto-io/logto)**<br><sub>★ 15k</sub> | OIDC 기반 오픈소스 로그인·인증 서비스 (Auth0 대안) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[yii2](https://github.com/yiisoft/yii2)**<br><sub>★ 14k</sub> | PHP 웹 프레임워크 Yii 2 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[ant-design-mobile](https://github.com/ant-design/ant-design-mobile)**<br><sub>★ 12k</sub> | 모바일 웹용 React UI 라이브러리 Ant Design Mobile (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
+| **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | 틱톡(더우인) 팀이 만든 React UI 디자인 시스템 (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[countries](https://github.com/mledoze/countries)**<br><sub>★ 6.3k</sub> | 세계 나라 정보(이름·수도·통화·번역)를 JSON·CSV·XML·YAML로 담은 데이터 모음 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[kumo](https://github.com/cloudflare/kumo)**<br><sub>★ 4.4k</sub> | Cloudflare 대시보드에 쓰는 React 컴포넌트 라이브러리. Base UI와 Tailwind 위에 만들었습니다 (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[match-sorter](https://github.com/kentcdodds/match-sorter)**<br><sub>★ 4.1k</sub> | 검색어와 가장 잘 맞는 순서로 목록을 걸러 정렬해 주는 JavaScript 라이브러리 | PR&nbsp;1<br>머지&nbsp;1 |
@@ -172,7 +173,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[squire](https://github.com/squirephp/squire)**<br><sub>★ 1.1k</sub> | 국가·지역·통화 같은 기준 데이터를 주는 Laravel 패키지 (PHP) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[table](https://github.com/gajus/table)**<br><sub>★ 981</sub> | 터미널에 표를 그려 주는 Node.js 라이브러리. 주간 다운로드 수천만 회 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[phone](https://github.com/AfterShip/phone)**<br><sub>★ 925</sub> | 휴대폰 번호를 검사하고 국제 표기(+82…)로 맞춰 주는 라이브러리 (TypeScript) | PR&nbsp;1<br>머지&nbsp;1 |
-| **[humanize](https://github.com/python-humanize/humanize)**<br><sub>★ 778</sub> | 숫자·날짜·파일 크기를 사람이 읽기 좋은 말로 바꿔 주는 라이브러리 (Python) | PR&nbsp;1<br>머지&nbsp;1 |
+| **[humanize](https://github.com/python-humanize/humanize)**<br><sub>★ 779</sub> | 숫자·날짜·파일 크기를 사람이 읽기 좋은 말로 바꿔 주는 라이브러리 (Python) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[country-region-data](https://github.com/country-regions/country-region-data)**<br><sub>★ 447</sub> | 나라별 시·도 목록을 ISO 3166-2 기준으로 모아 둔 데이터 패키지 | PR&nbsp;1<br>머지&nbsp;1 |
 | **[carbon](https://github.com/CarbonPHP/carbon)**<br><sub>★ 216</sub> | PHP 날짜·시간 라이브러리. Laravel이 기본으로 쓰고, '3분 전' 같은 표현을 여러 언어로 만들어 줍니다 (PHP) | PR&nbsp;1<br>머지&nbsp;1 |
 | **[tdesign-common](https://github.com/Tencent/tdesign-common)**<br><sub>★ 198</sub> | 텐센트의 디자인 시스템 TDesign이 프레임워크별 구현에서 같이 쓰는 스타일·유틸·언어 파일 | PR&nbsp;1<br>머지&nbsp;1 |
@@ -183,6 +184,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[Ghost](https://github.com/TryGhost/Ghost)**<br><sub>★ 56k</sub> | 뉴스레터·멤버십 기능이 있는 출판 플랫폼 Ghost (JavaScript) | PR&nbsp;2 |
 | **[validator.js](https://github.com/validatorjs/validator.js)**<br><sub>★ 24k</sub> | 이메일·여권번호 같은 문자열 형식을 검사하는 라이브러리 (JavaScript) | PR&nbsp;2 |
 | **[cloudflare-os](https://github.com/cloudflare/cloudflare-os)**<br><sub>★ 12k</sub> | Cloudflare Workers 위에서 도는 에이전트 작업 공간 (TypeScript) | PR&nbsp;2 |
+| **[adk-recipes](https://github.com/google/adk-recipes)**<br><sub>★ 11k</sub> | 구글 Agent Development Kit으로 만든 바로 실행되는 에이전트 예제 모음 | PR&nbsp;2 |
 | **[Ant-Media-Server](https://github.com/ant-media/Ant-Media-Server)**<br><sub>★ 4.8k</sub> | WebRTC로 0.5초 지연 방송을 하는 스트리밍 서버 (Java) | 이슈&nbsp;2 |
 | **[awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins)**<br><sub>★ 2.0k</sub> | Claude Code 플러그인을 모아 둔 목록 | PR&nbsp;2 |
 | **[bloom](https://github.com/safety-research/bloom)**<br><sub>★ 1.4k</sub> | LLM이 특정 행동을 얼마나 하는지 자동으로 평가하는 파이프라인 (Python) | 이슈&nbsp;2 |
@@ -198,16 +200,17 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[plyr](https://github.com/sampotts/plyr)**<br><sub>★ 30k</sub> | HTML5·유튜브·비메오 영상 플레이어 (JavaScript) | 이슈&nbsp;1 |
 | **[vant](https://github.com/youzan/vant)**<br><sub>★ 24k</sub> | 모바일 웹앱용 가볍고 커스터마이즈 쉬운 Vue UI 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[lexical](https://github.com/meta/lexical)**<br><sub>★ 24k</sub> | 메타가 만든 웹 텍스트 에디터 프레임워크. 확장 가능한 리치 텍스트 편집기를 만듭니다 (TypeScript) | PR&nbsp;1 |
+| **[claude-quickstarts](https://github.com/anthropics/claude-quickstarts)**<br><sub>★ 23k</sub> | Claude API로 앱을 시작하는 Anthropic 공식 예제 모음 | PR&nbsp;1 |
 | **[adk-python](https://github.com/google/adk-python)**<br><sub>★ 23k</sub> | 구글의 AI 에이전트 개발 키트 Agent Development Kit의 파이썬판 | PR&nbsp;1 |
 | **[xterm.js](https://github.com/xtermjs/xterm.js)**<br><sub>★ 21k</sub> | VS Code·Cursor 같은 앱 안의 터미널 화면을 그리는 웹 터미널 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[sveltejs/kit](https://github.com/sveltejs/kit)**<br><sub>★ 21k</sub> | Svelte의 풀스택 웹 프레임워크. 라우팅·SSR·리다이렉트를 맡습니다 | PR&nbsp;1 |
 | **[Fuse](https://github.com/krisk/Fuse)**<br><sub>★ 21k</sub> | 오타가 있어도 찾아 주는 가벼운 퍼지 검색 라이브러리 (JavaScript) | PR&nbsp;1 |
+| **[fluentui](https://github.com/microsoft/fluentui)**<br><sub>★ 20k</sub> | 마이크로소프트의 디자인 시스템 Fluent UI의 웹 컴포넌트 (React) | PR&nbsp;1 |
 | **[a2ui](https://github.com/a2ui-project/a2ui)**<br><sub>★ 20k</sub> | AI 에이전트가 화면 UI를 선언해서 보내는 구글의 오픈 프로토콜 A2UI | PR&nbsp;1 |
-| **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI 컴포넌트 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[learnharness](https://github.com/amosblomqvist/learnharness)**<br><sub>★ 19k</sub> | 어려운 걸 배울 때 쓰는 에이전트 하네스 (TypeScript) | PR&nbsp;1 |
+| **[naive-ui](https://github.com/tusen-ai/naive-ui)**<br><sub>★ 19k</sub> | Vue 3 UI 컴포넌트 라이브러리 (TypeScript) | PR&nbsp;1 |
 | **[rolldown](https://github.com/rolldown/rolldown)**<br><sub>★ 14k</sub> | Rust로 만든 자바스크립트 번들러. Vite 8의 기본 번들러입니다 (Rust·TypeScript) | 이슈&nbsp;1 |
 | **[es-toolkit](https://github.com/toss/es-toolkit)**<br><sub>★ 11k</sub> | 토스가 만든, lodash를 대신하는 작고 빠른 유틸리티 라이브러리 (TypeScript) | PR&nbsp;1 |
-| **[semi-design](https://github.com/DouyinFE/semi-design)**<br><sub>★ 11k</sub> | 틱톡(더우인) 팀이 만든 React UI 디자인 시스템 (TypeScript) | PR&nbsp;1 |
 | **[vercel/eve](https://github.com/vercel/eve)**<br><sub>★ 6.3k</sub> | 에이전트를 만드는 Vercel의 오픈 프레임워크 (TypeScript) | 이슈&nbsp;1 |
 | **[memgraph](https://github.com/memgraph/memgraph)**<br><sub>★ 4.7k</sub> | Cypher 쿼리를 쓰는 인메모리 그래프 데이터베이스 (C++) | PR&nbsp;1 |
 | **[react](https://github.com/primer/react)**<br><sub>★ 4.0k</sub> | GitHub 화면을 만드는 디자인 시스템 Primer의 React 컴포넌트 | PR&nbsp;1 |
@@ -218,7 +221,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[adk-web](https://github.com/google/adk-web)**<br><sub>★ 1.1k</sub> | 구글 에이전트 개발 키트(ADK)로 만든 에이전트를 브라우저에서 대화·평가·디버깅하는 개발 UI (Angular·TypeScript) | PR&nbsp;1 |
 | **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.0k</sub> | Claude Code 플러그인 큐레이션 목록. 슬래시 커맨드·서브에이전트·MCP 서버·훅을 모아 둡니다 (Markdown) | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 903</sub> | 나라별 공휴일과 영업일을 계산하는 .NET 라이브러리 (C#) | PR&nbsp;1 |
-| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 618</sub> | 세금번호·IBAN·주민번호 같은 나라별 번호 수백 가지를 검증하는 파이썬 라이브러리 | PR&nbsp;1 |
+| **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 617</sub> | 세금번호·IBAN·주민번호 같은 나라별 번호 수백 가지를 검증하는 파이썬 라이브러리 | PR&nbsp;1 |
 | **[transliterate](https://github.com/sindresorhus/transliterate)**<br><sub>★ 325</sub> | 유니코드 글자를 로마자로 옮겨 주는 라이브러리 (JavaScript) | 이슈&nbsp;1 |
 | **[pyhwp](https://github.com/mete0r/pyhwp)**<br><sub>★ 302</sub> | 한컴 한글(HWP v5) 문서를 읽어 텍스트·HTML·ODT로 바꾸는 파이썬 라이브러리·명령줄 도구 (Python) | PR&nbsp;1 |
 | **[Themes](https://github.com/TryGhost/Themes)**<br><sub>★ 96</sub> | Ghost 공식 테마 모음과 테마 번역 (Handlebars) | PR&nbsp;1 |
@@ -227,17 +230,18 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 
 **최근 머지된 것**
 
+- [symfony #69833](https://github.com/symfony/symfony/pull/69833) Validator의 한국어 번역 검수
 - [hyperframes #10403](https://github.com/heygen-com/hyperframes/pull/10403) `hyperframes compositions`가 잘못된 가로·세로 값을 NaN으로 찍던 것을 기본 크기로 표시
 - [logto #10275](https://github.com/logto-io/logto/pull/10275) 한국어 오류 메시지 3개에 중국어가 그대로 남아 있던 것을 번역
 - [yii2 #21188](https://github.com/yiisoft/yii2/pull/21188) '값이 X여야 합니다' 검증 메시지가 필요한 값 대신 사용자가 잘못 넣은 값을 보여 주던 한국어 번역 수정
 - [decap-cms #8128](https://github.com/decaporg/decap-cms/pull/8128) 한국어 오타 수정 ('컬랙션' → '컬렉션', '게시하시곘습니까', '실해' → '실패' 등)과 영어로 남은 작성자 줄 번역
-- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) 외곽선 레이어 위에 같은 글자를 겹쳐 그린 자막을 대비 검사가 오류로 잡지 않게, 위 글자로만 재도록
 
 <details>
-<summary><b>그 전에 머지된 PR 93개</b></summary>
+<summary><b>그 전에 머지된 PR 95개</b></summary>
 
 <br>
 
+- [hyperframes #10308](https://github.com/heygen-com/hyperframes/pull/10308) 외곽선 레이어 위에 같은 글자를 겹쳐 그린 자막을 대비 검사가 오류로 잡지 않게, 위 글자로만 재도록
 - [hyperframes #10307](https://github.com/heygen-com/hyperframes/pull/10307) 자막 단어를 바꾼 대본에서 자막 컴포넌트가 멈추지 않고 단어를 묶게 (승인 후 stale 봇에 닫힌 #7690 다시 올림)
 - [echarts #21948](https://github.com/apache/echarts/pull/21948) 차트 한국어 번역 오역 수정 ('날짜 보기' → '데이터 보기', '꺽은선' → '꺾은선', 스크린리더 문장 어순)
 - [emscripten #28647](https://github.com/emscripten-core/emscripten/pull/28647) 소스맵 주소 길이를 글자 수가 아니라 UTF-8 바이트로 적어서, 한글·é 같은 글자가 든 경로가 잘리지 않게
@@ -281,6 +285,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [datafaker #1995](https://github.com/datafaker-net/datafaker/pull/1995) 전남·광주 통합(전남광주)과 실제 우편번호 앞자리 반영
 - [ant-design #59982](https://github.com/ant-design/ant-design/pull/59982) 폼 검증 문구 21개의 어순·조사 수정 ("3이어야 합니다 이름" → "이름은(는) 3개여야 합니다")
 - [thinkrail #1475](https://github.com/JetBrains/thinkrail/pull/1475) 한국어 번역 추가 (3,034개), 설정의 언어 목록에 한국어가 생깁니다
+- [semi-design #4117](https://github.com/DouyinFE/semi-design/pull/4117) 업로드 자르기 창이 중국어로 뜨던 것과 AM이 '아침', Expand가 '배포'로 나오던 오역 11개 수정
 - [three.js #35694](https://github.com/mrdoob/three.js/pull/35694) three.js 에디터에서 한국어만 영어로 남아 있던 14개 번역
 - [hyperframes #8701](https://github.com/heygen-com/hyperframes/pull/8701) 구간 렌더(--start/--end)에 Lambda용 2GB 제한이 걸리던 것 해제
 - [squire #132](https://github.com/squirephp/squire/pull/132) 강원특별자치도 이름 반영, 빠져 있던 세종 추가
@@ -335,10 +340,21 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>리뷰를 기다리는 PR 56개</b></summary>
+<summary><b>리뷰를 기다리는 PR 66개</b></summary>
 
 <br>
 
+- [hyperframes #10664](https://github.com/heygen-com/hyperframes/pull/10664) 타임라인 편집 명령(이동·자르기·나누기 등)이 시간이 지정된 SVG 클립에도 먹히게
+- [hyperframes #10661](https://github.com/heygen-com/hyperframes/pull/10661) timeline trim --start가 클립을 옮기지 않고 앞부분을 잘라 내게
+- [hyperframes #10658](https://github.com/heygen-com/hyperframes/pull/10658) 이름이 한글·일본어인 Figma 프레임이 한 폴더에 뒤섞이지 않게
+- [hyperframes #10656](https://github.com/heygen-com/hyperframes/pull/10656) 이름이 한글·일본어인 변수들이 같은 CSS 이름을 나눠 쓰지 않게
+- [hyperframes #10556](https://github.com/heygen-com/hyperframes/pull/10556) 같은 소리의 구간이 모두 똑같이 줄었을 때 경고를 한 번만 내게
+- [hyperframes #10549](https://github.com/heygen-com/hyperframes/pull/10549) 타임라인 라벨에서 악센트 붙은 단어와 이모지가 쪼개지지 않게
+- [hyperframes #10548](https://github.com/heygen-com/hyperframes/pull/10548) 한중일 대본의 음성 비용을 음절 수로 계산하게
+- [claude-quickstarts #595](https://github.com/anthropics/claude-quickstarts/pull/595) 예제 채팅창에서 한글 조합을 끝내는 Enter에 메시지가 보내지지 않게
+- [adk-recipes #2971](https://github.com/google/adk-recipes/pull/2971) 품질 점검 에이전트 화면에서 한글 조합 중 Enter·Escape는 IME에 맡기게
+- [fluentui #37494](https://github.com/microsoft/fluentui/pull/37494) 콤보박스·태그 선택기가 한글 조합을 끝내는 키에 반응하지 않게
+- [adk-recipes #2970](https://github.com/google/adk-recipes/pull/2970) 장기 실행 에이전트 화면에서 한글 조합 중 Enter·Escape는 IME에 맡기게
 - [hyperframes #10453](https://github.com/heygen-com/hyperframes/pull/10453) lint가 찾은 문제를 실제로 다루는 플래그를 렌더 안내 문구가 짚어 주게
 - [hyperframes #10452](https://github.com/heygen-com/hyperframes/pull/10452) 검사가 실패하면 어느 섹션·어떤 코드 때문인지 이름을 대 주게
 - [vant #14012](https://github.com/youzan/vant/pull/14012) 한국어(ko-KR) 번역의 어색하거나 틀린 문구 바로잡기
@@ -370,7 +386,6 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 - [vscode #350140](https://github.com/microsoft/vscode/pull/350140) 새 UI에서 터미널 한글 조합 글자가 커서보다 반 줄 아래에 그려지던 것 수정
 - [javascript #10976](https://github.com/clerk/javascript/pull/10976) 비어 있던 한국어 번역 736개 채움 (SSO 설정, 결제, MFA, 오류 메시지)
 - [naive-ui #8270](https://github.com/tusen-ai/naive-ui/pull/8270) 주 선택 칸의 영어 "Select Week"를 한국어로
-- [semi-design #4117](https://github.com/DouyinFE/semi-design/pull/4117) 업로드 자르기 창이 중국어로 뜨던 것과 AM이 '아침', Expand가 '배포'로 나오던 오역 11개 수정
 - [hoppscotch #6829](https://github.com/hoppscotch/hoppscotch/pull/6829) 한국어 번역 완성: 빠진 키 1,270개 + 영어로 남은 354개
 - [DateTimeExtensions #290](https://github.com/joaomatossilva/DateTimeExtensions/pull/290) 2028년 추석이 개천절과 겹치면 멈추던 버그, 대체공휴일 확대, 제헌절 추가
 - [Ghost #33258](https://github.com/TryGhost/Ghost/pull/33258) 비어 있던 한국어 100개 채움 (멤버십 선물하기 흐름)
@@ -399,10 +414,14 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 </details>
 
 <details>
-<summary><b>알린 문제 24개</b></summary>
+<summary><b>알린 문제 28개</b></summary>
 
 <br>
 
+- [hyperframes #10553](https://github.com/heygen-com/hyperframes/issues/10553) share가 이름 속 한글 자모·전각 기호·반각 가나를 \u 코드로 찍는 문제 제보
+- [hyperframes #10552](https://github.com/heygen-com/hyperframes/issues/10552) SRT를 가져올 때 {\an8} 같은 ASS 태그가 자막 글자로 남는 문제 제보
+- [hyperframes #10551](https://github.com/heygen-com/hyperframes/issues/10551) 공백만 있는 줄로 나뉜 VTT 자막 두 개가 하나로 합쳐지는 문제 제보
+- [hyperframes #10550](https://github.com/heygen-com/hyperframes/issues/10550) 확대한 영상이 overflow:hidden 틀을 덮기만 해도 넘침으로 잡히는 문제 제보
 - [hyperframes #10536](https://github.com/heygen-com/hyperframes/issues/10536) OS 이모지 폰트를 대체 글꼴로만 써도 font-face 없음 검사에 걸리는 문제 제보
 - [transliterate #45](https://github.com/sindresorhus/transliterate/issues/45) 한글을 로마자로 옮기는 기능 제안
 - [github-mcp-server #4092](https://github.com/github/github-mcp-server/issues/4092) 한글 변환을 확정하는 엔터가 목록을 단어 중간에서 이어 버림
@@ -477,7 +496,7 @@ LangChain·RAG로 LLM을 처음 제품에 붙였습니다.
 <tr><td align="center"><b>2025</b><br><sub>레포 45</sub><br><sub>커밋 852</sub></td><td>
 건강·운동 앱을 다섯 개 만들었습니다. 후반엔 에이전트를 직접 짜기 시작했습니다.
 </td></tr>
-<tr><td align="center"><b>2026</b><br><sub>레포 58</sub><br><sub>커밋 6,168</sub></td><td>
+<tr><td align="center"><b>2026</b><br><sub>레포 59</sub><br><sub>커밋 6,228</sub></td><td>
 에이전트 도구를 npm과 PyPI에 올렸습니다. 9월엔 nanika로 나흘 동안 서비스 여덟 개를 열었고, 10월엔 vibing을 앱스토어에, 12월엔 구글 플레이에 냈습니다. 11월엔 AI에게 게임을 만들게 해서 열 개를 열었고, 큐티스트리트 팬페이지 Custo를 다시 지었습니다. <b>역대 최다 커밋입니다.</b>
 </td></tr>
 </table>
@@ -514,5 +533,5 @@ TypeScript · Next.js · React · Capacitor · Python · Rust · Flutter · Supa
   <img src="https://raw.githubusercontent.com/wonjangcloud9/wonjangcloud9/output/snake-light.svg" alt="잔디를 먹어치우는 뱀">
 </picture>
 
-<sub>레포 368개 중 204개는 비공개입니다. 키나 개인 데이터가 들어 있어서요. 위 숫자는 비공개 커밋을 포함합니다.</sub>
+<sub>레포 369개 중 205개는 비공개입니다. 키나 개인 데이터가 들어 있어서요. 위 숫자는 비공개 커밋을 포함합니다.</sub>
 </div>
