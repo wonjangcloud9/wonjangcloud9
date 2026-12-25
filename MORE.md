@@ -219,7 +219,7 @@ Problems I hit while using a tool, fixed or reported. Many only show up when you
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.4k</sub> | Lightweight CLI builder from unjs (Nuxt ecosystem): argument parsing and usage text (TypeScript) | PR&nbsp;1 |
 | **[amplify-ui](https://github.com/aws-amplify/amplify-ui)**<br><sub>★ 1.1k</sub> | AWS Amplify UI components such as the Authenticator (React, Vue, Angular, Flutter) | PR&nbsp;1 |
 | **[adk-web](https://github.com/google/adk-web)**<br><sub>★ 1.1k</sub> | Google's developer UI for chatting with, evaluating and debugging agents built with the Agent Development Kit (Angular, TypeScript) | PR&nbsp;1 |
-| **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.0k</sub> | Curated list of Claude Code plugins: slash commands, subagents, MCP servers and hooks (Markdown) | PR&nbsp;1 |
+| **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.1k</sub> | Curated list of Claude Code plugins: slash commands, subagents, MCP servers and hooks (Markdown) | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 902</sub> | .NET library for per-country holidays and working days (C#) | PR&nbsp;1 |
 | **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 618</sub> | Python library that validates hundreds of national and international number formats such as tax IDs, IBANs and ID numbers | PR&nbsp;1 |
 | **[harfrust](https://github.com/harfbuzz/harfrust)**<br><sub>★ 361</sub> | Rust port of the HarfBuzz text shaping engine (Rust) | PR&nbsp;1 |

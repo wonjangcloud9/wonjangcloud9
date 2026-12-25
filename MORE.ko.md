@@ -219,7 +219,7 @@ AI에게 몇 줄로 부탁해서 게임을 만들게 하고, 제가 직접 해 �
 | **[citty](https://github.com/unjs/citty)**<br><sub>★ 1.4k</sub> | Nuxt·unjs 쪽에서 쓰는 가벼운 CLI 만들기 라이브러리. 옵션 해석과 도움말을 만들어 줍니다 (TypeScript) | PR&nbsp;1 |
 | **[amplify-ui](https://github.com/aws-amplify/amplify-ui)**<br><sub>★ 1.1k</sub> | AWS Amplify의 로그인(Authenticator)·폼 등 UI 컴포넌트 (React·Vue·Angular·Flutter) | PR&nbsp;1 |
 | **[adk-web](https://github.com/google/adk-web)**<br><sub>★ 1.1k</sub> | 구글 에이전트 개발 키트(ADK)로 만든 에이전트를 브라우저에서 대화·평가·디버깅하는 개발 UI (Angular·TypeScript) | PR&nbsp;1 |
-| **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.0k</sub> | Claude Code 플러그인 큐레이션 목록. 슬래시 커맨드·서브에이전트·MCP 서버·훅을 모아 둡니다 (Markdown) | PR&nbsp;1 |
+| **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)**<br><sub>★ 1.1k</sub> | Claude Code 플러그인 큐레이션 목록. 슬래시 커맨드·서브에이전트·MCP 서버·훅을 모아 둡니다 (Markdown) | PR&nbsp;1 |
 | **[DateTimeExtensions](https://github.com/joaomatossilva/DateTimeExtensions)**<br><sub>★ 902</sub> | 나라별 공휴일과 영업일을 계산하는 .NET 라이브러리 (C#) | PR&nbsp;1 |
 | **[python-stdnum](https://github.com/arthurdejong/python-stdnum)**<br><sub>★ 618</sub> | 세금번호·IBAN·주민번호 같은 나라별 번호 수백 가지를 검증하는 파이썬 라이브러리 | PR&nbsp;1 |
 | **[harfrust](https://github.com/harfbuzz/harfrust)**<br><sub>★ 361</sub> | 글자 조판 엔진 HarfBuzz를 러스트로 옮긴 라이브러리 (Rust) | PR&nbsp;1 |
