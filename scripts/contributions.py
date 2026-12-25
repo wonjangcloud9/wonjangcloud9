@@ -27,10 +27,11 @@ OSS_START, OSS_END = "<!-- oss:start -->", "<!-- oss:end -->"
 EXCLUDE = {"nlutter-study/nlutter-study-2nd"}
 TOP_REPOS = 6
 RECENT_MERGED = 5
-# 첫 화면에 로고로 보일 곳 (머지된 PR이 있는 곳만, 6의 배수)
+# 첫 화면에 로고로 보일 곳: 머지가 많거나 널리 알려진 곳 (머지된 PR이 있는 곳만, 6의 배수)
 SHOWCASE = [
-    "mrdoob/three.js", "ant-design/ant-design", "mui/material-ui", "apache/echarts", "symfony/symfony", "emscripten-core/emscripten",
-    "microsoft/data-formulator", "JetBrains/thinkrail", "cloudflare/kumo", "Tencent/tdesign-miniprogram", "heygen-com/hyperframes", "infiniflow/ragflow",
+    "heygen-com/hyperframes", "mrdoob/three.js", "ant-design/ant-design", "mui/material-ui", "infiniflow/ragflow", "apache/echarts",
+    "usememos/memos", "filamentphp/filament", "symfony/symfony", "emscripten-core/emscripten", "mui/mui-x", "microsoft/data-formulator",
+    "lk-geimfari/mimesis", "faker-js/faker", "datafaker-net/datafaker", "JetBrains/thinkrail", "cloudflare/kumo", "Tencent/tdesign-miniprogram",
 ]
 # 주인 프로필 사진이 로고가 아닌 곳
 LOGOS = {"mrdoob/three.js": "./assets/logos/three.svg"}
@@ -157,9 +158,11 @@ def logos(rows):
         out.append("<tr>")
         for repo in SHOWCASE[i:i + 6]:
             owner, name = repo.split("/")
+            n = sum(r["repo"] == repo for r in merged)
+            label = f"{name} ×{n}" if n > 1 else name
             logo = LOGOS.get(repo, f"https://github.com/{owner}.png?size=96")
             url = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{ME}"
-            out.append(f'<td align="center" width="130"><a href="{url}"><img src="{logo}" width="48" height="48" alt="{repo}"><br><sub>{name}</sub></a></td>')
+            out.append(f'<td align="center" width="130"><a href="{url}"><img src="{logo}" width="48" height="48" alt="{repo}"><br><sub>{label}</sub></a></td>')
         out.append("</tr>")
     return "\n".join([*out, "</table>", OSS_END])
 
