@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""README의 현황판(원장 실험실) 바로 아래에 접혀 있는 '오픈소스에 보탠 것' 목록을 다시 만든다.
+"""MORE.md(긴 소개)의 현황판(원장 실험실) 바로 아래에 접혀 있는 '오픈소스에 보탠 것' 목록을 다시 만든다.
 
     python3 scripts/contributions.py
 
-gh로 남의 저장소에 낸 PR·이슈를 전부 가져와 README.md / README.en.md의
-<!-- contributions:start --> ~ <!-- contributions:end --> 사이를 바꾼다.
+gh로 남의 저장소에 낸 PR·이슈를 전부 가져와 MORE.md / MORE.en.md의
+<!-- contributions:start --> ~ <!-- contributions:end --> 사이를 바꾸고,
+짧은 소개인 README.md / README.en.md의 <!-- oss:start --> ~ <!-- oss:end --> 숫자 한 줄도 고친다.
 한국어 설명은 scripts/contributions_ko.json ("owner/repo#번호": "설명")에서 읽고,
 없으면 원래 제목을 쓴다 (실행하면 빠진 항목을 알려 준다).
 저장소 한 줄 설명은 scripts/contributions_repos.json, 별 수는 실행할 때 가져온다.
@@ -22,6 +23,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ME = "wonjangcloud9"
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
+OSS_START, OSS_END = "<!-- oss:start -->", "<!-- oss:end -->"
 EXCLUDE = {"nlutter-study/nlutter-study-2nd"}
 TOP_REPOS = 6
 RECENT_MERGED = 5
@@ -135,6 +137,19 @@ def block(rows, ko, texts, about):
     return "\n".join(out)
 
 
+def summary(rows, ko):
+    merged = sum(r["state"] == "merged" for r in rows)
+    places = len({r["repo"] for r in rows if r["state"] == "merged"})
+    text = f"남의 저장소 {places}곳에 PR {merged}개가 머지됐습니다." if ko else f"{merged} pull requests merged across {places} projects."
+    return f"{OSS_START}{text}{OSS_END}"
+
+
+def replace_between(path, start, end, new):
+    s = path.read_text()
+    a, b = s.index(start), s.index(end) + len(end)
+    path.write_text(s[:a] + new + s[b:])
+
+
 def main():
     rows = search("prs") + search("issues")
     load_stars(sorted({r["repo"] for r in rows}))
@@ -142,11 +157,9 @@ def main():
     about = json.loads((ROOT / "scripts/contributions_repos.json").read_text())
     missing_repo = sorted({r["repo"] for r in rows} - set(about))
     missing = [f'{r["repo"]}#{r["number"]}  {r["title"]}' for r in rows if f'{r["repo"]}#{r["number"]}' not in texts]
-    for name, ko in (("README.md", True), ("README.en.md", False)):
-        path = ROOT / name
-        s = path.read_text()
-        a, b = s.index(START), s.index(END) + len(END)
-        path.write_text(s[:a] + block(rows, ko, texts, about) + s[b:])
+    for short, long, ko in (("README.md", "MORE.md", True), ("README.en.md", "MORE.en.md", False)):
+        replace_between(ROOT / long, START, END, block(rows, ko, texts, about))
+        replace_between(ROOT / short, OSS_START, OSS_END, summary(rows, ko))
     if missing_repo:
         print("저장소 설명이 없는 곳 (scripts/contributions_repos.json에 추가):", *missing_repo, sep="\n  ", file=sys.stderr)
     if missing:

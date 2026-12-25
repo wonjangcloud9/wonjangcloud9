@@ -381,7 +381,7 @@ function svg(mode) {
 // ── 5. 파일로 쓰기 ──────────────────────────────────────────
 // 파일명에 날짜를 박는다. GitHub raw는 ?v= 쿼리를 무시하고 옛 이미지를
 // 계속 내주기 때문에, URL 자체가 매일 바뀌어야 갱신이 보인다.
-// 그래서 SVG를 쓴 뒤 README의 <img src>도 같이 고친다.
+// 그래서 SVG를 쓴 뒤 MORE.md의 <img src>도 같이 고친다.
 const { writeFileSync, readFileSync, readdirSync, unlinkSync } = await import('node:fs');
 
 // 날짜가 아니라 *내용 해시*를 쓴다. 같은 날 두 번 고치면 날짜는 그대로라
@@ -414,7 +414,7 @@ const n = (x) => (x || 0).toLocaleString('en-US');
 const early = (commitsByYear[2020] || 0) + (commitsByYear[2021] || 0);
 
 const cells = {
-  'README.md': [
+  'MORE.md': [
     [/(<b>2019<\/b><br><sub>레포 )\d+(<\/sub>)/, `$1${n(reposByYear[2019])}$2`],
     [/(<b>2020–21<\/b><br><sub>커밋 )[\d,]+(<\/sub>)/, `$1${n(early)}$2`],
     ...[2022, 2023, 2024, 2025, 2026].map((y) => [
@@ -422,7 +422,7 @@ const cells = {
       `$1${n(reposByYear[y])}$2${n(commitsByYear[y])}$3`,
     ]),
   ],
-  'README.en.md': [
+  'MORE.en.md': [
     [/(<b>2019<\/b><br><sub>)\d+( repos<\/sub>)/, `$1${n(reposByYear[2019])}$2`],
     [/(<b>2020–21<\/b><br><sub>)[\d,]+( commits<\/sub>)/, `$1${n(early)}$2`],
     ...[2022, 2023, 2024, 2025, 2026].map((y) => [
@@ -432,7 +432,7 @@ const cells = {
   ],
 };
 
-for (const readme of ['README.md', 'README.en.md']) {
+for (const readme of ['MORE.md', 'MORE.en.md']) {
   const before = readFileSync(readme, 'utf8');
   let after = before
     .replace(/\.\/assets\/dashboard-light[^"]*/g, `./assets/${names.light}`)
