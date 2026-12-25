@@ -1,4 +1,13 @@
 {
+  "heygen-com/hyperframes#10908": "스튜디오에서 이름이 한국어·일본어인 글꼴도 불러오고 찾고 가져올 수 있게",
+  "decaporg/decap-cms#8146": "한글을 조합하는 중에 누른 Enter·Esc가 입력기 대신 화면에 먹히던 문제 고치기",
+  "heygen-com/hyperframes#10868": "화면을 반으로 나눈 장면에서 뒤에 가려진 글자를 겹쳤다고 잘못 알리던 검사 고치기",
+  "heygen-com/hyperframes#10817": "여러 단어로 된 군말도 자막 기준 자르기에서 빠지게",
+  "heygen-com/hyperframes#10816": "배경음악이 천천히 돌아올 때 다음 대사 위에서 크게 남던 문제 고치기",
+  "heygen-com/hyperframes#10814": "한국어·일본어로 이름 붙인 레시피가 서로 덮어쓰던 문제 고치기",
+  "heygen-com/hyperframes#10813": "한국어처럼 영어가 아닌 이름으로도 이미 있는 소재를 찾게",
+  "yiisoft/yii2#21249": "비어 있던 한국어 번역 채우기",
+  "harfbuzz/harfrust#745": "한글 첫가끝 자모를 따로 조판해 이어 붙이면 안 되는 자리로 표시하기",
   "heygen-com/hyperframes#7409": "한국어 단어 한가운데서 줄이 끊기면 경고해 줍니다",
   "heygen-com/hyperframes#7449": "스튜디오에서 한글을 치는 중에 Enter·Esc를 눌러도 글자가 끊기지 않게",
   "heygen-com/hyperframes#7558": "타이핑·떨어지는 글자 효과에서 이모지와 한글이 깨지지 않게",

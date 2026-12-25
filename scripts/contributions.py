@@ -14,7 +14,6 @@ gh로 남의 저장소에 낸 PR·이슈를 전부 가져와 README.md / README.
 위 TOP_REPOS곳, 머지된 것은 최근 RECENT_MERGED개만 바로 보이고 나머지는 한 번 더 접힌다.
 EXCLUDE의 저장소는 목록에 넣지 않는다 (고치면 dashboard.mjs의 OSS_EXCLUDE도 같이).
 """
-import functools
 import json
 import pathlib
 import subprocess
@@ -41,10 +40,24 @@ def search(kind):
     return rows
 
 
-@functools.cache
+STARS = {}
+
+
+def load_stars(repos):
+    """별 수를 GraphQL 한 번에 50곳씩 묻는다 (한 곳씩 물으면 1분 가까이 걸린다)."""
+    for i in range(0, len(repos), 50):
+        part = repos[i:i + 50]
+        fields = " ".join(
+            'r{}: repository(owner:"{}", name:"{}"){{ stargazerCount }}'.format(n, *repo.split("/"))
+            for n, repo in enumerate(part))
+        out = subprocess.run(["gh", "api", "graphql", "-f", f"query={{ {fields} }}"],
+                             check=True, capture_output=True, text=True).stdout
+        data = json.loads(out)["data"]
+        STARS.update({repo: data[f"r{n}"]["stargazerCount"] for n, repo in enumerate(part)})
+
+
 def star_count(repo):
-    return int(subprocess.run(["gh", "api", f"repos/{repo}", "-q", ".stargazers_count"],
-                              check=True, capture_output=True, text=True).stdout)
+    return STARS[repo]
 
 
 def stars(repo):
@@ -124,6 +137,7 @@ def block(rows, ko, texts, about):
 
 def main():
     rows = search("prs") + search("issues")
+    load_stars(sorted({r["repo"] for r in rows}))
     texts = json.loads((ROOT / "scripts/contributions_ko.json").read_text())
     about = json.loads((ROOT / "scripts/contributions_repos.json").read_text())
     missing_repo = sorted({r["repo"] for r in rows} - set(about))
