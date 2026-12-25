@@ -1,15 +1,30 @@
-**감량 앱 vibing과 AI 에이전트 도구를 만듭니다.** 한국어로 써야 보이는 버그를 찾아 오픈소스에 고쳐 보냅니다.
+<!-- oss:start -->
+<p align="center"><a href="MORE.md"><b>101 merged PRs · 41 open-source projects</b></a></p>
+<table align="center">
+<tr>
+<td align="center" width="130"><a href="https://github.com/mrdoob/three.js/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="./assets/logos/three.svg" width="48" height="48" alt="mrdoob/three.js"><br><sub>three.js</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/ant-design.png?size=96" width="48" height="48" alt="ant-design/ant-design"><br><sub>ant-design</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/mui/material-ui/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/mui.png?size=96" width="48" height="48" alt="mui/material-ui"><br><sub>material-ui</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/apache/echarts/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/apache.png?size=96" width="48" height="48" alt="apache/echarts"><br><sub>echarts</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/symfony.png?size=96" width="48" height="48" alt="symfony/symfony"><br><sub>symfony</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/emscripten-core/emscripten/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/emscripten-core.png?size=96" width="48" height="48" alt="emscripten-core/emscripten"><br><sub>emscripten</sub></a></td>
+</tr>
+<tr>
+<td align="center" width="130"><a href="https://github.com/microsoft/data-formulator/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/microsoft.png?size=96" width="48" height="48" alt="microsoft/data-formulator"><br><sub>data-formulator</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/JetBrains/thinkrail/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/JetBrains.png?size=96" width="48" height="48" alt="JetBrains/thinkrail"><br><sub>thinkrail</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/cloudflare/kumo/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/cloudflare.png?size=96" width="48" height="48" alt="cloudflare/kumo"><br><sub>kumo</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/Tencent/tdesign-miniprogram/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/Tencent.png?size=96" width="48" height="48" alt="Tencent/tdesign-miniprogram"><br><sub>tdesign-miniprogram</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/heygen-com.png?size=96" width="48" height="48" alt="heygen-com/hyperframes"><br><sub>hyperframes</sub></a></td>
+<td align="center" width="130"><a href="https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+is%3Amerged+author%3Awonjangcloud9"><img src="https://github.com/infiniflow.png?size=96" width="48" height="48" alt="infiniflow/ragflow"><br><sub>ragflow</sub></a></td>
+</tr>
+</table>
+<!-- oss:end -->
 
-한국어 · [English](README.en.md)
+<p align="center">
+<a href="https://apps.apple.com/kr/app/id6815520523"><img src="./assets/vibing/banner.jpg" width="100%" alt="vibing on the App Store"></a>
+<a href="https://wonjangcloud9.github.io/ai-game-battle/ep03/claude/"><img src="./assets/games/tile-sundrift-gp.en.jpg" width="32.5%" alt="Sundrift GP"></a>
+<a href="https://wonjangcloud9.github.io/ai-game-battle/ep05/v19/"><img src="./assets/games/tile-twilight-front.en.jpg" width="32.5%" alt="Twilight Front"></a>
+<a href="https://wonjangcloud9.github.io/ai-game-battle/seoul/"><img src="./assets/games/tile-seoul-632.en.jpg" width="32.5%" alt="Seoul 632"></a>
+</p>
 
-<a href="https://apps.apple.com/kr/app/id6815520523"><img src="./assets/vibing/banner.jpg" width="100%" alt="vibing — 밥 찍고, 같이 봐요"></a>
-
-- **vibing** 밥 사진 한 장이면 칼로리를 적어 주는 감량 앱 · [App Store](https://apps.apple.com/kr/app/id6815520523) · [Google Play](https://play.google.com/store/apps/details?id=com.notwonjang.vibing)
-- **[AI 게임 대결](https://wonjangcloud9.github.io/ai-game-battle/)** AI에게 만들게 한 게임들, 브라우저에서 바로 플레이
-- **[Custo](https://custo-kr.vercel.app/)** 큐티스트리트 한국어 팬페이지
-- **[notdone](https://github.com/wonjangcloud9/notdone)** · **[claude-tree](https://github.com/wonjangcloud9/claude-tree)** Claude Code를 더 믿고, 여러 개 돌리는 도구
-
-**오픈소스** <!-- oss:start -->남의 저장소 41곳에 PR 101개가 머지됐습니다.<!-- oss:end --><br>
-[three.js](https://github.com/mrdoob/three.js/pulls?q=is%3Apr+author%3Awonjangcloud9) · [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Awonjangcloud9) · [MUI](https://github.com/mui/mui-x/pulls?q=is%3Apr+author%3Awonjangcloud9) · [Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+author%3Awonjangcloud9) · [ECharts](https://github.com/apache/echarts/pulls?q=is%3Apr+author%3Awonjangcloud9) · [HyperFrames](https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3Awonjangcloud9)
-
-<sub>[만든 것과 기여 전부 보기 →](MORE.md)</sub>
+<p align="center"><sub><a href="MORE.md">More</a> · <a href="MORE.ko.md">한국어</a></sub></p>

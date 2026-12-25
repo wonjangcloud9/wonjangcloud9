@@ -3,9 +3,9 @@
 
     python3 scripts/contributions.py
 
-gh로 남의 저장소에 낸 PR·이슈를 전부 가져와 MORE.md / MORE.en.md의
+gh로 남의 저장소에 낸 PR·이슈를 전부 가져와 MORE.ko.md / MORE.md(영어)의
 <!-- contributions:start --> ~ <!-- contributions:end --> 사이를 바꾸고,
-짧은 소개인 README.md / README.en.md의 <!-- oss:start --> ~ <!-- oss:end --> 숫자 한 줄도 고친다.
+첫 화면인 README.md의 <!-- oss:start --> ~ <!-- oss:end --> 로고 표(SHOWCASE)도 고친다.
 한국어 설명은 scripts/contributions_ko.json ("owner/repo#번호": "설명")에서 읽고,
 없으면 원래 제목을 쓴다 (실행하면 빠진 항목을 알려 준다).
 저장소 한 줄 설명은 scripts/contributions_repos.json, 별 수는 실행할 때 가져온다.
@@ -27,6 +27,13 @@ OSS_START, OSS_END = "<!-- oss:start -->", "<!-- oss:end -->"
 EXCLUDE = {"nlutter-study/nlutter-study-2nd"}
 TOP_REPOS = 6
 RECENT_MERGED = 5
+# 첫 화면에 로고로 보일 곳 (머지된 PR이 있는 곳만, 6의 배수)
+SHOWCASE = [
+    "mrdoob/three.js", "ant-design/ant-design", "mui/material-ui", "apache/echarts", "symfony/symfony", "emscripten-core/emscripten",
+    "microsoft/data-formulator", "JetBrains/thinkrail", "cloudflare/kumo", "Tencent/tdesign-miniprogram", "heygen-com/hyperframes", "infiniflow/ragflow",
+]
+# 주인 프로필 사진이 로고가 아닌 곳
+LOGOS = {"mrdoob/three.js": "./assets/logos/three.svg"}
 
 
 def search(kind):
@@ -137,11 +144,24 @@ def block(rows, ko, texts, about):
     return "\n".join(out)
 
 
-def summary(rows, ko):
-    merged = sum(r["state"] == "merged" for r in rows)
-    places = len({r["repo"] for r in rows if r["state"] == "merged"})
-    text = f"남의 저장소 {places}곳에 PR {merged}개가 머지됐습니다." if ko else f"{merged} pull requests merged across {places} projects."
-    return f"{OSS_START}{text}{OSS_END}"
+def logos(rows):
+    """README 첫 화면: 머지된 곳의 로고만 6칸씩. 누르면 그 저장소에 낸 PR 목록이 열린다."""
+    merged = [r for r in rows if r["state"] == "merged"]
+    repos = {r["repo"] for r in merged}
+    missing = [r for r in SHOWCASE if r not in repos]
+    if missing:
+        sys.exit(f"SHOWCASE에 머지된 PR이 없는 저장소가 있다: {missing}")
+    out = [OSS_START, f'<p align="center"><a href="MORE.md"><b>{len(merged)} merged PRs · {len(repos)} open-source projects</b></a></p>',
+           '<table align="center">']
+    for i in range(0, len(SHOWCASE), 6):
+        out.append("<tr>")
+        for repo in SHOWCASE[i:i + 6]:
+            owner, name = repo.split("/")
+            logo = LOGOS.get(repo, f"https://github.com/{owner}.png?size=96")
+            url = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{ME}"
+            out.append(f'<td align="center" width="130"><a href="{url}"><img src="{logo}" width="48" height="48" alt="{repo}"><br><sub>{name}</sub></a></td>')
+        out.append("</tr>")
+    return "\n".join([*out, "</table>", OSS_END])
 
 
 def replace_between(path, start, end, new):
@@ -157,9 +177,9 @@ def main():
     about = json.loads((ROOT / "scripts/contributions_repos.json").read_text())
     missing_repo = sorted({r["repo"] for r in rows} - set(about))
     missing = [f'{r["repo"]}#{r["number"]}  {r["title"]}' for r in rows if f'{r["repo"]}#{r["number"]}' not in texts]
-    for short, long, ko in (("README.md", "MORE.md", True), ("README.en.md", "MORE.en.md", False)):
-        replace_between(ROOT / long, START, END, block(rows, ko, texts, about))
-        replace_between(ROOT / short, OSS_START, OSS_END, summary(rows, ko))
+    replace_between(ROOT / "README.md", OSS_START, OSS_END, logos(rows))
+    for name, ko in (("MORE.ko.md", True), ("MORE.md", False)):
+        replace_between(ROOT / name, START, END, block(rows, ko, texts, about))
     if missing_repo:
         print("저장소 설명이 없는 곳 (scripts/contributions_repos.json에 추가):", *missing_repo, sep="\n  ", file=sys.stderr)
     if missing:

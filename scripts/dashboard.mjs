@@ -414,7 +414,7 @@ const n = (x) => (x || 0).toLocaleString('en-US');
 const early = (commitsByYear[2020] || 0) + (commitsByYear[2021] || 0);
 
 const cells = {
-  'MORE.md': [
+  'MORE.ko.md': [
     [/(<b>2019<\/b><br><sub>레포 )\d+(<\/sub>)/, `$1${n(reposByYear[2019])}$2`],
     [/(<b>2020–21<\/b><br><sub>커밋 )[\d,]+(<\/sub>)/, `$1${n(early)}$2`],
     ...[2022, 2023, 2024, 2025, 2026].map((y) => [
@@ -422,7 +422,7 @@ const cells = {
       `$1${n(reposByYear[y])}$2${n(commitsByYear[y])}$3`,
     ]),
   ],
-  'MORE.en.md': [
+  'MORE.md': [
     [/(<b>2019<\/b><br><sub>)\d+( repos<\/sub>)/, `$1${n(reposByYear[2019])}$2`],
     [/(<b>2020–21<\/b><br><sub>)[\d,]+( commits<\/sub>)/, `$1${n(early)}$2`],
     ...[2022, 2023, 2024, 2025, 2026].map((y) => [
@@ -432,7 +432,7 @@ const cells = {
   ],
 };
 
-for (const readme of ['MORE.md', 'MORE.en.md']) {
+for (const readme of ['MORE.ko.md', 'MORE.md']) {
   const before = readFileSync(readme, 'utf8');
   let after = before
     .replace(/\.\/assets\/dashboard-light[^"]*/g, `./assets/${names.light}`)
